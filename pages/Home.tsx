@@ -8,7 +8,8 @@ import {
   ChevronRight, Microscope, Laptop, Library as LibraryIcon,
   Bus, Video, Radio, Quote, Award, Heart, Phone, Image as ImageIcon,
   Monitor, Camera, Dumbbell, School, Briefcase, Globe, ChevronLeft,
-  MessageSquare, Book, Search, Music, Target, Bot, Lightbulb, BarChart3
+  MessageSquare, Book, Search, Music, Target, Bot, Lightbulb, BarChart3,
+  Sparkles
 } from 'lucide-react';
 import ContactForm from '../components/ContactForm';
 
@@ -34,6 +35,12 @@ const Home: React.FC = () => {
     { id: 7, category: 'Academic', title: 'Class 10 Achievers', url: '/images/10thclass.jpeg' },
     { id: 8, category: 'Sports', title: 'Sports Highlights', url: '/images/IMG_9757.JPG' },
     { id: 9, category: 'Campus', title: 'Student Life', url: '/images/home-about-pic.JPG' },
+  ];
+
+  const toppers2025 = [
+    { name: "Chandu Reddy", stream: "Academic Excellence", badge: "93%", image: "/images/toppers-2025/Chandu Reddy.jpeg" },
+    { name: "Himanshu Kumar Sah", stream: "Academic Excellence", badge: "91%", image: "/images/toppers-2025/Himanshu Kamar sah.jpeg" },
+    { name: "Rakshitha Shankar", stream: "Academic Excellence", badge: "84%", image: "/images/toppers-2025/Rakshitha Sankar.jpeg" }
   ];
 
   const filteredItems = activeFilter === 'All'
@@ -545,6 +552,56 @@ const Home: React.FC = () => {
                     <h3 className="text-xl font-black mb-4 translate-z-text" style={{ color: pillar.color }}>{pillar.title}</h3>
                     <p className="text-[14px] leading-relaxed mb-8 translate-z-text" style={{ color: pillar.accent }}>{pillar.desc}</p>
                     <Link to={pillar.link} className="inline-block font-black text-md underline decoration-2 underline-offset-4 hover:text-primary transition-colors translate-z-text" style={{ color: pillar.accent }}>Know More</Link>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* 2025 Academic Toppers Spotlight */}
+      <section className="py-20 bg-gray-50/80 relative z-10 border-y border-gray-100">
+        <div className="container mx-auto px-6">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 reveal">
+            <div>
+              <div className="flex items-center gap-2 mb-3">
+                <Sparkles className="text-secondary" size={16} />
+                <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[11px]">Academic Brilliance</h4>
+              </div>
+              <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary">
+                Meet Our <span className="text-secondary italic">2025 Toppers.</span>
+              </h2>
+            </div>
+            <Link 
+              to="/achievements/results" 
+              className="mt-6 md:mt-0 inline-flex items-center gap-2 text-primary hover:text-secondary font-bold text-sm transition-colors group"
+            >
+              <span>View Full Results</span>
+              <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
+            </Link>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+            {toppers2025.map((topper, i) => (
+              <div key={i} className="reveal group" style={{ transitionDelay: `${i * 150}ms` }}>
+                <div className="bg-white rounded-[2.5rem] p-6 border border-gray-100 shadow-md hover:shadow-2xl transition-all duration-500 h-full flex flex-col items-center text-center">
+                  <div className="relative w-full aspect-[4/5] rounded-[2rem] overflow-hidden mb-6 bg-gray-50 border border-gray-100 shadow-inner">
+                    <img 
+                      src={topper.image} 
+                      className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" 
+                      alt={topper.name} 
+                    />
+                    <div className="absolute top-3.5 right-3.5 bg-secondary text-white px-3.5 py-1.5 rounded-full font-black text-xs uppercase tracking-wider shadow-lg flex items-center gap-1.5 z-10">
+                      <Sparkles size={12} />
+                      <span>{topper.badge}</span>
+                    </div>
+                  </div>
+                  <h3 className="text-xl md:text-2xl font-serif font-bold text-primary mb-1 italic">{topper.name}</h3>
+                  <p className="text-secondary font-black text-[11px] uppercase tracking-widest mb-6">Academic Excellence</p>
+                  <div className="mt-auto w-full pt-4 border-t border-gray-100 flex items-center justify-center gap-2">
+                    <Sparkles className="text-secondary" size={14} />
+                    <span className="text-[10px] font-black uppercase tracking-[0.2em] text-primary">Class of 2025</span>
                   </div>
                 </div>
               </div>

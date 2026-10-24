@@ -30,9 +30,9 @@ const Results: React.FC = () => {
   ];
 
   const toppers = [
-    { name: "Aditi Sharma", stream: "Science", score: "98.4%", image: "/images/homeAcademics.JPG" },
-    { name: "Rohan Hegde", stream: "Commerce", score: "97.8%", image: "/images/homeAcademics.JPG" },
-    { name: "Sanya Malhotra", stream: "Humanities", score: "98.1%", image: "/images/homeAcademics.JPG" }
+    { name: "Chandu Reddy", stream: "Academic Excellence", score: "93%", image: "/images/toppers-2025/Chandu Reddy.jpeg" },
+    { name: "Himanshu Kumar Sah", stream: "Academic Excellence", score: "91%", image: "/images/toppers-2025/Himanshu Kamar sah.jpeg" },
+    { name: "Rakshitha Shankar", stream: "Academic Excellence", score: "84%", image: "/images/toppers-2025/Rakshitha Sankar.jpeg" }
   ];
 
   const competitiveExamStats = [
@@ -135,24 +135,26 @@ const Results: React.FC = () => {
              <p className="text-black">The faces behind the scores—recognizing the hard work and dedication of our academic stars.</p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
             {toppers.map((topper, i) => (
               <div key={i} className="reveal group" style={{ transitionDelay: `${i * 150}ms` }}>
-                <div className="bg-white rounded-[3.5rem] p-4 border border-gray-100 shadow-sm hover:shadow-2xl transition-all duration-500 h-full flex flex-col items-center text-center">
-                  <div className="relative w-full h-80 rounded-[3rem] overflow-hidden mb-8">
-                     <img src={topper.image} className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" alt={topper.name} />
-                     <div className="absolute inset-0 bg-primary/20 mix-blend-multiply opacity-0 group-hover:opacity-100 transition-opacity"></div>
-                     <div className="absolute bottom-6 left-1/2 -translate-x-1/2">
-                        <span className="bg-secondary text-white px-6 py-2 rounded-full font-black text-[10px] uppercase tracking-widest shadow-xl">
-                           {topper.score}
-                        </span>
+                <div className="bg-white rounded-[2.5rem] p-6 border border-gray-100 shadow-md hover:shadow-2xl transition-all duration-500 h-full flex flex-col items-center text-center">
+                  <div className="relative w-full aspect-[4/5] rounded-[2rem] overflow-hidden mb-6 bg-gray-50 border border-gray-100 shadow-inner">
+                     <img 
+                       src={topper.image} 
+                       className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" 
+                       alt={topper.name} 
+                     />
+                     <div className="absolute top-3.5 right-3.5 bg-secondary text-white px-3.5 py-1.5 rounded-full font-black text-xs uppercase tracking-wider shadow-lg flex items-center gap-1.5 z-10">
+                        <Sparkles size={12} />
+                        <span>{topper.score}</span>
                      </div>
                   </div>
-                  <h3 className="text-2xl font-serif font-bold text-primary mb-2 italic">{topper.name}</h3>
-                  <p className="text-black font-bold text-[10px] uppercase tracking-widest mb-6">{topper.stream} Stream</p>
-                  <div className="mt-auto w-full pt-6 border-t border-gray-50 flex items-center justify-center gap-2">
+                  <h3 className="text-2xl font-serif font-bold text-primary mb-1 italic">{topper.name}</h3>
+                  <p className="text-secondary font-black text-[11px] uppercase tracking-widest mb-6">Academic Excellence</p>
+                  <div className="mt-auto w-full pt-4 border-t border-gray-100 flex items-center justify-center gap-2">
                      <Sparkles className="text-secondary" size={14} />
-                     <span className="text-[9px] font-black uppercase tracking-[0.2em] text-primary">Class of 2024</span>
+                     <span className="text-[10px] font-black uppercase tracking-[0.2em] text-primary">Class of 2025</span>
                   </div>
                 </div>
               </div>

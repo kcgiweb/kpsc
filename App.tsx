@@ -84,6 +84,7 @@ const App: React.FC = () => {
               <Route path="/academics/assessment" element={<Assessment />} />
               <Route path="/academics/holidays" element={<Holidays />} />
               <Route path="/academics/library" element={<Library />} />
+              <Route path="/academics/results" element={<Results />} />
               <Route path="/academics/*" element={<GenericPage />} />
               
               {/* Infrastructure */}
