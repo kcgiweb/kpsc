@@ -189,14 +189,14 @@ const Awards: React.FC = () => {
                 <div className="flex items-center gap-6 p-6 rounded-3xl bg-orange-50 border border-orange-100/50 hover:shadow-md transition-shadow">
                   <div className="w-14 h-14 rounded-full bg-orange-200/50 flex items-center justify-center text-orange-600 font-black shrink-0 text-xl border border-orange-300">1</div>
                   <div>
-                    <h4 className="font-bold text-xl text-primary mb-1">Category 5 — Operations Star Award</h4>
+                    <h4 className="font-bold text-xl text-primary mb-1">Category 5: Operations Star Award</h4>
                     <p className="text-black/70 text-lg font-medium">PROWDARAJU .M G</p>
                   </div>
                 </div>
                 <div className="flex items-center gap-6 p-6 rounded-3xl bg-blue-50 border border-blue-100/50 hover:shadow-md transition-shadow">
                   <div className="w-14 h-14 rounded-full bg-blue-200/50 flex items-center justify-center text-blue-600 font-black shrink-0 text-xl border border-blue-300">2</div>
                   <div>
-                    <h4 className="font-bold text-xl text-primary mb-1">Category 3 — Champion Scholastic Educator Award</h4>
+                    <h4 className="font-bold text-xl text-primary mb-1">Category 3: Champion Scholastic Educator Award</h4>
                     <p className="text-black/70 text-lg font-medium">SHOBHA AUJIKAR</p>
                   </div>
                 </div>
@@ -352,7 +352,7 @@ const Awards: React.FC = () => {
               <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  Apply for Admission
               </Link>
-              <button className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all flex items-center gap-3">
+              <button type="button" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all flex items-center gap-3">
                  <Download size={16} /> Achievement Report 2024
               </button>
            </div>

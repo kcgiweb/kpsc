@@ -1,5 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
+import { Helmet } from 'react-helmet-async';
 import SEO from '../components/SEO';
 import { 
   Search, ChevronDown, HelpCircle, MessageCircle, 
@@ -107,6 +108,22 @@ const Faqs: React.FC = () => {
   return (
     <main className="bg-white min-h-screen">
       <SEO title="Faqs" />
+      <Helmet>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": faqs.map(f => ({
+              "@type": "Question",
+              "name": f.question,
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": f.answer
+              }
+            }))
+          })}
+        </script>
+      </Helmet>
       {/* Editorial Hero */}
       <section className="relative h-[50vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
@@ -137,9 +154,12 @@ const Faqs: React.FC = () => {
             <div className="lg:w-1/4">
                <div className="sticky top-32 space-y-8 reveal">
                   <div className="relative">
+                    <label htmlFor="faq-search" className="sr-only">Search questions</label>
                     <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-black" size={18} />
                     <input 
+                      id="faq-search"
                       type="text" 
+                      aria-label="Search questions"
                       placeholder="Search questions..." 
                       className="w-full pl-12 pr-6 py-4 rounded-2xl bg-white border border-gray-100 shadow-sm focus:outline-none focus:ring-4 focus:ring-secondary/10 focus:border-secondary transition-all text-sm font-medium"
                       value={searchQuery}
@@ -153,6 +173,7 @@ const Faqs: React.FC = () => {
                         {categories.map((cat) => (
                            <button
                              key={cat.name}
+                             type="button"
                              onClick={() => { setActiveCategory(cat.name); setOpenIndex(0); }}
                              className={`w-full flex items-center justify-between px-6 py-4 rounded-2xl transition-all group ${
                                activeCategory === cat.name 
@@ -200,6 +221,7 @@ const Faqs: React.FC = () => {
                       }`}
                     >
                       <button 
+                        type="button"
                         onClick={() => toggleAccordion(i)}
                         className="w-full flex items-center justify-between px-8 py-8 text-left"
                       >
@@ -233,7 +255,7 @@ const Faqs: React.FC = () => {
                     <div className="py-32 text-center bg-white rounded-[3rem] border border-dashed border-gray-200">
                        <Search className="mx-auto text-black mb-8" size={80} />
                        <h3 className="text-2xl font-serif font-bold text-black">No results for "{searchQuery}"</h3>
-                       <button onClick={() => {setSearchQuery(''); setActiveCategory('All');}} className="mt-6 text-secondary font-black uppercase tracking-widest text-xs underline underline-offset-4">Reset filters</button>
+                       <button type="button" onClick={() => {setSearchQuery(''); setActiveCategory('All');}} className="mt-6 text-secondary font-black uppercase tracking-widest text-xs underline underline-offset-4">Reset filters</button>
                     </div>
                   )}
                </div>

@@ -21,8 +21,9 @@ const AdmissionsPopup: React.FC = () => {
       <div className="bg-white rounded-[2rem] shadow-2xl w-full max-w-lg relative overflow-hidden animate-zoom-in border-4 border-secondary/20">
         
         {/* Close Button */}
-        <button 
+        <button type="button" 
           onClick={closePopup}
+          aria-label="Close admissions dialog"
           className="absolute top-4 right-4 w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-500 hover:bg-red-50 hover:text-red-500 transition-all z-10"
         >
           <X size={20} />

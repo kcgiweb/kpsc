@@ -27,7 +27,7 @@ const Media: React.FC = () => {
     {
       title: "Visual Gallery",
       path: "/media/gallery",
-      desc: "A rich tapestry of life at KPS—capturing sports, arts, and everyday brilliance.",
+      desc: "A rich tapestry of life at KPS, capturing sports, arts, and everyday brilliance.",
       icon: ImageIcon,
       accent: "text-blue-500",
       bg: "bg-blue-50"
@@ -42,7 +42,7 @@ const Media: React.FC = () => {
     },
     {
       title: "Educational Blogs",
-      path: "/media/blogs",
+      path: "/media/news",
       desc: "Insights from our educators on pedagogy, parenting, and student well-being.",
       icon: MessageSquare,
       accent: "text-orange-500",
@@ -50,7 +50,7 @@ const Media: React.FC = () => {
     },
     {
       title: "KPS Walkathon",
-      path: "/media/walkathon",
+      path: "/media/gallery",
       desc: "Our annual community outreach initiative promoting fitness and social awareness.",
       icon: Footprints,
       accent: "text-green-500",
@@ -237,7 +237,7 @@ const Media: React.FC = () => {
                    For media enquiries, interview requests with the management, or high-resolution brand assets, please reach out to our communications department. We maintain an open-door policy for credible institutional reporting.
                  </p>
                  <div className="flex flex-wrap gap-4">
-                    <button className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+                    <button type="button" className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                        Media Kit Download
                     </button>
                     <Link to="/contact" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">

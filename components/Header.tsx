@@ -32,19 +32,19 @@ const Header: React.FC = () => {
           <div className="flex items-center space-x-2"><Mail size={12} className="text-secondary" /> <span>Info@kpscbse.edu.in</span></div>
         </div>
         <div className="flex items-center space-x-4">
-          <a href="https://www.facebook.com/share/1Hj2pKYsVa/" target="_blank" rel="noopener noreferrer"><Facebook size={14} className="hover:text-secondary cursor-pointer" /></a>
-          <a href="https://www.instagram.com/kpscbse?igsh=ZnB5cm4ya2p6bXBt" target="_blank" rel="noopener noreferrer"><Instagram size={14} className="hover:text-secondary cursor-pointer" /></a>
-          <a href="https://youtube.com/@kps_cbse?si=-KFwPAut3yTHvs1a" target="_blank" rel="noopener noreferrer"><Youtube size={14} className="hover:text-secondary cursor-pointer" /></a>
-          <a href="https://www.linkedin.com/company/karnataka-public-school-kps/" target="_blank" rel="noopener noreferrer"><Linkedin size={14} className="hover:text-secondary cursor-pointer" /></a>
+          <a href="https://www.facebook.com/share/1Hj2pKYsVa/" target="_blank" rel="noopener noreferrer" aria-label="Visit our Facebook page"><Facebook size={14} className="hover:text-secondary cursor-pointer" /></a>
+          <a href="https://www.instagram.com/kpscbse?igsh=ZnB5cm4ya2p6bXBt" target="_blank" rel="noopener noreferrer" aria-label="Visit our Instagram page"><Instagram size={14} className="hover:text-secondary cursor-pointer" /></a>
+          <a href="https://youtube.com/@kps_cbse?si=-KFwPAut3yTHvs1a" target="_blank" rel="noopener noreferrer" aria-label="Visit our YouTube channel"><Youtube size={14} className="hover:text-secondary cursor-pointer" /></a>
+          <a href="https://www.linkedin.com/company/karnataka-public-school-kps/" target="_blank" rel="noopener noreferrer" aria-label="Visit our LinkedIn page"><Linkedin size={14} className="hover:text-secondary cursor-pointer" /></a>
         </div>
       </div>
 
       <header className={`fixed w-full z-50 transition-all duration-500 ${scrolled ? 'glass-header py-2 shadow-xl top-0' : 'bg-transparent py-6 lg:top-10'
         }`}>
         <div className="container mx-auto px-4 flex items-center justify-between">
-          <Link to="/" className="flex items-center space-x-3 group">
+          <Link to="/" className="flex items-center space-x-3 group" aria-label="Karnataka Public School Home">
             <div className="w-64 h-20 flex items-center justify-start transition-transform group-hover:scale-105 mr-8">
-              <img src="/images/kps-logo.png" alt="KPS Logo" className="w-full h-full object-contain object-left" />
+              <img src="/images/kps-logo.png" alt="KPS Logo" width="256" height="80" fetchPriority="high" className="w-full h-full object-contain object-left" />
             </div>
           </Link>
 
@@ -76,6 +76,7 @@ const Header: React.FC = () => {
                       <Link
                         key={child.path}
                         to={child.path}
+                        aria-label={`${item.label} - ${child.label}`}
                         className="block px-8 py-3 text-[11px] font-bold uppercase tracking-wider text-black hover:bg-gray-50 hover:text-primary transition-all border-b border-gray-50 last:border-0"
                       >
                         {child.label}
@@ -96,8 +97,9 @@ const Header: React.FC = () => {
           </nav>
 
           {/* Mobile Toggle */}
-          <button
+          <button type="button"
             className="xl:hidden p-2 z-[80] relative"
+            aria-label={isOpen ? "Close navigation menu" : "Open navigation menu"}
             onClick={() => setIsOpen(!isOpen)}
           >
             {isOpen ? (

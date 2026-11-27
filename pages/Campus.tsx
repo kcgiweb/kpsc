@@ -51,7 +51,7 @@ const Campus: React.FC = () => {
             25 acres of lush sanctuary, engineered for intellectual curiosity and physical vitality.
           </p>
           <div className="mt-12 reveal delay-300">
-             <button className="bg-white/10 backdrop-blur-md border border-white/20 text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all flex items-center mx-auto group">
+             <button type="button" className="bg-white/10 backdrop-blur-md border border-white/20 text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all flex items-center mx-auto group">
                 <Play className="mr-3 fill-white" size={16} /> Virtual Campus Tour
              </button>
           </div>
@@ -65,7 +65,7 @@ const Campus: React.FC = () => {
               <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Architecture of Mind</h4>
               <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight">A Blueprint for Excellence.</h2>
               <p className="text-black leading-relaxed">
-                Designed by international award-winning architects, our campus follows the principle of "Biophilic Learning"—connecting students with nature to boost cognitive function and reduce stress.
+                Designed by international award-winning architects, our campus follows the principle of "Biophilic Learning", connecting students with nature to boost cognitive function and reduce stress.
               </p>
            </div>
 
@@ -123,7 +123,7 @@ const Campus: React.FC = () => {
                      <p className="text-black mb-10 leading-relaxed">
                         Download our high-resolution interactive master plan to explore every wing, lab, and green space on the campus.
                      </p>
-                     <button className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl w-full sm:w-auto">
+                     <button type="button" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl w-full sm:w-auto">
                         Download Master Plan PDF
                      </button>
                   </div>

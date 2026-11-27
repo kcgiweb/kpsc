@@ -1,6 +1,7 @@
 import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useLocation } from 'react-router-dom';
+import { SITE_URL, getRouteMeta, canonicalPath } from './seoMeta';
 
 interface SEOProps {
   title?: string;
@@ -8,6 +9,7 @@ interface SEOProps {
   name?: string;
   type?: string;
   image?: string;
+  noindex?: boolean;
 }
 
 const SEO: React.FC<SEOProps> = ({ 
@@ -15,18 +17,20 @@ const SEO: React.FC<SEOProps> = ({
   description, 
   name, 
   type, 
-  image 
+  image,
+  noindex
 }) => {
   const location = useLocation();
-  const domain = 'https://kpschool.edu.in'; // Replace with actual domain when ready
-  const url = `${domain}${location.pathname}`;
+  const domain = SITE_URL;
+  const url = `${domain}${canonicalPath(location.pathname)}`;
+  const routeMeta = noindex ? undefined : getRouteMeta(location.pathname);
 
   const defaultTitle = "Karnataka Public School";
   const defaultDescription = "Karnataka Public School is a progressive institution committed to academic excellence and holistic development. Ranked among top CBSE schools.";
-  const defaultImage = `${domain}/images/homeGallery1.jpg`;
+  const defaultImage = `${domain}/images/og-image.jpg`;
   
-  const siteTitle = title ? `${title} | KPS` : defaultTitle;
-  const siteDescription = description || defaultDescription;
+  const siteTitle = routeMeta?.title ?? (title ? `${title} | KPS` : defaultTitle);
+  const siteDescription = routeMeta?.description ?? description ?? defaultDescription;
   const siteImage = image ? (image.startsWith('http') ? image : `${domain}${image}`) : defaultImage;
 
   return (
@@ -34,7 +38,7 @@ const SEO: React.FC<SEOProps> = ({
       {/* Standard metadata tags */}
       <title>{siteTitle}</title>
       <meta name='description' content={siteDescription} />
-      <link rel="canonical" href={url} />
+      {noindex ? <meta name="robots" content="noindex, follow" /> : <link rel="canonical" href={url} />}
 
       {/* Open Graph tags for Facebook, LinkedIn, etc. */}
       <meta property="og:title" content={siteTitle} />

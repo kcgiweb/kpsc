@@ -85,7 +85,7 @@ const Contact: React.FC = () => {
                   <h3 className="text-2xl font-serif font-bold text-primary mb-4">{item.title}</h3>
                   <p className="text-black text-sm leading-relaxed mb-8">{item.desc}</p>
                   <p className="text-xl font-black text-primary mb-10 group-hover:text-secondary transition-colors">{item.val}</p>
-                  <button className="mt-auto px-8 py-3 rounded-full border-2 border-primary/10 text-primary font-black text-[10px] uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
+                  <button type="button" className="mt-auto px-8 py-3 rounded-full border-2 border-primary/10 text-primary font-black text-[10px] uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
                     {item.action}
                   </button>
                 </div>
@@ -140,7 +140,7 @@ const Contact: React.FC = () => {
                     <div className="bg-white p-8 rounded-[2rem] shadow-2xl flex flex-col items-center">
                        <MapPin className="text-secondary mb-4 animate-bounce" size={48} />
                        <h4 className="text-primary font-black uppercase text-xs tracking-widest mb-4">Karnataka Public School</h4>
-                       <button className="bg-primary text-white px-6 py-3 rounded-full text-[10px] font-black uppercase tracking-widest hover:bg-secondary transition-all">
+                       <button type="button" className="bg-primary text-white px-6 py-3 rounded-full text-[10px] font-black uppercase tracking-widest hover:bg-secondary transition-all">
                           Get Directions
                        </button>
                     </div>
@@ -227,10 +227,10 @@ const Contact: React.FC = () => {
         <div className="container mx-auto px-6 reveal">
            <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">The journey of excellence <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">starts with a conversation.</span></h2>
            <div className="flex flex-wrap justify-center gap-6">
-              <button className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+              <button type="button" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  Request a Call Back
               </button>
-              <button className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+              <button type="button" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
                  Our FAQ Library
               </button>
            </div>

@@ -64,7 +64,7 @@ const VisionMission: React.FC = () => {
     },
     {
       title: "Future Readiness",
-      desc: "Equip learners with essential 21st century skills—critical thinking, communication, collaboration, digital literacy, problem solving, and leadership—to thrive in a global society.",
+      desc: "Equip learners with essential 21st century skills (critical thinking, communication, collaboration, digital literacy, problem solving, and leadership) to thrive in a global society.",
       icon: Rocket,
       color: "text-indigo-600",
       bg: "bg-indigo-50"

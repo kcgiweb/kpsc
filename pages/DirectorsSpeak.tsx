@@ -1,5 +1,6 @@
 
 import React, { useEffect } from 'react';
+import { Helmet } from 'react-helmet-async';
 import SEO from '../components/SEO';
 import { Quote, Award, BookOpen, Star, Linkedin, Mail, ShieldCheck, TrendingUp, Users } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -28,6 +29,48 @@ const DirectorsSpeak: React.FC = () => {
   return (
     <main className="bg-white">
       <SEO title="Directors Speak" />
+      <Helmet>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@graph": [
+              {
+                "@type": "Person",
+                "name": "Prof. Basavaraj Ramanal",
+                "jobTitle": "Chairman",
+                "worksFor": {
+                  "@type": "School",
+                  "name": "Karnataka Public School",
+                  "url": "https://www.kpscbse.edu.in/"
+                },
+                "image": "https://www.kpscbse.edu.in/images/Chairman_dml3ot.png"
+              },
+              {
+                "@type": "Person",
+                "name": "Smt. Suvarna Basavaraj Ramanal",
+                "jobTitle": "Chairperson",
+                "worksFor": {
+                  "@type": "School",
+                  "name": "Karnataka Public School",
+                  "url": "https://www.kpscbse.edu.in/"
+                },
+                "image": "https://www.kpscbse.edu.in/images/download_3_gzxfum_abause.png"
+              },
+              {
+                "@type": "Person",
+                "name": "Mr. Pradeep Ramnal",
+                "jobTitle": "Chief Operating Officer",
+                "worksFor": {
+                  "@type": "School",
+                  "name": "Karnataka Public School",
+                  "url": "https://www.kpscbse.edu.in/"
+                },
+                "image": "https://www.kpscbse.edu.in/images/coo_uycfyc.png"
+              }
+            ]
+          })}
+        </script>
+      </Helmet>
       {/* Premium Hero */}
       <section className="relative h-[50vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
@@ -73,7 +116,7 @@ const DirectorsSpeak: React.FC = () => {
                   "It gives me immense pride and joy to welcome you to Karnataka Public School, an institution built on the foundation of quality education, strong values, and a commitment to holistic development. Our journey has always been guided by the belief that education is not merely about academic achievement, but about shaping responsible, thoughtful, and confident individuals who contribute meaningfully to society."
                 </p>
                 <p>
-                  At Karnataka Public School, we strive to create an environment where every child feels inspired to explore, learn, and grow. Our dedicated team of educators works tirelessly to ensure that students receive a balanced education—one that sharpens their intellect, nurtures their talents, strengthens character, and prepares them for the challenges of the future.
+                  At Karnataka Public School, we strive to create an environment where every child feels inspired to explore, learn, and grow. Our dedicated team of educators works tirelessly to ensure that students receive a balanced education: one that sharpens their intellect, nurtures their talents, strengthens character, and prepares them for the challenges of the future.
                 </p>
                 <p>
                   We take pride in offering modern infrastructure, activity rich classrooms, and a curriculum aligned with CBSE standards. But more importantly, we take pride in the culture of care, respect, and collaboration that defines our school community.

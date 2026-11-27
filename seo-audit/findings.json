@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "client_name": "Karnataka Public School",
+    "url": "https://www.kpscbse.edu.in",
+    "date": "November 2026",
+    "agency_name": "KCGI Web",
+    "agency_url": "",
+    "business_model": "B2C Local",
+    "market": "Yelahanka / Hegde Nagar, North Bengaluru",
+    "launch_status": "live"
+  },
+  "brand": {
+    "primary": "#6A0030",
+    "secondary": "#F7961E",
+    "accent": "#8A1A72",
+    "source": "Tailwind theme tokens in the live site and repo"
+  },
+  "executive_summary": {
+    "market_context": "Parents choosing a CBSE school in North Bengaluru search by locality (Yelahanka, Hegde Nagar, Chokkanahalli, Jakkur) and compare on Google Maps, where reviews and ratings decide the shortlist. Chains like EuroSchool (801 Google reviews), Narayana and ORCHIDS hold the broad terms; the next-door Sofia Public School (4.7, 103 reviews) is the closest direct rival. KPS has 21 years of history, a 2-acre campus and fees that listing sites show among the lowest in its area  -  but the site hides almost all of that from Google.",
+    "verdict": "The site is attractive and has real content across 40 pages, but a broken canonical tag tells Google that every page belongs to a domain that does not exist. Fix four blockers this week, then win on locality pages, fees transparency and Google reviews.",
+    "key_points": [
+      "Every page's canonical tag points to kpschool.edu.in  -  a domain that doesn't resolve  -  which can stop Google indexing the real site",
+      "No robots.txt, no sitemap.xml, no school schema; all content is rendered by JavaScript only",
+      "Every page shares one meta description and titles like 'Home | KPS'; the homepage H1 is 'Explore KPS Gallery'",
+      "Not named in Google's AI answer for 'best cbse school in yelahanka'; named only in a fees answer, from aggregator data"
+    ]
+  },
+  "business_overview": {
+    "summary": "Co-ed CBSE day school (Pre-Nursery to Class 10) on Hegde Nagar Main Road, Chokkanahalli, founded in 2005 and run by Akola Education Society. Leads with academic results, awards and holistic development; admissions run through the KCGI portal.",
+    "services": ["Pre-primary (Pre-Nursery–UKG)", "Primary (Classes 1–5)", "Middle school (6–8)", "Secondary CBSE (9–10)", "School transport", "Sports & co-curricular programme"],
+    "areas_served": ["Chokkanahalli", "Hegde Nagar", "Yelahanka", "Jakkur", "Thanisandra", "Kogilu", "Bellahalli"],
+    "site_status": "Live React single-page app on Vercel at kpscbse.edu.in; about 40 routes; an uncommitted local build adds Tailwind compilation and new home content.",
+    "issues": [
+      {"issue": "Canonical tag points to a non-existent domain", "severity": "blocker", "detail": "SEO.tsx hard-codes https://kpschool.edu.in; that domain returns NXDOMAIN. Measured on the live homepage."},
+      {"issue": "15 dead footer links incl. Privacy Policy and Terms", "severity": "blocker", "detail": "Footer columns and both legal links use to=\"#\"."},
+      {"issue": "Phone numbers are not tappable", "severity": "high", "detail": "Three numbers in the footer are plain text with no tel: links  -  on mobile, parents can't tap to call."},
+      {"issue": "Local build ships 9 MB hero images", "severity": "high", "detail": "homeGallery1.jpg is 9.1 MB in the repo vs 535 KB live; it is also the default share image."}
+    ]
+  },
+  "competitors": [
+    {"name": "EuroSchool North Campus", "url": "https://www.euroschoolindia.com/school/bengaluru/north-campus/", "hq": "Bellahalli, Kogilu Main Rd", "scale": "National chain", "differentiator": "Big campus, pool, Times School Survey ranking.", "strengths": "Dozens of 'best CBSE school in Yelahanka' pages; named in the Google AI answer.", "weaknesses": "Pages are chain-templated; fees not published on page.", "reviews": {"count": 801, "rating": 4.5, "source": "Google (Nov 2026)"}},
+    {"name": "VIBGYOR High Yelahanka", "url": "https://www.vibgyorhigh.com", "hq": "Singanayakanahalli", "scale": "National chain", "differentiator": "AC classrooms, splash pool, skating.", "strengths": "Top listing in the AI answer for 'best cbse school in yelahanka'.", "weaknesses": "Premium fees; campus is off Doddaballapura Rd, far from Hegde Nagar.", "reviews": {"count": 164, "rating": 4.7, "source": "Google (Nov 2026)"}},
+    {"name": "Narayana School Yelahanka New Town", "url": "https://narayanaschools.in/bengaluru/yelahanka", "hq": "Kaveri Layout", "scale": "National chain", "differentiator": "Exam / IIT-foundation focus.", "strengths": "Localized chain landing page; strong review volume.", "weaknesses": "Generic content; little about the campus itself.", "reviews": {"count": 275, "rating": 4.2, "source": "Google (Nov 2026)"}},
+    {"name": "Sofia Public School", "url": "", "hq": "63/2 Chokkanahalli, Hegde Nagar Rd", "scale": "Local, same road", "differentiator": "Discipline and value-based learning.", "strengths": "4.7 rating; named in both AI answers checked.", "weaknesses": "Thin web presence.", "reviews": {"count": 103, "rating": 4.7, "source": "Google (Nov 2026)"}},
+    {"name": "Presidency School Bangalore North", "url": "https://presidencyschools.org/our-schools/presidency-school-yelahanka/", "hq": "Avalahalli, Yelahanka", "scale": "Regional group", "differentiator": "Pre-KG to XII, sports coaching.", "strengths": "Named in AI answer; listed on all aggregators.", "weaknesses": "Group-site page, little locality content.", "reviews": {"count": 198, "rating": 4.2, "source": "Google via Skoolz (Nov 2024, dated)"}},
+    {"name": "ORCHIDS The International School (Jakkur)", "url": "https://www.orchidsinternationalschool.com", "hq": "Sampigehalli, Jakkur", "scale": "National chain", "differentiator": "Activity-based CBSE.", "strengths": "Branch pages per campus; heavy paid presence.", "weaknesses": "Templated branch pages.", "reviews": {"count": 233, "rating": 4.3, "source": "Google (Nov 2026)"}},
+    {"name": "Capitol Public School", "url": "", "hq": "Agrahara, Jakkur", "scale": "Local", "differentiator": "Montessori to Grade 10.", "strengths": "GBP name includes 'Top CBSE School in Jakkur'.", "weaknesses": "Small review base.", "reviews": {"count": 82, "rating": 4.6, "source": "Google (Nov 2026)"}}
+  ],
+  "feature_matrix": {
+    "features": ["Locality pages", "Fees online", "School schema", "Blog / news", "GBP reviews 100+", "Cited by AI"],
+    "rows": [
+      {"name": "Karnataka Public School", "is_client": true, "values": ["no", "no", "no", "partial", "no", "partial"]},
+      {"name": "EuroSchool North", "values": ["yes", "no", "partial", "yes", "yes", "yes"]},
+      {"name": "VIBGYOR Yelahanka", "values": ["partial", "no", "partial", "yes", "yes", "yes"]},
+      {"name": "Narayana Yelahanka", "values": ["partial", "no", "partial", "yes", "yes", "no"]},
+      {"name": "Sofia Public School", "values": ["no", "no", "no", "no", "yes", "yes"]},
+      {"name": "Presidency North", "values": ["no", "no", "partial", "yes", "yes", "yes"]},
+      {"name": "ORCHIDS Jakkur", "values": ["partial", "no", "partial", "yes", "yes", "yes"]}
+    ]
+  },
+  "keywords": [
+    {"keyword": "cbse school in yelahanka", "tier": 1, "intent": "Transactional", "difficulty": "HIGH", "target_page": "Homepage + GBP", "ai_overview": true},
+    {"keyword": "best cbse school in yelahanka", "tier": 1, "intent": "Commercial", "difficulty": "HIGH", "target_page": "Homepage", "ai_overview": true},
+    {"keyword": "cbse school near me", "tier": 1, "intent": "Transactional", "difficulty": "HIGH", "target_page": "GBP", "ai_overview": false},
+    {"keyword": "cbse schools in north bangalore", "tier": 1, "intent": "Commercial", "difficulty": "HIGH", "target_page": "Homepage", "ai_overview": false},
+    {"keyword": "school admission yelahanka 2027-28", "tier": 1, "intent": "Transactional", "difficulty": "MEDIUM", "target_page": "/admissions", "ai_overview": false},
+    {"keyword": "karnataka public school yelahanka", "tier": 1, "intent": "Navigational", "difficulty": "LOW", "target_page": "Homepage", "ai_overview": true},
+    {"keyword": "cbse school in hegde nagar", "tier": 2, "intent": "Transactional", "difficulty": "LOW", "target_page": "/schools/hegde-nagar", "ai_overview": false},
+    {"keyword": "cbse school in chokkanahalli", "tier": 2, "intent": "Transactional", "difficulty": "LOW", "target_page": "/schools/chokkanahalli", "ai_overview": false},
+    {"keyword": "cbse school near jakkur", "tier": 2, "intent": "Transactional", "difficulty": "MEDIUM", "target_page": "/schools/jakkur", "ai_overview": false},
+    {"keyword": "cbse school near thanisandra", "tier": 2, "intent": "Transactional", "difficulty": "MEDIUM", "target_page": "/schools/thanisandra", "ai_overview": false},
+    {"keyword": "school near kogilu", "tier": 2, "intent": "Transactional", "difficulty": "LOW", "target_page": "/schools/kogilu", "ai_overview": false},
+    {"keyword": "cbse school near bellahalli", "tier": 2, "intent": "Transactional", "difficulty": "LOW", "target_page": "/infrastructure/transport", "ai_overview": false},
+    {"keyword": "school bus route hegde nagar yelahanka", "tier": 2, "intent": "Transactional", "difficulty": "LOW", "target_page": "/infrastructure/transport", "ai_overview": false},
+    {"keyword": "cbse school near rk hegde nagar", "tier": 2, "intent": "Transactional", "difficulty": "LOW", "target_page": "/schools/hegde-nagar", "ai_overview": false},
+    {"keyword": "affordable cbse school yelahanka fees", "tier": 3, "intent": "Transactional", "difficulty": "LOW", "target_page": "/admissions/fees", "ai_overview": true},
+    {"keyword": "cbse school hegde nagar fees", "tier": 3, "intent": "Transactional", "difficulty": "LOW", "target_page": "/admissions/fees", "ai_overview": true},
+    {"keyword": "nursery admission yelahanka", "tier": 3, "intent": "Transactional", "difficulty": "MEDIUM", "target_page": "/admissions/pre-primary", "ai_overview": false},
+    {"keyword": "lkg admission near hegde nagar", "tier": 3, "intent": "Transactional", "difficulty": "LOW", "target_page": "/admissions/pre-primary", "ai_overview": false},
+    {"keyword": "class 9 admission cbse school yelahanka", "tier": 3, "intent": "Transactional", "difficulty": "LOW", "target_page": "/admissions/process", "ai_overview": false},
+    {"keyword": "mid year school admission bangalore cbse", "tier": 3, "intent": "Transactional", "difficulty": "LOW", "target_page": "/admissions/faqs", "ai_overview": false},
+    {"keyword": "cbse school with transport yelahanka", "tier": 3, "intent": "Transactional", "difficulty": "LOW", "target_page": "/infrastructure/transport", "ai_overview": false},
+    {"keyword": "school campus visit yelahanka", "tier": 3, "intent": "Transactional", "difficulty": "LOW", "target_page": "/contact", "ai_overview": false},
+    {"keyword": "cbse class 10 results yelahanka school", "tier": 3, "intent": "Commercial", "difficulty": "LOW", "target_page": "/academics/results", "ai_overview": false},
+    {"keyword": "school with 2 acre campus north bangalore", "tier": 3, "intent": "Commercial", "difficulty": "LOW", "target_page": "/infrastructure/campus", "ai_overview": false},
+    {"keyword": "how to choose a cbse school in bangalore", "tier": 4, "intent": "Informational", "difficulty": "MEDIUM", "target_page": "Blog", "ai_overview": true},
+    {"keyword": "cbse vs state board karnataka", "tier": 4, "intent": "Informational", "difficulty": "HIGH", "target_page": "Blog", "ai_overview": true},
+    {"keyword": "cbse vs icse which is better", "tier": 4, "intent": "Informational", "difficulty": "HIGH", "target_page": "Blog", "ai_overview": true},
+    {"keyword": "nursery admission age bangalore 2027", "tier": 4, "intent": "Informational", "difficulty": "MEDIUM", "target_page": "Blog", "ai_overview": true},
+    {"keyword": "documents required for school admission karnataka", "tier": 4, "intent": "Informational", "difficulty": "LOW", "target_page": "Blog / FAQs", "ai_overview": true},
+    {"keyword": "school fees in north bangalore", "tier": 4, "intent": "Informational", "difficulty": "MEDIUM", "target_page": "Blog", "ai_overview": true},
+    {"keyword": "rte admission bangalore", "tier": 4, "intent": "Informational", "difficulty": "MEDIUM", "target_page": "Blog", "ai_overview": true},
+    {"keyword": "cbse class 10 exam pattern 2027", "tier": 4, "intent": "Informational", "difficulty": "HIGH", "target_page": "Blog", "ai_overview": true},
+    {"keyword": "school timings cbse bangalore", "tier": 4, "intent": "Informational", "difficulty": "LOW", "target_page": "/school/timings", "ai_overview": false},
+    {"keyword": "school uniform list cbse yelahanka", "tier": 4, "intent": "Informational", "difficulty": "LOW", "target_page": "/school/uniform", "ai_overview": false},
+    {"keyword": "questions to ask on a school visit", "tier": 4, "intent": "Informational", "difficulty": "MEDIUM", "target_page": "Blog", "ai_overview": true},
+    {"keyword": "best schools in yelahanka with low fees", "tier": 3, "intent": "Commercial", "difficulty": "LOW", "target_page": "/admissions/fees", "ai_overview": true},
+    {"keyword": "co-ed cbse school chokkanahalli", "tier": 2, "intent": "Transactional", "difficulty": "LOW", "target_page": "/schools/chokkanahalli", "ai_overview": false},
+    {"keyword": "cbse school near yelahanka new town", "tier": 2, "intent": "Transactional", "difficulty": "MEDIUM", "target_page": "/schools/yelahanka", "ai_overview": false},
+    {"keyword": "pre primary school hegde nagar", "tier": 2, "intent": "Transactional", "difficulty": "LOW", "target_page": "/admissions/pre-primary", "ai_overview": false},
+    {"keyword": "school awards bangalore cbse", "tier": 4, "intent": "Informational", "difficulty": "LOW", "target_page": "/achievements/awards", "ai_overview": false}
+  ],
+  "technical": [
+    {"category": "Page Structure", "check": "Real URLs per section", "rating": "PASS", "finding": "About 40 routed pages (about, academics, infrastructure, admissions, achievements).", "basis": "observed"},
+    {"category": "Page Structure", "check": "Catch-all route", "rating": "FAIL", "finding": "Any unknown URL renders 'Generic Page' with status 200  -  infinite soft-404s.", "basis": "observed"},
+    {"category": "Title Tags", "check": "Descriptive titles", "rating": "FAIL", "finding": "Titles are 'Home | KPS', 'Faqs | KPS'  -  no CBSE, Yelahanka or school name.", "basis": "measured"},
+    {"category": "Meta Descriptions", "check": "Unique descriptions", "rating": "FAIL", "finding": "No page passes a description; all 40 share one default.", "basis": "observed"},
+    {"category": "Heading Hierarchy", "check": "Homepage H1", "rating": "FAIL", "finding": "Only H1 is 'Explore KPS Gallery'.", "basis": "measured"},
+    {"category": "Structured Data", "check": "School / LocalBusiness schema", "rating": "FAIL", "finding": "No JSON-LD anywhere.", "basis": "observed"},
+    {"category": "Internal Linking & Navigation", "check": "Footer links", "rating": "FAIL", "finding": "13 footer links plus Privacy and Terms point to '#'; 'Management Speak' and 'Director's Message' build URLs that have no route.", "basis": "observed", "blocker": true},
+    {"category": "JavaScript & Dynamic Content", "check": "Content in raw HTML", "rating": "FAIL", "finding": "Raw HTML is an empty #root; titles, canonicals and all copy exist only after JS runs.", "basis": "measured"},
+    {"category": "Infrastructure & Indexing", "check": "Canonical tag", "rating": "FAIL", "finding": "Rendered canonical is https://kpschool.edu.in/  -  that domain does not exist.", "basis": "measured", "blocker": true},
+    {"category": "Infrastructure & Indexing", "check": "robots.txt & sitemap", "rating": "FAIL", "finding": "Both return 404.", "basis": "measured", "blocker": true},
+    {"category": "Infrastructure & Indexing", "check": "HTTPS & security headers", "rating": "PASS", "finding": "HTTPS, HSTS, nosniff, frame options set in vercel.json.", "basis": "observed"},
+    {"category": "Mobile & Page Experience", "check": "Core Web Vitals (mobile)", "rating": "WARN", "finding": "PageSpeed API quota exhausted; live site loads the Tailwind CDN script (render-blocking) and 535 KB hero JPGs. Re-measure after fixes.", "basis": "estimated"},
+    {"category": "Images", "check": "Image weight", "rating": "FAIL", "finding": "Local build: 128 MB of images, 9.1 MB and 8.7 MB hero JPGs; don't deploy as-is.", "basis": "measured"},
+    {"category": "Images", "check": "Alt text", "rating": "PASS", "finding": "60 of 61 homepage images have alt text.", "basis": "measured"},
+    {"category": "Social & Open Graph Meta", "check": "OG tags", "rating": "WARN", "finding": "Present, but og:url and og:image use the dead domain.", "basis": "measured"},
+    {"category": "Contact Info & Placeholders", "check": "Click-to-call", "rating": "WARN", "finding": "Real numbers shown, but no tel: links.", "basis": "measured"},
+    {"category": "Contact Info & Placeholders", "check": "Legal pages", "rating": "FAIL", "finding": "Privacy Policy and Terms link to '#'  -  required for an enquiry form that collects child and parent data.", "basis": "observed", "blocker": true},
+    {"category": "AI Search Visibility", "check": "AI crawler access", "rating": "WARN", "finding": "No robots.txt so nothing is blocked, but nothing is declared either; content is JS-only, which many AI crawlers don't render.", "basis": "observed"}
+  ],
+  "core_web_vitals": [],
+  "ai_visibility": {
+    "summary": "Snapshot from 20 Nov 2026. Google's AI Overview for 'best cbse school in yelahanka' names VIBGYOR, EuroSchool, Nagarjuna, Presidency and Sofia  -  not KPS. For a fees query KPS appears, using Justdial and Edustoke figures rather than the school's own site. ChatGPT and Perplexity were not checked.",
+    "crawlers": [
+      {"agent": "Googlebot", "status": "allowed", "note": "robots.txt missing (404)"},
+      {"agent": "Bingbot", "status": "allowed", "note": "but sees an empty HTML shell"},
+      {"agent": "OAI-SearchBot", "status": "allowed", "note": "does not run JS"},
+      {"agent": "PerplexityBot", "status": "allowed", "note": "does not run JS"}
+    ],
+    "citations": [
+      {"query": "best cbse school in yelahanka", "surface": "Google AI Overview", "client_cited": false, "cited": "VIBGYOR, EuroSchool North, Nagarjuna Vidyaniketan, Presidency North, Sofia Public School"},
+      {"query": "cbse school near hegde nagar bangalore fees", "surface": "Google AI Overview", "client_cited": true, "cited": "Hegde Nagar Public School, Karnataka Public School, Rashtrotthana, Sofia (sources: Edustoke, Ezyschooling)"},
+      {"query": "karnataka public school chokkanahalli reviews", "surface": "Google AI Overview", "client_cited": true, "cited": "Justdial 4.1 (59), Edustoke 4.0 (6), kpscbse.edu.in"}
+    ]
+  },
+  "blockers": [
+    {"title": "Fix the canonical domain", "detail": "Every page tells Google its real address is kpschool.edu.in, which doesn't exist.", "fix": "Set domain to https://www.kpscbse.edu.in in components/SEO.tsx; redeploy."},
+    {"title": "Add robots.txt and sitemap.xml", "detail": "Both 404 today, so Google has no list of the 40 pages.", "fix": "Add public/robots.txt (with Sitemap: line) and a generated public/sitemap.xml; submit in Search Console."},
+    {"title": "Replace the 15 dead footer links", "detail": "Footer links and Privacy/Terms go to '#'; two About links build URLs with no route.", "fix": "Point each to its real route; publish Privacy Policy and Terms pages."},
+    {"title": "Return a real 404", "detail": "Unknown URLs render 'Generic Page' with status 200.", "fix": "Make the * route a NotFound page with noindex, and add a 404 rewrite rule on Vercel."}
+  ],
+  "quick_wins": [
+    {"title": "Rewrite titles and descriptions for all pages", "detail": "e.g. 'CBSE School in Yelahanka, Bengaluru | Karnataka Public School'; unique description per page.", "impact": "High", "effort_hours": 3},
+    {"title": "Add School JSON-LD", "detail": "School + address, geo, phone, foundingDate 2005, sameAs (Facebook, Instagram, YouTube, LinkedIn).", "impact": "High", "effort_hours": 1.5},
+    {"title": "Fix the homepage H1", "detail": "'CBSE School in Yelahanka, Bengaluru  -  Since 2005' instead of 'Explore KPS Gallery'.", "impact": "Medium", "effort_hours": 0.5},
+    {"title": "Make phone numbers tappable", "detail": "Wrap all three footer numbers in tel: links.", "impact": "Medium", "effort_hours": 0.5},
+    {"title": "Compress images before deploying", "detail": "Convert 128 MB of JPGs to WebP, under 250 KB each for heroes.", "impact": "High", "effort_hours": 3},
+    {"title": "Prerender pages", "detail": "Prerender the 40 routes at build time (e.g. vite-plugin-prerender) so HTML carries content for Bing and AI crawlers.", "impact": "High", "effort_hours": 8},
+    {"title": "Google review drive", "detail": "Ask parents after PTMs and annual day with a QR to the GBP review link; target 100 reviews to match Sofia.", "impact": "High", "effort_hours": 4}
+  ],
+  "content_strategy": {
+    "page_roadmap": [
+      {"page": "Fees & Admissions", "url": "/admissions/fees", "type": "Core", "status": "missing", "priority": "High"},
+      {"page": "Pre-primary (Nursery–UKG)", "url": "/admissions/pre-primary", "type": "Service", "status": "missing", "priority": "High"},
+      {"page": "Hegde Nagar", "url": "/schools/hegde-nagar", "type": "Location", "status": "missing", "priority": "High"},
+      {"page": "Chokkanahalli", "url": "/schools/chokkanahalli", "type": "Location", "status": "missing", "priority": "High"},
+      {"page": "Jakkur", "url": "/schools/jakkur", "type": "Location", "status": "missing", "priority": "Medium"},
+      {"page": "Thanisandra", "url": "/schools/thanisandra", "type": "Location", "status": "missing", "priority": "Medium"},
+      {"page": "Transport routes", "url": "/infrastructure/transport", "type": "Core", "status": "weak", "priority": "High"},
+      {"page": "Results", "url": "/academics/results", "type": "Core", "status": "exists", "priority": "Medium"},
+      {"page": "Privacy Policy & Terms", "url": "/privacy", "type": "Core", "status": "missing", "priority": "High"},
+      {"page": "Blog", "url": "/blog", "type": "Blog", "status": "missing", "priority": "Medium"}
+    ],
+    "blog_posts": [
+      {"title": "CBSE School Fees in North Bengaluru: 2027–28 Guide", "keyword": "school fees in north bangalore", "tier": 4, "purpose": "Cost guide"},
+      {"title": "Nursery Admission Age in Bengaluru for 2027: What Parents Need to Know", "keyword": "nursery admission age bangalore 2027", "tier": 4, "purpose": "FAQ"},
+      {"title": "CBSE vs State Board in Karnataka: An Honest Comparison", "keyword": "cbse vs state board karnataka", "tier": 4, "purpose": "Comparison"},
+      {"title": "How to Choose a CBSE School in Yelahanka: 12 Questions to Ask", "keyword": "how to choose a cbse school in bangalore", "tier": 4, "purpose": "Trust builder"},
+      {"title": "Documents Required for School Admission in Karnataka", "keyword": "documents required for school admission karnataka", "tier": 4, "purpose": "Process"},
+      {"title": "School Bus Routes from Hegde Nagar, Jakkur and Thanisandra", "keyword": "school bus route hegde nagar yelahanka", "tier": 2, "purpose": "Local"},
+      {"title": "KPS Class 10 Results 2026: Toppers and Subject Averages", "keyword": "cbse class 10 results yelahanka school", "tier": 3, "purpose": "Trust builder"},
+      {"title": "Mid-Year Admission to a CBSE School in Bengaluru: How It Works", "keyword": "mid year school admission bangalore cbse", "tier": 3, "purpose": "Process"},
+      {"title": "RTE Admission in Bengaluru: Dates, Eligibility and Steps", "keyword": "rte admission bangalore", "tier": 4, "purpose": "FAQ"},
+      {"title": "CBSE Class 10 Exam Pattern 2027 Explained for Parents", "keyword": "cbse class 10 exam pattern 2027", "tier": 4, "purpose": "Process"}
+    ]
+  },
+  "opportunities": [
+    {"title": "Own the fees question", "gap": "No competitor in this set publishes fees on its site; Google's AI answer quotes KPS fees from aggregators.", "why": "KPS is roughly ₹50,000/year vs ₹1.3 lakh+ nearby  -  a real advantage parents are already searching for.", "action": "Publish a Fees & Admissions page by class with what's included, and a North Bengaluru fees guide."},
+    {"title": "Be the school for Hegde Nagar and Chokkanahalli", "gap": "Chains rank for 'Yelahanka'; nobody has real pages for Hegde Nagar, Chokkanahalli, Jakkur or Thanisandra.", "why": "These are low-difficulty searches from families within bus range.", "action": "Build four locality pages with bus routes, travel times, and testimonials from families in each area."},
+    {"title": "Close the review gap with Sofia Public School", "gap": "Sofia, on the same road, has 103 Google reviews at 4.7 and is named in both AI answers; KPS shows only Justdial 4.1 (59).", "why": "Map-pack and AI answers lean on Google review volume.", "action": "Run a parent review drive at PTMs and events, respond to every review, post on GBP weekly."}
+  ],
+  "closing": {
+    "headline": "Ready to start this week",
+    "body": "The four blockers are about a day of work in this codebase. Titles, schema, prerendering and image compression take about a week; locality and fees pages about three weeks.",
+    "cta": "Reply to schedule a 30-minute walkthrough of this report.",
+    "contact": ""
+  }
+}

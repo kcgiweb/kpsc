@@ -95,7 +95,7 @@ const Philosophy: React.FC = () => {
               <p className="text-white/90 text-xl md:text-2xl font-serif italic leading-relaxed">
                 "The goal of education is not to increase the amount of knowledge but to create the possibilities for a child to invent and discover."
               </p>
-              <p className="text-white/60 text-xs font-black uppercase tracking-widest mt-6">— Jean Piaget</p>
+              <p className="text-white/60 text-xs font-black uppercase tracking-widest mt-6">Jean Piaget</p>
             </div>
           </div>
         </div>
@@ -125,7 +125,7 @@ const Philosophy: React.FC = () => {
               <h2 className="text-4xl md:text-6xl font-serif font-bold text-primary mb-8 leading-tight">The Art of <br />Learning.</h2>
               <div className="space-y-6">
                 <p className="text-black text-lg leading-relaxed">
-                  At Karnataka Public School, our educational philosophy is rooted in the belief that every child is unique, capable, and full of potential. We strive to create an environment where learning is joyful, meaningful, and empowering—shaping individuals who are confident, compassionate, and future ready.
+                  At Karnataka Public School, our educational philosophy is rooted in the belief that every child is unique, capable, and full of potential. We strive to create an environment where learning is joyful, meaningful, and empowering, shaping individuals who are confident, compassionate, and future ready.
                 </p>
               </div>
               <div className="mt-12">

@@ -95,7 +95,7 @@ const Transport: React.FC = () => {
                   <p className="text-white/40 text-sm leading-relaxed mb-10">
                     Download the transport policy and application form to secure a seat for the upcoming academic session.
                   </p>
-                  <button className="w-full bg-secondary text-white py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-xl">
+                  <button type="button" className="w-full bg-secondary text-white py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-xl">
                     Download Form PDF
                   </button>
                </div>
@@ -107,7 +107,7 @@ const Transport: React.FC = () => {
       <section className="py-24 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
            <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic">Punctuality with <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Peace of Mind.</span></h2>
-           <button className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all">
+           <button type="button" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all">
               Contact Transport Manager
            </button>
         </div>

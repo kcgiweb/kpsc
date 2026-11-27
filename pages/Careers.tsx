@@ -138,7 +138,7 @@ const Careers: React.FC = () => {
       <section className="py-24 bg-white">
         <div className="container mx-auto px-6">
           <div className="bg-primary rounded-[3rem] p-12 lg:p-20 text-center text-white relative overflow-hidden reveal">
-            <div className="absolute inset-0 opacity-10" style={{ backgroundImage: `url('https://www.transparenttextures.com/patterns/cubes.png')` }}></div>
+            <div className="absolute inset-0 opacity-10" style={{ backgroundImage: `url('/images/patterns/cubes.png')` }}></div>
             <div className="relative z-10 max-w-2xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-serif font-bold mb-6 italic">Don't see a suitable role?</h2>
               <p className="text-white/80 mb-10 text-lg">

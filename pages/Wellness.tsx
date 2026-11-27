@@ -96,10 +96,10 @@ const Wellness: React.FC = () => {
               <Heart className="text-secondary mb-8 fill-secondary" size={64} />
               <h2 className="text-3xl md:text-5xl font-serif font-bold mb-8 italic">Wellness is a <span className="text-secondary not-italic underline decoration-2 underline-offset-8">way of life</span> at KPS.</h2>
               <div className="flex flex-wrap justify-center gap-6">
-                 <button className="bg-secondary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-xl">
+                 <button type="button" className="bg-secondary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-xl">
                     View Health Calendar
                  </button>
-                 <button className="bg-white/10 backdrop-blur-md border border-white/20 text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white/20 transition-all">
+                 <button type="button" className="bg-white/10 backdrop-blur-md border border-white/20 text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white/20 transition-all">
                     Emergency Protocols
                  </button>
               </div>

@@ -1,5 +1,6 @@
 
 import React, { useEffect } from 'react';
+import { Helmet } from 'react-helmet-async';
 import SEO from '../components/SEO';
 import { Quote, Sparkles, GraduationCap, Globe, Heart, ShieldCheck, ChevronRight, Mail, Phone, BookOpen } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -29,6 +30,24 @@ const PrincipalsMessage: React.FC = () => {
    return (
       <main className="bg-white">
          <SEO title="Principals Message" />
+         <Helmet>
+            <script type="application/ld+json">
+               {JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@type": "Person",
+                  "name": "Ms. Radha Vijaykumar",
+                  "jobTitle": "Principal",
+                  "worksFor": {
+                     "@type": "School",
+                     "name": "Karnataka Public School",
+                     "url": "https://www.kpscbse.edu.in/"
+                  },
+                  "email": "principal@kpscbse.edu.in",
+                  "telephone": "+91-9986370148",
+                  "image": "https://www.kpscbse.edu.in/images/principal.jpeg"
+               })}
+            </script>
+         </Helmet>
          {/* Editorial Hero */}
          <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
             <div className="absolute inset-0">
@@ -97,7 +116,7 @@ const PrincipalsMessage: React.FC = () => {
 
                         <div className="prose prose-lg text-black leading-relaxed font-medium space-y-8">
                            <p>
-                              At Karnataka Public School, our work is guided by a clear and unwavering purpose: to shape young minds into thoughtful, capable, and responsible individuals. Education here is viewed as a continuous journey of growth—one that demands curiosity, discipline, empathy, and resilience from every learner.
+                              At Karnataka Public School, our work is guided by a clear and unwavering purpose: to shape young minds into thoughtful, capable, and responsible individuals. Education here is viewed as a continuous journey of growth, one that demands curiosity, discipline, empathy, and resilience from every learner.
                            </p>
 
                            <p>
@@ -113,7 +132,7 @@ const PrincipalsMessage: React.FC = () => {
                            </p>
 
                            <p>
-                              Our collective goal is simple yet profound—to prepare young individuals who think deeply, act with integrity, and contribute positively to the world around them.
+                              Our collective goal is simple yet profound: to prepare young individuals who think deeply, act with integrity, and contribute positively to the world around them.
                            </p>
                         </div>
 

@@ -176,10 +176,10 @@ const Library: React.FC = () => {
         <div className="container mx-auto px-6 reveal">
           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Sculpting minds through the <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">power of words.</span></h2>
           <div className="flex justify-center gap-6">
-            <button className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+            <button type="button" className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                Contact Librarian
             </button>
-            <button className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+            <button type="button" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
                Back to Academics
             </button>
           </div>

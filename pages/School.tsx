@@ -44,7 +44,7 @@ const School: React.FC = () => {
     {
       title: "Uniform Policy",
       path: "/school/uniform",
-      desc: "Our attire reflects our identity—a badge of pride and a symbol of collective equality.",
+      desc: "Our attire reflects our identity: a badge of pride and a symbol of collective equality.",
       icon: Shirt,
       accent: "text-orange-500",
       bg: "bg-orange-50"
@@ -100,7 +100,7 @@ const School: React.FC = () => {
               <h2 className="text-4xl md:text-6xl font-serif font-bold text-primary mb-8 leading-tight italic">A Home Away <br /><span className="text-secondary not-italic underline decoration-2 underline-offset-8">From Home.</span></h2>
               <div className="space-y-6 text-black text-lg leading-relaxed">
                 <p>
-                  At Karnataka Public School, school life is an intricate tapestry of academic pursuits and holistic development. We believe that every moment spent on campus is an opportunity for learning—whether it's the morning assembly, a collaborative lab session, or a friendly game on the field.
+                  At Karnataka Public School, school life is an intricate tapestry of academic pursuits and holistic development. We believe that every moment spent on campus is an opportunity for learning: whether it is the morning assembly, a collaborative lab session, or a friendly game on the field.
                 </p>
                 <p>
                   Our culture is rooted in kindness and defined by an unwavering pursuit of excellence. We nurture a safe, inclusive environment where every student feels seen, heard, and empowered.

@@ -98,7 +98,7 @@ const Faculty: React.FC = () => {
             {/* Department Filter Tabs */}
             <div className="flex overflow-x-auto pb-2 w-full lg:w-auto gap-2 no-scrollbar">
               {departments.map((dept) => (
-                <button
+                <button type="button"
                   key={dept}
                   onClick={() => setActiveDept(dept)}
                   className={`px-5 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest whitespace-nowrap transition-all border ${
@@ -114,9 +114,12 @@ const Faculty: React.FC = () => {
 
             {/* Search Bar */}
             <div className="relative w-full lg:w-80">
+              <label htmlFor="faculty-search" className="sr-only">Search faculty by name or degree</label>
               <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-black" size={18} />
               <input 
+                id="faculty-search"
                 type="text" 
+                aria-label="Search faculty by name or degree"
                 placeholder="Search by name or degree..." 
                 className="w-full pl-12 pr-6 py-3.5 rounded-2xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-4 focus:ring-secondary/10 focus:border-secondary transition-all text-sm font-medium"
                 value={searchQuery}
@@ -233,7 +236,7 @@ const Faculty: React.FC = () => {
           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8">Join the Academic Legacy</h2>
           <p className="text-black max-w-2xl mx-auto mb-12 text-lg">We are always scouting for high-caliber educators who are passionate about sculpting the leaders of tomorrow.</p>
           <div className="flex justify-center gap-6">
-            <button className="bg-secondary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-primary transition-all shadow-xl">
+            <button type="button" className="bg-secondary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-primary transition-all shadow-xl">
               Apply as Faculty
             </button>
             {/* Fixed: Added Link import above to resolve undefined reference */}

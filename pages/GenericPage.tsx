@@ -80,7 +80,7 @@ const GenericPage: React.FC = () => {
                 <ul className="space-y-4">
                   {['Overview', 'Recent Updates', 'Key Features', 'Related Documents'].map(item => (
                     <li key={item}>
-                      <button className="flex items-center justify-between w-full group text-left">
+                      <button type="button" className="flex items-center justify-between w-full group text-left">
                         <span className="text-black group-hover:text-primary group-hover:font-bold transition-all">{item}</span>
                         <ChevronRight size={16} className="text-black group-hover:text-secondary group-hover:translate-x-1 transition-all" />
                       </button>

@@ -132,7 +132,7 @@ const Results: React.FC = () => {
           <div className="text-center max-w-3xl mx-auto mb-20 reveal">
              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Wall of Brilliance</h4>
              <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 italic">Meet our <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Toppers.</span></h2>
-             <p className="text-black">The faces behind the scores—recognizing the hard work and dedication of our academic stars.</p>
+             <p className="text-black">The faces behind the scores: recognizing the hard work and dedication of our academic stars.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
@@ -258,7 +258,7 @@ const Results: React.FC = () => {
               <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  Apply for Admission
               </Link>
-              <button className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all flex items-center gap-3">
+              <button type="button" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all flex items-center gap-3">
                  <Download size={16} /> Download Full 2024 Report
               </button>
            </div>

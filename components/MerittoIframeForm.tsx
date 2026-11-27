@@ -21,11 +21,26 @@ const MerittoIframeForm: React.FC = () => {
     script.async = true;
     script.src = 'https://widgets.in4.nopaperforms.com/emwgts.js';
 
+    // 3. Ensure any created iframe has an accessible title
+    const observer = new MutationObserver(() => {
+      if (containerRef.current) {
+        const iframes = containerRef.current.querySelectorAll('iframe');
+        iframes.forEach((iframe) => {
+          if (!iframe.getAttribute('title')) {
+            iframe.setAttribute('title', 'Admissions Enquiry and Registration Form');
+          }
+        });
+      }
+    });
+
+    observer.observe(containerRef.current, { childList: true, subtree: true });
+
     // Append both to the container so they execute together
     containerRef.current.appendChild(widgetDiv);
     containerRef.current.appendChild(script);
 
     return () => {
+      observer.disconnect();
       if (containerRef.current) {
         containerRef.current.innerHTML = '';
       }

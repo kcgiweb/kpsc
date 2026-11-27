@@ -1,0 +1,36 @@
+# Karnataka Public School
+
+> Karnataka Public School (KPS) is a premier co-educational CBSE school located in Chokkanahalli, Hegde Nagar Main Road, Yelahanka, North Bengaluru. Established in 2005 and managed by the Akola Education Society, KPS provides holistic education from Pre-Nursery to Class 10 across a two-acre dedicated campus.
+
+## Core pages
+
+- [Home](https://www.kpscbse.edu.in/): Official portal with admissions announcements, institutional overview, and virtual tour.
+- [About Us](https://www.kpscbse.edu.in/about): Background, history since 2005, educational philosophy, vision, and mission.
+- [Why KPS](https://www.kpscbse.edu.in/about/why-kps): Distinct institutional advantages, faculty excellence, and student development model.
+- [Faculty](https://www.kpscbse.edu.in/about/faculty): Qualified educators, teaching methodologies, and subject matter specialists.
+
+## Academics & Curriculum
+
+- [Academics](https://www.kpscbse.edu.in/academics): Comprehensive overview of learning stages from Pre-Primary to Class 10.
+- [Curriculum](https://www.kpscbse.edu.in/academics/curriculum): CBSE academic framework, pedagogical approach, and subject offerings.
+- [Assessment](https://www.kpscbse.edu.in/academics/assessment): Continuous and comprehensive evaluation, periodic tests, and examination guidelines.
+- [Results](https://www.kpscbse.edu.in/achievements/results): Class 10 CBSE board examination performance records and academic toppers.
+
+## Campus & Infrastructure
+
+- [Campus](https://www.kpscbse.edu.in/infrastructure/campus): Two-acre green campus featuring smart classrooms, sports arenas, and science laboratories.
+- [Facilities](https://www.kpscbse.edu.in/infrastructure/details): Computer labs, composite science laboratories, reading spaces, and auditorium.
+- [Transport](https://www.kpscbse.edu.in/infrastructure/transport): Dedicated school bus fleet serving Yelahanka, Hegde Nagar, Jakkur, and Thanisandra.
+- [Safety & Security](https://www.kpscbse.edu.in/infrastructure/security): CCTV surveillance, secure access control, and student wellness support.
+
+## Admissions
+
+- [Admissions Overview](https://www.kpscbse.edu.in/admissions): Open admissions for Pre-Nursery through Class 10.
+- [Admission Process](https://www.kpscbse.edu.in/admissions/process): Step-by-step registration, document requirements, and verification guidelines.
+- [FAQs](https://www.kpscbse.edu.in/admissions/faqs): Common questions regarding admission criteria, age cutoffs, and transport facilities.
+
+## Legal & Contact
+
+- [Contact](https://www.kpscbse.edu.in/contact): Campus address (22/1, Chokkanahalli, Hegde Nagar Main Road, Yelahanka Hobli, Bengaluru 560064), telephone numbers, and email.
+- [Privacy Policy](https://www.kpscbse.edu.in/privacy-policy): Personal data processing and retention policy under DPDP Act 2023.
+- [Terms of Service](https://www.kpscbse.edu.in/terms): Website terms and conditions of use.

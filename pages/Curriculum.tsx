@@ -223,7 +223,7 @@ const Curriculum: React.FC = () => {
                 Download grade-specific curriculum maps and academic planning calendars for the current academic session.
               </p>
               <div className="flex flex-col sm:flex-row justify-center gap-6">
-                <button className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+                <button type="button" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                   Download Full Syllabus
                 </button>
                 <Link to="/academics/assessment" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all">

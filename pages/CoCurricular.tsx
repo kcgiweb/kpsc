@@ -102,7 +102,7 @@ const CoCurricular: React.FC = () => {
               <h2 className="text-4xl md:text-6xl font-serif font-bold text-primary mb-8 leading-tight italic">Nurturing <br /><span className="text-secondary not-italic underline decoration-2 underline-offset-8">The Renaissance Mind.</span></h2>
               <div className="space-y-6 text-black text-lg leading-relaxed">
                 <p>
-                  At Karnataka Public School, co-curricular activities are not "extra"—they are essential. We believe that a complete education involves the training of the hand and the heart alongside the head.
+                  At Karnataka Public School, co-curricular activities are not "extra": they are essential. We believe that a complete education involves the training of the hand and the heart alongside the head.
                 </p>
                 <p>
                   Our students are encouraged to find their unique voice, whether it's through the stroke of a brush, the precision of code, or the power of a spoken argument. Our trophy cabinet reflects this diverse pursuit of passion.

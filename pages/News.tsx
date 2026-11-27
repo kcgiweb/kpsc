@@ -32,16 +32,16 @@ const News: React.FC = () => {
     {
       id: 7,
       category: 'Achievements',
-      title: "FIRST PRIZE at All India BHAVAN'S SCHOOL Exhibition! 🏆",
+      title: "FIRST PRIZE at All India BHAVAN'S SCHOOL Exhibition!",
       date: 'October 9, 2026',
-      excerpt: 'Our students proudly participated in the All India BHAVAN\'S SCHOOL Exhibition, competing among 26 schools from Bangalore and 50 schools from Bharatiya Vidya Bhavan’s schools — and emerged as the FIRST PRIZE WINNERS in the WATER CONSERVATION category! 🥇',
+      excerpt: 'Our students proudly participated in the All India BHAVAN\'S SCHOOL Exhibition, competing among 26 schools from Bangalore and 50 schools from Bharatiya Vidya Bhavan’s schools, and emerged as the FIRST PRIZE WINNERS in the WATER CONSERVATION category!',
       image: '/images/bhavans_exhibition.jpeg',
       featured: true
     },
     {
       id: 8,
       category: 'Academics',
-      title: "Incredible STEM Workshop with Vasudev! 🔬✨",
+      title: "Incredible STEM Workshop with Vasudev!",
       date: 'October 9, 2026',
       excerpt: "A truly enriching and inspiring session with Vasudev as our speaker! The workshop was filled with amazing ideas, hands-on learning, creativity, and energy, made even more special by our SUPER teachers!",
       image: '/images/stem_workshop.jpeg',
@@ -157,7 +157,7 @@ const News: React.FC = () => {
                 </div>
                 <h2 className="text-4xl lg:text-5xl font-serif font-bold text-primary mb-8 leading-tight">{featuredItem.title}</h2>
                 <p className="text-black text-lg leading-relaxed mb-10">{featuredItem.excerpt}</p>
-                <Link to="#" className="inline-flex items-center text-primary font-black uppercase tracking-[0.2em] text-xs hover:text-secondary transition-colors group">
+                <Link to="/media/gallery" className="inline-flex items-center text-primary font-black uppercase tracking-[0.2em] text-xs hover:text-secondary transition-colors group">
                   Read Full Story <ArrowRight className="ml-3 group-hover:translate-x-2 transition-transform" size={16} />
                 </Link>
               </div>
@@ -174,6 +174,7 @@ const News: React.FC = () => {
               {categories.map((cat) => (
                 <button
                   key={cat}
+                  type="button"
                   onClick={() => setActiveTab(cat)}
                   className={`px-8 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all border whitespace-nowrap ${
                     activeTab === cat 
@@ -187,9 +188,12 @@ const News: React.FC = () => {
             </div>
 
             <div className="relative w-full lg:w-96">
+              <label htmlFor="news-search" className="sr-only">Search articles</label>
               <Search className="absolute left-4 top-1/2 -translate-y-1/2 text-black" size={18} />
               <input 
+                id="news-search"
                 type="text" 
+                aria-label="Search articles"
                 placeholder="Search articles..." 
                 className="w-full pl-12 pr-6 py-3 rounded-2xl bg-gray-50 border border-gray-200 focus:outline-none focus:ring-4 focus:ring-secondary/10 focus:border-secondary transition-all text-sm font-medium"
                 value={searchQuery}
@@ -225,12 +229,12 @@ const News: React.FC = () => {
                   <h3 className="text-2xl font-serif font-bold text-primary mb-6 group-hover:text-secondary transition-colors line-clamp-2">{news.title}</h3>
                   <p className="text-black text-sm leading-relaxed mb-8 line-clamp-3">{news.excerpt}</p>
                   <div className="flex items-center justify-between">
-                    <Link to="#" className="text-primary font-black uppercase tracking-[0.2em] text-[10px] hover:text-secondary transition-colors">
+                    <Link to="/media/gallery" className="text-primary font-black uppercase tracking-[0.2em] text-[10px] hover:text-secondary transition-colors">
                       Read More
                     </Link>
                     <div className="flex gap-4">
-                      <button className="text-black hover:text-secondary transition-colors"><Share2 size={16} /></button>
-                      <button className="text-black hover:text-secondary transition-colors"><Bookmark size={16} /></button>
+                      <button type="button" aria-label="Share article" className="text-black hover:text-secondary transition-colors"><Share2 size={16} /></button>
+                      <button type="button" aria-label="Bookmark article" className="text-black hover:text-secondary transition-colors"><Bookmark size={16} /></button>
                     </div>
                   </div>
                 </div>
@@ -261,12 +265,16 @@ const News: React.FC = () => {
               <div className="bg-white p-8 rounded-[3rem] border border-gray-100 shadow-xl max-w-md">
                  <h4 className="text-xl font-bold text-primary mb-6">Subscribe to Digital Copy</h4>
                  <form className="flex flex-col gap-4">
+                    <label htmlFor="news-email" className="sr-only">Parent email address</label>
                     <input 
+                      id="news-email"
                       type="email" 
+                      autoComplete="email"
+                      aria-label="Parent email address"
                       placeholder="Parent's email address" 
                       className="px-6 py-4 rounded-2xl bg-gray-50 border border-gray-100 focus:outline-none focus:ring-4 focus:ring-secondary/10 transition-all text-sm font-medium"
                     />
-                    <button className="bg-primary text-white py-4 rounded-2xl font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-lg flex items-center justify-center gap-3 group">
+                    <button type="submit" className="bg-primary text-white py-4 rounded-2xl font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-lg flex items-center justify-center gap-3 group">
                        Sign Me Up <Mail size={16} className="group-hover:translate-x-1 transition-transform" />
                     </button>
                  </form>
@@ -286,7 +294,7 @@ const News: React.FC = () => {
                              <h4 className="font-bold text-primary text-lg">{nl.name}</h4>
                           </div>
                        </div>
-                       <button className="flex flex-col items-center group/btn">
+                       <button type="button" className="flex flex-col items-center group/btn">
                           <div className="w-10 h-10 rounded-full border-2 border-gray-100 flex items-center justify-center text-black group-hover:border-secondary group-hover:text-secondary transition-colors">
                              <Download size={18} />
                           </div>
@@ -330,7 +338,7 @@ const News: React.FC = () => {
               <Link to="/media/gallery" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  Photo Gallery
               </Link>
-              <button className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+              <button type="button" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
                  In the Media
               </button>
            </div>

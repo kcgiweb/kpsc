@@ -47,7 +47,7 @@ const Admissions: React.FC = () => {
     },
     {
       title: "Scholarship Policy",
-      path: "/admissions/scholarships",
+      path: "/admissions/process",
       desc: "Nurturing merit through financial aid for exceptional academic and sports talent.",
       icon: Sparkles,
       accent: "text-orange-500",
@@ -86,10 +86,10 @@ const Admissions: React.FC = () => {
             Join a sanctuary of growth where academic excellence meets holistic transformation. Secure your child's future today.
           </p>
           <div className="mt-12 flex justify-center gap-6 reveal delay-300">
-             <button onClick={openPopup} className="bg-secondary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-2xl">
+             <button type="button" onClick={openPopup} className="bg-secondary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-2xl">
                 Apply Now
              </button>
-             <button onClick={() => document.getElementById('inquiry')?.scrollIntoView({ behavior: 'smooth' })} className="bg-white/10 backdrop-blur-md border border-white/20 text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white/20 transition-all">
+             <button type="button" onClick={() => document.getElementById('inquiry')?.scrollIntoView({ behavior: 'smooth' })} className="bg-white/10 backdrop-blur-md border border-white/20 text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white/20 transition-all">
                 Quick Enquiry
              </button>
           </div>

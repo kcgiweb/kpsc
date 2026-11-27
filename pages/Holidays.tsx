@@ -182,7 +182,7 @@ const Holidays: React.FC = () => {
                   <p className="text-white/50 text-xs leading-relaxed mb-8">
                     Download the complete month-wise planner including exam schedules, sports meets, and parent-teacher meetings.
                   </p>
-                  <button className="w-full bg-secondary text-white py-4 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-xl">
+                  <button type="button" className="w-full bg-secondary text-white py-4 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-xl">
                     Download PDF (4.2MB)
                   </button>
                </div>
@@ -213,10 +213,10 @@ const Holidays: React.FC = () => {
         <div className="container mx-auto px-6 reveal">
           <h2 className="text-3xl font-serif font-bold text-primary mb-8 leading-tight italic">Planning your next <span className="text-secondary not-italic underline decoration-2 underline-offset-8">step?</span></h2>
           <div className="flex justify-center gap-6">
-            <button className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all">
+            <button type="button" className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all">
                Visit Campus
             </button>
-            <button className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+            <button type="button" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
                Contact Admissions
             </button>
           </div>

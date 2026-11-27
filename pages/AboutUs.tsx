@@ -42,7 +42,7 @@ const AboutUs: React.FC = () => {
     { title: "Philosophy", path: "/about/philosophy", icon: Sparkles, desc: "Our core beliefs and the 'KPS Way' of nurturing young minds." },
     { title: "Vision & Mission", path: "/about/vision-mission", icon: Compass, desc: "Defining our horizons and the strategic roadmap to reach them." },
     { title: "Our Faculty", path: "/about/faculty", icon: GraduationCap, desc: "Meet the world-class mentors who guide our students daily." },
-    { title: "Management", path: "/about/management", icon: Users, desc: "The visionary leadership driving KPS towards global benchmarks." }
+    { title: "Management", path: "/about/directors-speak", icon: Users, desc: "The visionary leadership driving KPS towards global benchmarks." }
   ];
 
   return (
