@@ -19,13 +19,19 @@ const Home: React.FC = () => {
   const [isAlumniPaused, setIsAlumniPaused] = useState(false);
   const [isFeedbackPaused, setIsFeedbackPaused] = useState(false);
 
-  const categories = ['All', 'Campus', 'Events', 'Sports', 'Academic'];
+  const categories = ['All', 'National Mathematics Day 2026', 'Campus', 'Events', 'Sports', 'Academic'];
   const [activeFilter, setActiveFilter] = useState('All');
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
   const bgPatternUrl = "/images/bgPatternUrl.png";
 
   const galleryItems = [
+    { id: 10, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM.jpeg' },
+    { id: 11, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Activity Showcase', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM (1).jpeg' },
+    { id: 12, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Student Models', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM (2).jpeg' },
+    { id: 13, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Presentations', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM.jpeg' },
+    { id: 14, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Math Exhibition', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM (1).jpeg' },
+    { id: 15, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Celebrations', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM (2).jpeg' },
     { id: 1, category: 'Academic', title: 'Classroom Learning', url: '/images/homeAcademics.JPG' },
     { id: 2, category: 'Events', title: 'Cultural Fest', url: '/images/homeGallery.jpg' },
     { id: 3, category: 'Campus', title: 'School Assembly', url: '/images/homeGallery1.jpg' },
@@ -328,9 +334,9 @@ const Home: React.FC = () => {
               </div>
               <div className="space-y-6 flex-grow">
                 {[
+                  { title: 'National Mathematics Day 2026', cat: 'Events' },
                   { title: 'STEM Workshop', cat: 'Academics' },
                   { title: 'Bhavan\'s Exhibition 1st Prize', cat: 'Achievements' },
-                  { title: 'Unit Assessments', cat: 'Academics' },
                   { title: 'Annual Sports Meet', cat: 'Sports' },
                 ].map((event, i) => (
                   <Link key={i} to="/media/news" className="flex gap-4 group cursor-pointer items-center">

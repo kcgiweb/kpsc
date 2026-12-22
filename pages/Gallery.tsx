@@ -9,7 +9,7 @@ import {
 
 const Gallery: React.FC = () => {
   const [activeFilter, setActiveFilter] = useState('All');
-  const [selectedImage, setSelectedImage] = useState<string | null>(null);
+  const [selectedMedia, setSelectedMedia] = useState<{ url: string; type?: 'image' | 'video'; title: string } | null>(null);
 
   useEffect(() => {
     const observer = new IntersectionObserver((entries) => {
@@ -25,9 +25,19 @@ const Gallery: React.FC = () => {
     return () => observer.disconnect();
   }, [activeFilter]);
 
-  const categories = ['All', 'Campus', 'Sports', 'Academic', 'Events', 'Arts', 'Awards'];
+  const categories = ['All', 'National Mathematics Day 2026', 'Campus', 'Sports', 'Academic', 'Events', 'Arts', 'Awards'];
 
-  const galleryItems = [
+  const galleryItems: Array<{ id: number; category: string; title: string; url: string; type?: 'image' | 'video' }> = [
+    { id: 201, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM.jpeg' },
+    { id: 202, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Activity Showcase', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM (1).jpeg' },
+    { id: 203, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Student Models', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM (2).jpeg' },
+    { id: 204, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Presentations', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM.jpeg' },
+    { id: 205, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Math Exhibition', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM (1).jpeg' },
+    { id: 206, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Celebrations', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM (2).jpeg' },
+    { id: 207, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Video Highlight 1', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Video 2026-12-22 at 12.37.21 PM.mp4', type: 'video' },
+    { id: 208, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Video Highlight 2', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Video 2026-12-22 at 12.37.23 PM.mp4', type: 'video' },
+    { id: 209, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Video Highlight 3', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Video 2026-12-22 at 12.37.23 PM (1).mp4', type: 'video' },
+    { id: 210, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Video Highlight 4', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Video 2026-12-22 at 12.37.23 PM (2).mp4', type: 'video' },
     { id: 101, category: 'Awards', title: 'Category 5: Operations Star Award', url: '/images/awards_winners/1.JPG' },
     { id: 102, category: 'Awards', title: 'Educator Award Ceremony', url: '/images/awards_winners/2.JPG' },
     { id: 103, category: 'Awards', title: 'Category 3: Champion Scholastic Educator Award', url: '/images/awards_winners/3.JPG' },
@@ -125,17 +135,28 @@ const Gallery: React.FC = () => {
                 key={item.id} 
                 className="reveal break-inside-avoid group relative cursor-pointer overflow-hidden rounded-[2.5rem] border border-gray-100 shadow-lg bg-white transition-all duration-700 hover:shadow-2xl hover:-translate-y-2"
                 style={{ transitionDelay: `${(i % 3) * 100}ms` }}
-                onClick={() => setSelectedImage(item.url)}
+                onClick={() => setSelectedMedia({ url: item.url, type: item.type, title: item.title })}
               >
                 <div className="relative overflow-hidden aspect-auto">
-                  <img 
-                    src={item.url} 
-                    alt={item.title} 
-                    className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" 
-                  />
+                  {item.type === 'video' ? (
+                    <video
+                      src={item.url}
+                      muted
+                      playsInline
+                      preload="metadata"
+                      className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+                    />
+                  ) : (
+                    <img 
+                      src={item.url} 
+                      alt={item.title} 
+                      loading="lazy"
+                      className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" 
+                    />
+                  )}
                   <div className="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col items-center justify-center p-8 text-center">
                     <div className="w-12 h-12 rounded-full bg-white/20 backdrop-blur-md border border-white/40 flex items-center justify-center text-white mb-6 scale-90 group-hover:scale-100 transition-transform duration-500">
-                      <Maximize2 size={24} />
+                      {item.type === 'video' ? <Play size={24} /> : <Maximize2 size={24} />}
                     </div>
                     <h3 className="text-white font-serif font-bold text-xl mb-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">{item.title}</h3>
                     <span className="text-secondary font-black uppercase text-[10px] tracking-[0.3em] translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">{item.category}</span>
@@ -178,21 +199,31 @@ const Gallery: React.FC = () => {
       </section>
 
       {/* Lightbox */}
-      {selectedImage && (
-        <div className="fixed inset-0 z-[100] bg-black/95 backdrop-blur-xl flex items-center justify-center p-4 md:p-10 animate-fade-in" onClick={() => setSelectedImage(null)}>
-          <button type="button" onClick={() => setSelectedImage(null)} aria-label="Close image preview" className="absolute top-10 right-10 w-12 h-12 rounded-full bg-white/10 border border-white/20 text-white flex items-center justify-center hover:bg-secondary transition-all group">
+      {selectedMedia && (
+        <div className="fixed inset-0 z-[100] bg-black/95 backdrop-blur-xl flex items-center justify-center p-4 md:p-10 animate-fade-in" onClick={() => setSelectedMedia(null)}>
+          <button type="button" onClick={() => setSelectedMedia(null)} aria-label="Close media preview" className="absolute top-10 right-10 w-12 h-12 rounded-full bg-white/10 border border-white/20 text-white flex items-center justify-center hover:bg-secondary transition-all group">
             <X size={24} />
           </button>
           
-          <img 
-            src={selectedImage} 
-            className="max-w-full max-h-full object-contain rounded-2xl shadow-2xl animate-zoom-in" 
-            alt="Full size view" 
-            onClick={(e) => e.stopPropagation()}
-          />
+          {selectedMedia.type === 'video' ? (
+            <video
+              src={selectedMedia.url}
+              controls
+              autoPlay
+              className="max-w-full max-h-[80vh] rounded-2xl shadow-2xl animate-zoom-in"
+              onClick={(e) => e.stopPropagation()}
+            />
+          ) : (
+            <img 
+              src={selectedMedia.url} 
+              className="max-w-full max-h-full object-contain rounded-2xl shadow-2xl animate-zoom-in" 
+              alt={selectedMedia.title} 
+              onClick={(e) => e.stopPropagation()}
+            />
+          )}
           
           <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex items-center space-x-6 text-white/60" onClick={(e) => e.stopPropagation()}>
-             <a href={selectedImage} download className="hover:text-secondary transition-colors flex items-center gap-2 text-[10px] font-black uppercase tracking-widest">
+             <a href={selectedMedia.url} download className="hover:text-secondary transition-colors flex items-center gap-2 text-[10px] font-black uppercase tracking-widest">
                 <Download size={18} /> Download
              </a>
              <div className="w-px h-6 bg-white/10"></div>
