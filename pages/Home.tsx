@@ -27,11 +27,11 @@ const Home: React.FC = () => {
 
   const galleryItems = [
     { id: 10, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM.jpeg' },
-    { id: 11, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Activity Showcase', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM (1).jpeg' },
-    { id: 12, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Student Models', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM (2).jpeg' },
-    { id: 13, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Presentations', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM.jpeg' },
-    { id: 14, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Math Exhibition', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM (1).jpeg' },
-    { id: 15, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026 — Celebrations', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM (2).jpeg' },
+    { id: 11, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Activity Showcase', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM (1).jpeg' },
+    { id: 12, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Student Models', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM (2).jpeg' },
+    { id: 13, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Presentations', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM.jpeg' },
+    { id: 14, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Math Exhibition', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM (1).jpeg' },
+    { id: 15, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Celebrations', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM (2).jpeg' },
     { id: 1, category: 'Academic', title: 'Classroom Learning', url: '/images/homeAcademics.JPG' },
     { id: 2, category: 'Events', title: 'Cultural Fest', url: '/images/homeGallery.jpg' },
     { id: 3, category: 'Campus', title: 'School Assembly', url: '/images/homeGallery1.jpg' },
