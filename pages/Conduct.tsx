@@ -1,5 +1,6 @@
 
 import React, { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import { 
   ShieldCheck, Scale, Users, Heart, Book, 
@@ -201,12 +202,12 @@ const Conduct: React.FC = () => {
                 The comprehensive guide to all school policies, disciplinary structures, and behavioral expectations.
               </p>
               <div className="flex flex-wrap justify-center gap-6">
-                 <button type="button" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl flex items-center group">
-                    Download Handbook PDF <ChevronRight className="ml-2 group-hover:translate-x-1 transition-transform" size={16} />
-                 </button>
-                 <button type="button" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+                 <Link to="/contact" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl flex items-center group">
+                    Request Student Handbook <ChevronRight className="ml-2 group-hover:translate-x-1 transition-transform" size={16} />
+                 </Link>
+                 <Link to="/infrastructure/wellness" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all inline-block">
                     Anti-Bullying Cell
-                 </button>
+                 </Link>
               </div>
            </div>
         </div>
@@ -216,9 +217,9 @@ const Conduct: React.FC = () => {
       <section className="py-24 bg-gray-50 text-center">
         <div className="container mx-auto px-6 reveal">
            <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Integrity is doing the right thing, <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">even when no one is watching.</span></h2>
-           <button type="button" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+           <Link to="/school" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-block">
               Back to School Life
-           </button>
+           </Link>
         </div>
       </section>
     </main>

@@ -48,12 +48,12 @@ const Campus: React.FC = () => {
             The <span className="text-secondary not-italic underline decoration-4 underline-offset-8">Master Plan.</span>
           </h1>
           <p className="text-white/70 max-w-2xl mx-auto text-lg reveal delay-200">
-            25 acres of lush sanctuary, engineered for intellectual curiosity and physical vitality.
+            2 acres of lush sanctuary, engineered for intellectual curiosity and physical vitality.
           </p>
           <div className="mt-12 reveal delay-300">
-             <button type="button" className="bg-white/10 backdrop-blur-md border border-white/20 text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all flex items-center mx-auto group">
-                <Play className="mr-3 fill-white" size={16} /> Virtual Campus Tour
-             </button>
+             <Link to="/media/gallery" className="bg-white/10 backdrop-blur-md border border-white/20 text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all inline-flex items-center mx-auto group">
+                <Play className="mr-3 fill-white group-hover:fill-primary" size={16} /> Explore Campus Gallery
+             </Link>
           </div>
         </div>
       </section>
@@ -104,7 +104,7 @@ const Campus: React.FC = () => {
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
                      {[
                         { label: "Zone A: Foundational", val: "Grades Pre-K to 2", icon: Compass },
-                        { label: "Zone B: Academic Block", val: "Grades 3 to 12", icon: MapPin },
+                        { label: "Zone B: Academic Block", val: "Grades 3 to 10", icon: MapPin },
                         { label: "Zone C: Sports Complex", val: "Fields & Courts", icon: Dumbbell },
                         { label: "Zone D: Admin & Media", val: "Visitor Center", icon: Globe }
                      ].map((zone, i) => (
@@ -123,9 +123,9 @@ const Campus: React.FC = () => {
                      <p className="text-black mb-10 leading-relaxed">
                         Download our high-resolution interactive master plan to explore every wing, lab, and green space on the campus.
                      </p>
-                     <button type="button" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl w-full sm:w-auto">
-                        Download Master Plan PDF
-                     </button>
+                     <Link to="/contact" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl w-full sm:w-auto inline-block">
+                        Schedule a Campus Tour
+                     </Link>
                   </div>
                </div>
             </div>

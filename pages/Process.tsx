@@ -281,9 +281,9 @@ const Process: React.FC = () => {
         <div className="container mx-auto px-6 reveal">
            <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">The future of your child <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">starts here.</span></h2>
            <div className="flex flex-wrap justify-center gap-6">
-              <button type="button" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
-                 Download Prospectus
-              </button>
+              <Link to="/contact" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-block">
+                 Request Prospectus
+              </Link>
               <Link to="/about/why-kps" className="bg-white border-2 border-primary text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
                  Why Choose KPS?
               </Link>

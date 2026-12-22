@@ -7,9 +7,12 @@ import {
   MessageSquare, Users, Briefcase, ChevronRight,
   Send, Globe, ShieldCheck, Heart, Linkedin
 } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import ContactForm from '../components/ContactForm';
+import { usePopup } from '../context/PopupContext';
 
 const Contact: React.FC = () => {
+  const { openPopup } = usePopup();
   useEffect(() => {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
@@ -30,21 +33,24 @@ const Contact: React.FC = () => {
       desc: "For all queries regarding new enrollments and campus visits.",
       val: "9071887788, 8310663628, 080 29736819",
       icon: Users,
-      action: "Call Now"
+      action: "Call Now",
+      href: "tel:+919071887788"
     },
     {
       title: "General Enquiries",
       desc: "For existing students, academic verification and admin support.",
       val: "Info@kpscbse.edu.in",
       icon: Mail,
-      action: "Send Email"
+      action: "Send Email",
+      href: "mailto:Info@kpscbse.edu.in"
     },
     {
       title: "Careers & HR",
       desc: "Join our team of elite educators and support staff.",
       val: "Info@kpscbse.edu.in",
       icon: Briefcase,
-      action: "View Openings"
+      action: "View Openings",
+      to: "/careers"
     }
   ];
 
@@ -85,9 +91,15 @@ const Contact: React.FC = () => {
                   <h3 className="text-2xl font-serif font-bold text-primary mb-4">{item.title}</h3>
                   <p className="text-black text-sm leading-relaxed mb-8">{item.desc}</p>
                   <p className="text-xl font-black text-primary mb-10 group-hover:text-secondary transition-colors">{item.val}</p>
-                  <button type="button" className="mt-auto px-8 py-3 rounded-full border-2 border-primary/10 text-primary font-black text-[10px] uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
-                    {item.action}
-                  </button>
+                  {item.to ? (
+                    <Link to={item.to} className="mt-auto px-8 py-3 rounded-full border-2 border-primary/10 text-primary font-black text-[10px] uppercase tracking-widest hover:bg-primary hover:text-white transition-all inline-block">
+                      {item.action}
+                    </Link>
+                  ) : (
+                    <a href={item.href} className="mt-auto px-8 py-3 rounded-full border-2 border-primary/10 text-primary font-black text-[10px] uppercase tracking-widest hover:bg-primary hover:text-white transition-all inline-block">
+                      {item.action}
+                    </a>
+                  )}
                 </div>
               </div>
             ))}
@@ -113,7 +125,7 @@ const Contact: React.FC = () => {
                        <h4 className="text-xl font-bold text-primary mb-2">Campus Address</h4>
                        <p className="text-black leading-relaxed">
                          22/1, Chokkanahalli, Hegde Nagar Main Road,  <br />
-                        Yelahanka Hobli Bengalur,<br />
+                        Yelahanka Hobli,<br />
                         Bengaluru, Karnataka 560064
                        </p>
                     </div>
@@ -140,9 +152,9 @@ const Contact: React.FC = () => {
                     <div className="bg-white p-8 rounded-[2rem] shadow-2xl flex flex-col items-center">
                        <MapPin className="text-secondary mb-4 animate-bounce" size={48} />
                        <h4 className="text-primary font-black uppercase text-xs tracking-widest mb-4">Karnataka Public School</h4>
-                       <button type="button" className="bg-primary text-white px-6 py-3 rounded-full text-[10px] font-black uppercase tracking-widest hover:bg-secondary transition-all">
+                       <a href="https://maps.google.com/?q=Karnataka+Public+School+Chokkanahalli+Hegde+Nagar+Bengaluru" target="_blank" rel="noopener noreferrer" className="bg-primary text-white px-6 py-3 rounded-full text-[10px] font-black uppercase tracking-widest hover:bg-secondary transition-all inline-block">
                           Get Directions
-                       </button>
+                       </a>
                     </div>
                  </div>
               </div>
@@ -213,7 +225,7 @@ const Contact: React.FC = () => {
                         <div className="text-center">
                            <Heart className="text-secondary mx-auto mb-6 fill-secondary" size={48} />
                            <h3 className="text-3xl font-serif font-black italic">Legacy <br /> of Love</h3>
-                           <p className="text-[10px] font-black uppercase tracking-[0.3em] text-white/40 mt-4 underline underline-offset-8">Established 1998</p>
+                           <p className="text-[10px] font-black uppercase tracking-[0.3em] text-white/40 mt-4 underline underline-offset-8">Established 2005</p>
                         </div>
                      </div>
                   </div>
@@ -227,12 +239,12 @@ const Contact: React.FC = () => {
         <div className="container mx-auto px-6 reveal">
            <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">The journey of excellence <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">starts with a conversation.</span></h2>
            <div className="flex flex-wrap justify-center gap-6">
-              <button type="button" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+              <button type="button" onClick={openPopup} className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  Request a Call Back
               </button>
-              <button type="button" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+              <Link to="/admissions/faqs" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all inline-block">
                  Our FAQ Library
-              </button>
+              </Link>
            </div>
         </div>
       </section>

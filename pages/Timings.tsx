@@ -227,9 +227,9 @@ const Timings: React.FC = () => {
       <section className="py-24 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
            <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic">Ready to experience <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">the KPS lifestyle?</span></h2>
-           <button type="button" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+           <Link to="/contact" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-block">
               Book a Campus Visit
-           </button>
+           </Link>
         </div>
       </section>
     </main>

@@ -1,5 +1,6 @@
 
 import React, { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import { Book, Globe, ShieldCheck, Clock, Layers, Users, Star, ArrowRight, Library as LibraryIcon, Search, Headphones } from 'lucide-react';
 
@@ -176,12 +177,12 @@ const Library: React.FC = () => {
         <div className="container mx-auto px-6 reveal">
           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Sculpting minds through the <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">power of words.</span></h2>
           <div className="flex justify-center gap-6">
-            <button type="button" className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+            <Link to="/contact" className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-block">
                Contact Librarian
-            </button>
-            <button type="button" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+            </Link>
+            <Link to="/academics" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all inline-block">
                Back to Academics
-            </button>
+            </Link>
           </div>
         </div>
       </section>

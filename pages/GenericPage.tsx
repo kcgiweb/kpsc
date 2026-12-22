@@ -1,7 +1,7 @@
 
 import React from 'react';
 import SEO from '../components/SEO';
-import { useLocation } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { CheckCircle2, ChevronRight } from 'lucide-react';
 import ContactForm from '../components/ContactForm';
 
@@ -78,12 +78,17 @@ const GenericPage: React.FC = () => {
               <div className="bg-gray-50 rounded-2xl p-8 sticky top-32">
                 <h4 className="text-xl font-bold text-primary mb-6">Explore Sections</h4>
                 <ul className="space-y-4">
-                  {['Overview', 'Recent Updates', 'Key Features', 'Related Documents'].map(item => (
-                    <li key={item}>
-                      <button type="button" className="flex items-center justify-between w-full group text-left">
-                        <span className="text-black group-hover:text-primary group-hover:font-bold transition-all">{item}</span>
+                  {[
+                    { label: 'Overview', to: '/about/us' },
+                    { label: 'Academics', to: '/academics/overview' },
+                    { label: 'Admissions', to: '/admissions/process' },
+                    { label: 'Contact Us', to: '/contact' },
+                  ].map(item => (
+                    <li key={item.label}>
+                      <Link to={item.to} className="flex items-center justify-between w-full group text-left">
+                        <span className="text-black group-hover:text-primary group-hover:font-bold transition-all">{item.label}</span>
                         <ChevronRight size={16} className="text-black group-hover:text-secondary group-hover:translate-x-1 transition-all" />
-                      </button>
+                      </Link>
                     </li>
                   ))}
                 </ul>

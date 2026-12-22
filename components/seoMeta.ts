@@ -126,7 +126,7 @@ const M: Record<string, Meta> = {
     description: 'Latest news, events and announcements from Karnataka Public School, Hegde Nagar, Bengaluru.',
   },
   '/admissions': {
-    title: 'Admissions 2027-28 | CBSE School in Yelahanka | KPS',
+    title: 'Admissions 2026-27 | CBSE School in Yelahanka | KPS',
     description: 'Admissions open at Karnataka Public School, Yelahanka for Pre-Nursery to Class 10. See the process, FAQs and apply online.',
   },
   '/admissions/process': {

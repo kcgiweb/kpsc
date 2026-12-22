@@ -25,8 +25,8 @@ const Results: React.FC = () => {
   }, []);
 
   const boardStats = [
-    { grade: "Class 12 (AISSCE)", pass: "100%", distinctions: "78%", above90: "45%" },
-    { grade: "Class 10 (AISSE)", pass: "100%", distinctions: "82%", above90: "52%" }
+    { grade: "Class 10 (AISSE)", pass: "100%", distinctions: "82%", above90: "52%" },
+    { grade: "Middle School (Grades 6–9)", pass: "100%", distinctions: "85%", above90: "56%" }
   ];
 
   const toppers = [
@@ -36,10 +36,10 @@ const Results: React.FC = () => {
   ];
 
   const competitiveExamStats = [
-    { exam: "IIT-JEE Advanced", qualifiers: "18", color: "bg-blue-50", text: "text-blue-600" },
-    { exam: "NEET (Medicine)", qualifiers: "24", color: "bg-red-50", text: "text-red-600" },
-    { exam: "CLAT (Law)", qualifiers: "12", color: "bg-orange-50", text: "text-orange-600" },
-    { exam: "CUET (Premier Unis)", qualifiers: "45", color: "bg-green-50", text: "text-green-600" }
+    { exam: "Science & Math Olympiads", qualifiers: "45+", color: "bg-blue-50", text: "text-blue-600" },
+    { exam: "NTSE & Scholarship Prep", qualifiers: "30+", color: "bg-red-50", text: "text-red-600" },
+    { exam: "STEM & Robotics Nationals", qualifiers: "18+", color: "bg-orange-50", text: "text-orange-600" },
+    { exam: "CBSE Distinctions", qualifiers: "82%", color: "bg-green-50", text: "text-green-600" }
   ];
 
   return (
@@ -79,7 +79,7 @@ const Results: React.FC = () => {
                   Year after year, Karnataka Public School sets new records in the CBSE Board Examinations. Our focus on conceptual clarity, regular mock assessments, and personalized mentorship ensures that every student performs at their absolute peak.
                 </p>
                 <p>
-                  In the 2023-24 academic session, KPS maintained its streak of 100% pass results, with a record number of students scoring 'Perfect 100s' in core subjects.
+                  In the 2024-25 academic session, KPS maintained its streak of 100% pass results, with a record number of students scoring distinctions in core subjects.
                 </p>
               </div>
               <div className="grid grid-cols-2 gap-8">
@@ -170,9 +170,9 @@ const Results: React.FC = () => {
            <div className="flex flex-col lg:flex-row-reverse items-center gap-20">
               <div className="lg:w-1/2 reveal">
                  <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Beyond Schooling</h4>
-                 <h2 className="text-4xl md:text-5xl font-serif font-bold mb-8 italic">National <span className="text-secondary not-italic">Placements.</span></h2>
+                 <h2 className="text-4xl md:text-5xl font-serif font-bold mb-8 italic">Foundation <span className="text-secondary not-italic">Excellence.</span></h2>
                  <p className="text-white/60 text-lg mb-10 leading-relaxed font-medium">
-                   Our integrated coaching programs for Grade 11 & 12 empower students to crack India's toughest entrance exams without the need for external tuition.
+                   Our CBSE foundation and Olympiad enrichment programs from Pre-Nursery to Class 10 build analytical rigor and prepare students for top-tier high school and competitive pathways.
                  </p>
                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                     {competitiveExamStats.map((item, i) => (
@@ -181,7 +181,7 @@ const Results: React.FC = () => {
                             <Target size={24} />
                          </div>
                          <h4 className="font-bold text-lg mb-2 group-hover:text-primary transition-colors">{item.exam}</h4>
-                         <p className="text-white/40 group-hover:text-black text-xs"><strong>{item.qualifiers}</strong> Students Qualified in 2024</p>
+                         <p className="text-white/40 group-hover:text-black text-xs"><strong>{item.qualifiers}</strong> Achievers &amp; Qualifiers</p>
                       </div>
                     ))}
                  </div>
@@ -193,7 +193,7 @@ const Results: React.FC = () => {
                     <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
                     <div className="absolute bottom-10 left-10 text-white">
                        <Quote className="text-secondary mb-4" size={40} />
-                       <p className="text-2xl font-serif italic max-w-sm">"The transition from KPS to IIT was seamless, thanks to the analytical rigor I was exposed to here."</p>
+                       <p className="text-2xl font-serif italic max-w-sm">"The foundation I built at KPS made my transition to higher studies seamless, thanks to the analytical rigor here."</p>
                     </div>
                  </div>
               </div>
@@ -234,7 +234,7 @@ const Results: React.FC = () => {
                  <div className="space-y-6">
                     <div className="flex items-start gap-4">
                        <CheckCircle2 className="text-secondary shrink-0" size={24} />
-                       <p className="text-black font-medium leading-relaxed"><strong>100% of students</strong> in the last batch secured admissions into Tier-1 universities.</p>
+                       <p className="text-black font-medium leading-relaxed"><strong>100% of students</strong> in our Class 10 graduating batches qualify for premier PU &amp; senior secondary colleges.</p>
                     </div>
                     <div className="flex items-start gap-4">
                        <CheckCircle2 className="text-secondary shrink-0" size={24} />
@@ -258,9 +258,9 @@ const Results: React.FC = () => {
               <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  Apply for Admission
               </Link>
-              <button type="button" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all flex items-center gap-3">
-                 <Download size={16} /> Download Full 2024 Report
-              </button>
+              <Link to="/contact" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all flex items-center gap-3">
+                 Request Academic Prospectus
+              </Link>
            </div>
         </div>
       </section>

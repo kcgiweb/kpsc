@@ -126,7 +126,7 @@ const Awards: React.FC = () => {
       org: "Education Today",
       year: "2023",
       desc: "Ranked among India’s Top CBSE Schools – Parameter Wise, achieving No.1 position in Co-Curricular Education.",
-      image: "/images/Certificate of Achievement2.JPG",
+      image: "/images/Certificate of Achievement.JPG",
       bg: "bg-rose-50"
     },
     {
@@ -352,9 +352,9 @@ const Awards: React.FC = () => {
               <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  Apply for Admission
               </Link>
-              <button type="button" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all flex items-center gap-3">
-                 <Download size={16} /> Achievement Report 2024
-              </button>
+              <Link to="/achievements/results" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all flex items-center gap-3">
+                 View Board Results
+              </Link>
            </div>
         </div>
       </section>

@@ -1,5 +1,6 @@
 
 import React, { useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import { Bus, MapPin, ShieldCheck, Zap, Phone, Clock, Search, Download, ChevronRight } from 'lucide-react';
 
@@ -95,9 +96,9 @@ const Transport: React.FC = () => {
                   <p className="text-white/40 text-sm leading-relaxed mb-10">
                     Download the transport policy and application form to secure a seat for the upcoming academic session.
                   </p>
-                  <button type="button" className="w-full bg-secondary text-white py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-xl">
-                    Download Form PDF
-                  </button>
+                  <Link to="/contact" className="w-full bg-secondary text-white py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-xl block text-center">
+                    Enquire for Transport
+                  </Link>
                </div>
             </div>
           </div>
@@ -107,9 +108,9 @@ const Transport: React.FC = () => {
       <section className="py-24 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
            <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic">Punctuality with <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Peace of Mind.</span></h2>
-           <button type="button" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all">
+           <Link to="/contact" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all inline-block">
               Contact Transport Manager
-           </button>
+           </Link>
         </div>
       </section>
     </main>

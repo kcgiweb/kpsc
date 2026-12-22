@@ -249,9 +249,9 @@ const Uniform: React.FC = () => {
                 Download our visual handbook for a complete lookbook of regular, PE, and winter uniforms for all grade levels.
               </p>
               <div className="flex flex-wrap justify-center gap-6">
-                 <button type="button" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl flex items-center group">
-                    Download Visual Guide PDF <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" size={16} />
-                 </button>
+                 <Link to="/contact" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-flex items-center group">
+                    Request Visual Guide <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" size={16} />
+                 </Link>
                  <Link to="/school/conduct" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
                     View Code of Conduct
                  </Link>

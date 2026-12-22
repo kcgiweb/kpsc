@@ -213,7 +213,7 @@ const AcademicsOverview: React.FC = () => {
       <section className="py-24 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Nurturing curiosity into <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">excellence.</span></h2>
-          <p className="text-black max-w-xl mx-auto mb-12">Admissions for the 2024-25 academic year are currently open for all grades. Secure your child's seat in an ecosystem of growth.</p>
+          <p className="text-black max-w-xl mx-auto mb-12">Admissions for the 2026-27 academic year are currently open for all grades. Secure your child's seat in an ecosystem of growth.</p>
           <div className="flex justify-center gap-6">
             <Link to="/admissions/process" className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                Apply Now

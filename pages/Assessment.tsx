@@ -250,7 +250,7 @@ const Assessment: React.FC = () => {
           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight">Investing in your child's <br /> <span className="text-secondary italic">complete success.</span></h2>
           <div className="flex justify-center gap-6">
             <Link to="/admissions/process" className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
-               Apply for 2024-25
+               Apply for 2026-27
             </Link>
             <Link to="/academics/overview" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
                Back to Overview

@@ -67,9 +67,9 @@ const LearningProgram: React.FC = () => {
                 </p>
               </div>
               <div className="mt-12">
-                 <button type="button" className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl flex items-center group">
+                 <Link to="/infrastructure/details" className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-flex items-center group">
                     View Tech Modules <ArrowRight className="ml-2 group-hover:translate-x-2 transition-transform" size={16} />
-                 </button>
+                 </Link>
               </div>
             </div>
             <div className="lg:w-1/2 reveal delay-400 grid grid-cols-1 sm:grid-cols-2 gap-6">

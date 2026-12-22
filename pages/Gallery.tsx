@@ -180,7 +180,7 @@ const Gallery: React.FC = () => {
       {/* Lightbox */}
       {selectedImage && (
         <div className="fixed inset-0 z-[100] bg-black/95 backdrop-blur-xl flex items-center justify-center p-4 md:p-10 animate-fade-in" onClick={() => setSelectedImage(null)}>
-          <button type="button" className="absolute top-10 right-10 w-12 h-12 rounded-full bg-white/10 border border-white/20 text-white flex items-center justify-center hover:bg-secondary transition-all group">
+          <button type="button" onClick={() => setSelectedImage(null)} aria-label="Close image preview" className="absolute top-10 right-10 w-12 h-12 rounded-full bg-white/10 border border-white/20 text-white flex items-center justify-center hover:bg-secondary transition-all group">
             <X size={24} />
           </button>
           
@@ -191,12 +191,12 @@ const Gallery: React.FC = () => {
             onClick={(e) => e.stopPropagation()}
           />
           
-          <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex items-center space-x-6 text-white/60">
-             <button type="button" className="hover:text-secondary transition-colors flex items-center gap-2 text-[10px] font-black uppercase tracking-widest">
+          <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex items-center space-x-6 text-white/60" onClick={(e) => e.stopPropagation()}>
+             <a href={selectedImage} download className="hover:text-secondary transition-colors flex items-center gap-2 text-[10px] font-black uppercase tracking-widest">
                 <Download size={18} /> Download
-             </button>
+             </a>
              <div className="w-px h-6 bg-white/10"></div>
-             <button type="button" className="hover:text-secondary transition-colors flex items-center gap-2 text-[10px] font-black uppercase tracking-widest">
+             <button type="button" onClick={() => { if (navigator.share) { navigator.share({ title: 'KPS Gallery', url: window.location.href }).catch(() => {}); } else { navigator.clipboard?.writeText(window.location.href); } }} className="hover:text-secondary transition-colors flex items-center gap-2 text-[10px] font-black uppercase tracking-widest">
                 <Share2 size={18} /> Share
              </button>
           </div>
@@ -209,12 +209,12 @@ const Gallery: React.FC = () => {
            <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Relive the moments that <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">define us.</span></h2>
            <p className="text-black max-w-xl mx-auto mb-12">Follow our journey in real-time on our social handles for daily updates and live event coverage.</p>
            <div className="flex flex-wrap justify-center gap-6">
-              <button type="button" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+              <a href="https://www.instagram.com/kpscbse?igsh=ZnB5cm4ya2p6bXBt" target="_blank" rel="noopener noreferrer" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-block">
                  Follow on Instagram
-              </button>
-              <button type="button" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+              </a>
+              <a href="https://youtube.com/@kps_cbse?si=-KFwPAut3yTHvs1a" target="_blank" rel="noopener noreferrer" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all inline-block">
                  Our YouTube Channel
-              </button>
+              </a>
            </div>
         </div>
       </section>

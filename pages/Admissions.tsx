@@ -78,7 +78,7 @@ const Admissions: React.FC = () => {
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/40 to-primary"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Admissions 2024-25</h4>
+          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Admissions 2026-27</h4>
           <h1 className="text-white text-6xl md:text-9xl font-serif font-black mb-8 leading-tight reveal delay-100 italic">
             Begin Your <span className="text-secondary not-italic underline decoration-4 underline-offset-8">Legacy.</span>
           </h1>

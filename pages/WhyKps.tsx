@@ -202,7 +202,7 @@ const WhyKps: React.FC = () => {
               <div className="absolute bottom-0 right-0 w-96 h-96 bg-secondary/10 rounded-full translate-y-1/2 translate-x-1/2 blur-3xl"></div>
               <h2 className="text-4xl md:text-6xl font-serif font-bold mb-8 italic">Ready to make the <span className="text-secondary not-italic underline decoration-2 underline-offset-8">choice?</span></h2>
               <p className="text-white/60 text-lg max-w-2xl mx-auto mb-12">
-                Join a community that values your child's future as much as you do. Admissions for the Academic Year 2024-25 are closing soon.
+                Join a community that values your child's future as much as you do. Admissions for the Academic Year 2026-27 are open.
               </p>
               <div className="flex flex-col sm:flex-row justify-center gap-6">
                  <Link to="/admissions/process" className="bg-secondary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-2xl flex items-center justify-center group">

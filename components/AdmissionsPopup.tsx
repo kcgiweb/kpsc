@@ -6,13 +6,19 @@ import MerittoIframeForm from './MerittoIframeForm';
 const AdmissionsPopup: React.FC = () => {
   const { isOpen, openPopup, closePopup } = usePopup();
   useEffect(() => {
-    // Show popup after 10 seconds delay
+    if (sessionStorage.getItem('kps_popup_dismissed')) return;
+    // Show popup once per session after 10 seconds delay
     const timer = setTimeout(() => {
       openPopup();
     }, 10000);
     
     return () => clearTimeout(timer);
   }, [openPopup]);
+
+  const handleClose = () => {
+    sessionStorage.setItem('kps_popup_dismissed', '1');
+    closePopup();
+  };
 
   if (!isOpen) return null;
 
@@ -22,7 +28,7 @@ const AdmissionsPopup: React.FC = () => {
         
         {/* Close Button */}
         <button type="button" 
-          onClick={closePopup}
+          onClick={handleClose}
           aria-label="Close admissions dialog"
           className="absolute top-4 right-4 w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-500 hover:bg-red-50 hover:text-red-500 transition-all z-10"
         >

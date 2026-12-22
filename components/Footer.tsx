@@ -8,7 +8,7 @@ const FOOTER_LINKS: Record<string, string> = {
   'Philosophy': '/about/philosophy',
   'Vision & Mission': '/about/vision-mission',
   'Management Speak': '/about/directors-speak',
-  'Director’s Message': '/about/principals-message',
+  'Principal’s Message': '/about/principals-message',
   'Faculty': '/about/faculty',
   'Why KPS?': '/about/why-kps',
   'Careers': '/careers',
@@ -46,7 +46,7 @@ const Footer: React.FC = () => {
               <div className="flex items-start space-x-4 group">
                  <MapPin className="text-secondary shrink-0 mt-1" size={20} />
                  <span className="text-black text-sm leading-relaxed group-hover:text-primary transition-colors">
-                   22/1, Chokkanahalli, Hegde Nagar Main Road, Yelahanka Hobli Bengalur, <br />
+                   22/1, Chokkanahalli, Hegde Nagar Main Road, Yelahanka Hobli, <br />
                    Bengaluru, Karnataka 560064
                  </span>
               </div>
@@ -78,7 +78,7 @@ const Footer: React.FC = () => {
               <span className="w-2 h-8 bg-secondary mr-4"></span> About Us
             </h3>
             <ul className="space-y-4">
-              {['Philosophy', 'Vision & Mission', 'Management Speak', 'Director’s Message', 'Faculty', 'Why KPS?', 'Careers'].map(item => (
+              {['Philosophy', 'Vision & Mission', 'Management Speak', 'Principal’s Message', 'Faculty', 'Why KPS?', 'Careers'].map(item => (
                 <li key={item}>
                   <Link to={FOOTER_LINKS[item]} className="text-black text-xs font-bold uppercase tracking-wider hover:text-secondary flex items-center transition-all">
                     <ChevronRight size={14} className="mr-2 text-black" /> {item}

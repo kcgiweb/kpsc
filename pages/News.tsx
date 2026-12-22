@@ -233,8 +233,7 @@ const News: React.FC = () => {
                       Read More
                     </Link>
                     <div className="flex gap-4">
-                      <button type="button" aria-label="Share article" className="text-black hover:text-secondary transition-colors"><Share2 size={16} /></button>
-                      <button type="button" aria-label="Bookmark article" className="text-black hover:text-secondary transition-colors"><Bookmark size={16} /></button>
+                      <button type="button" onClick={() => { if (navigator.share) { navigator.share({ title: news.title, url: window.location.href }).catch(() => {}); } else { navigator.clipboard?.writeText(window.location.href); } }} aria-label="Share article" className="text-black hover:text-secondary transition-colors"><Share2 size={16} /></button>
                     </div>
                   </div>
                 </div>
@@ -294,12 +293,12 @@ const News: React.FC = () => {
                              <h4 className="font-bold text-primary text-lg">{nl.name}</h4>
                           </div>
                        </div>
-                       <button type="button" className="flex flex-col items-center group/btn">
+                       <Link to="/contact" className="flex flex-col items-center group/btn" aria-label={`Request ${nl.name}`}>
                           <div className="w-10 h-10 rounded-full border-2 border-gray-100 flex items-center justify-center text-black group-hover:border-secondary group-hover:text-secondary transition-colors">
                              <Download size={18} />
                           </div>
                           <span className="text-[8px] font-black uppercase tracking-widest text-black group-hover:text-secondary mt-2">{nl.size}</span>
-                       </button>
+                       </Link>
                     </div>
                   ))}
                </div>
@@ -338,9 +337,9 @@ const News: React.FC = () => {
               <Link to="/media/gallery" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  Photo Gallery
               </Link>
-              <button type="button" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+              <Link to="/media" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all inline-block">
                  In the Media
-              </button>
+              </Link>
            </div>
         </div>
       </section>

@@ -237,9 +237,9 @@ const Media: React.FC = () => {
                    For media enquiries, interview requests with the management, or high-resolution brand assets, please reach out to our communications department. We maintain an open-door policy for credible institutional reporting.
                  </p>
                  <div className="flex flex-wrap gap-4">
-                    <button type="button" className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
-                       Media Kit Download
-                    </button>
+                    <Link to="/contact" className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-block">
+                       Request Media Kit
+                    </Link>
                     <Link to="/contact" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
                        Contact Press Office
                     </Link>
@@ -262,7 +262,7 @@ const Media: React.FC = () => {
            <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Be part of the <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">continuing story.</span></h2>
            <div className="flex flex-wrap justify-center gap-6">
               <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
-                 Admissions 2024-25
+                 Admissions 2026-27
               </Link>
               <Link to="/media/news" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
                  Recent News

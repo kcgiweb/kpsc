@@ -236,9 +236,9 @@ const Faculty: React.FC = () => {
           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8">Join the Academic Legacy</h2>
           <p className="text-black max-w-2xl mx-auto mb-12 text-lg">We are always scouting for high-caliber educators who are passionate about sculpting the leaders of tomorrow.</p>
           <div className="flex justify-center gap-6">
-            <button type="button" className="bg-secondary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-primary transition-all shadow-xl">
+            <Link to="/careers" className="bg-secondary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-primary transition-all shadow-xl inline-block">
               Apply as Faculty
-            </button>
+            </Link>
             {/* Fixed: Added Link import above to resolve undefined reference */}
             <Link to="/admissions/process" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
               Student Admission

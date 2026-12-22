@@ -290,7 +290,7 @@ const Home: React.FC = () => {
         <div className="animate-marquee flex items-center space-x-20 w-max px-10" style={{ animationDuration: '35s' }}>
           {[1, 2, 3, 4].map(i => (
             <span key={i} className="text-xs font-black uppercase tracking-[0.3em] whitespace-nowrap text-black">
-              Admissions open for Academic Year 2026-27. Visit campus for details. • Awarded "Best Infrastructure" by Education World 2023. • Integrated Coaching for Grade 11-12 now available.
+              Admissions open for Academic Year 2026-27. Visit campus for details. • Awarded "Best Infrastructure" by Education World 2023. • Pre-Nursery to Class 10 CBSE Curriculum · Hegde Nagar, Yelahanka.
             </span>
           ))}
         </div>
@@ -333,7 +333,7 @@ const Home: React.FC = () => {
                   { title: 'Unit Assessments', cat: 'Academics' },
                   { title: 'Annual Sports Meet', cat: 'Sports' },
                 ].map((event, i) => (
-                  <div key={i} className="flex gap-4 group cursor-pointer items-center">
+                  <Link key={i} to="/media/news" className="flex gap-4 group cursor-pointer items-center">
                     <div className="shrink-0 w-12 h-12 bg-white rounded-xl shadow-[0_5px_15px_rgba(0,0,0,0.05)] border-b-4 border-secondary/20 group-hover:border-secondary transition-all flex items-center justify-center group-hover:-translate-y-1">
                       <Calendar size={14} className="text-black group-hover:text-secondary transition-colors" />
                     </div>
@@ -341,7 +341,7 @@ const Home: React.FC = () => {
                       <h3 className="text-[13px] font-bold text-primary leading-tight group-hover:text-secondary transition-colors mb-0.5">{event.title}</h3>
                       <span className="text-[8px] font-black text-secondary uppercase tracking-[0.2em]">{event.cat}</span>
                     </div>
-                  </div>
+                  </Link>
                 ))}
               </div>
             </div>
@@ -521,26 +521,26 @@ const Home: React.FC = () => {
       </section>
 
       {/* Virtual Tour Reveal */}
-      <section className="reveal relative py-12 z-10">
+      <section className="reveal relative py-16 z-10">
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h2 className="text-3xl md:text-5xl font-serif font-bold mb-12 text-primary">Virtual Tour of KPS</h2>
-          <div className="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 w-[92%] lg:w-[88%] perspective-3000">
+          <h2 className="text-3xl md:text-5xl font-serif font-bold mb-10 text-primary">Virtual Tour of KPS</h2>
+          <div className="w-full max-w-6xl mx-auto perspective-3000">
             <div className="bg-primary rounded-[2rem] p-6 md:p-10 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.4)] border-b-[6px] border-secondary flex flex-wrap justify-between items-center gap-4">
               {[
-                { label: 'Laboratories', Icon: Microscope },
-                { label: 'Smart Classrooms', Icon: Monitor },
-                { label: 'Sports Facilities', Icon: Dumbbell },
-                { label: 'Computer Lab', Icon: Laptop },
-                { label: 'Library', Icon: LibraryIcon },
-                { label: 'GPS Transport', Icon: MapPin },
-                { label: 'CCTV Surveillance', Icon: Camera },
+                { label: 'Laboratories', Icon: Microscope, link: '/infrastructure/details' },
+                { label: 'Smart Classrooms', Icon: Monitor, link: '/infrastructure/details' },
+                { label: 'Sports Facilities', Icon: Dumbbell, link: '/achievements/sports' },
+                { label: 'Computer Lab', Icon: Laptop, link: '/infrastructure/details' },
+                { label: 'Library', Icon: LibraryIcon, link: '/academics/library' },
+                { label: 'GPS Transport', Icon: MapPin, link: '/infrastructure/transport' },
+                { label: 'CCTV Surveillance', Icon: Camera, link: '/infrastructure/security' },
               ].map((item, i) => (
-                <div key={i} className="flex flex-col items-center group cursor-pointer flex-1 min-w-[90px]">
+                <Link key={i} to={item.link} className="flex flex-col items-center group cursor-pointer flex-1 min-w-[90px]">
                   <div className="w-14 h-14 rounded-full bg-white flex items-center justify-center text-primary mb-3 shadow-xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
                     <item.Icon size={26} strokeWidth={2} />
                   </div>
                   <span className="text-white text-[9px] font-black uppercase tracking-wider text-center">{item.label}</span>
-                </div>
+                </Link>
               ))}
             </div>
           </div>
@@ -734,7 +734,7 @@ const Home: React.FC = () => {
                   <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-primary shadow-lg border-b-4 border-secondary shrink-0 group-hover:bg-secondary group-hover:text-white transition-all"><MapPin size={18} /></div>
                   <div>
                     <p className="font-black text-[11px] uppercase tracking-widest text-primary mb-1">Visit Us</p>
-                    <p className="text-black font-medium text-[13px]">22/1, Chokkanahalli, Hegde Nagar Main Road, Yelahanka Hobli Bengalur,
+                    <p className="text-black font-medium text-[13px]">22/1, Chokkanahalli, Hegde Nagar Main Road, Yelahanka Hobli,
                       <br />Bengaluru, Karnataka 560064</p>
                   </div>
                 </div>
