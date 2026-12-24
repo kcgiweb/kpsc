@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 
 const NotFound: React.FC = () => (
-  <main className="min-h-[60vh] flex items-center justify-center px-4 py-24 text-center">
+  <main className="min-min-h-[340px] md:min-h-[400px] py-20 pt-28 flex items-center justify-center px-4 py-14 md:py-16 text-center">
     <SEO title="Page Not Found" description="The page you are looking for does not exist." noindex />
     <div>
       <p className="text-secondary font-bold tracking-widest uppercase mb-4">404</p>

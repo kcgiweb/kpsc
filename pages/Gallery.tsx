@@ -129,7 +129,7 @@ const Gallery: React.FC = () => {
     <main className="bg-[#fcfcfc] min-h-screen">
       <SEO title="Gallery" />
       {/* Editorial Hero */}
-      <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-[340px] md:min-h-[400px] py-20 pt-28 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
             src="/images/homeAcademics.JPG" 
@@ -139,9 +139,9 @@ const Gallery: React.FC = () => {
           <div className="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Visual Archive</h4>
-          <h1 className="text-white text-5xl md:text-8xl font-serif font-black mb-6 reveal delay-100 italic">
-            Snapshots of <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Excellence.</span>
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Visual Archive</h4>
+          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-black mb-6 reveal delay-100 italic">
+            Snapshots of <span className="text-secondary not-italic">Excellence.</span>
           </h1>
           <p className="text-white/60 max-w-2xl mx-auto text-lg reveal delay-200">
             A window into the vibrant life at Karnataka Public School. Witness the joy of discovery and the spirit of competition.
@@ -166,7 +166,7 @@ const Gallery: React.FC = () => {
                 <button type="button"
                   key={cat}
                   onClick={() => setActiveFilter(cat)}
-                  className={`shrink-0 px-6 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap border ${
+                  className={`shrink-0 px-6 py-2.5 rounded-full text-xs font-black uppercase tracking-widest transition-all whitespace-nowrap border ${
                     activeFilter === cat 
                       ? 'bg-secondary border-secondary text-white shadow-xl shadow-secondary/20' 
                       : 'bg-white border-gray-200 text-black hover:border-secondary hover:text-secondary'
@@ -195,7 +195,7 @@ const Gallery: React.FC = () => {
             {filteredItems.map((item, i) => (
               <div 
                 key={item.id} 
-                className="reveal break-inside-avoid group relative cursor-pointer overflow-hidden rounded-[2.5rem] border border-gray-100 shadow-lg bg-white transition-all duration-700 hover:shadow-2xl hover:-translate-y-2"
+                className="reveal break-inside-avoid group relative cursor-pointer overflow-hidden rounded-2xl border border-gray-100 shadow-lg bg-white transition-all duration-700 hover:shadow-lg hover:-translate-y-2"
                 style={{ transitionDelay: `${(i % 3) * 100}ms` }}
                 onClick={() => setSelectedMedia({ url: item.url, type: item.type, title: item.title })}
               >
@@ -221,7 +221,7 @@ const Gallery: React.FC = () => {
                       {item.type === 'video' ? <Play size={24} /> : <Maximize2 size={24} />}
                     </div>
                     <h3 className="text-white font-serif font-bold text-xl mb-2 translate-y-4 group-hover:translate-y-0 transition-transform duration-500">{item.title}</h3>
-                    <span className="text-secondary font-black uppercase text-[10px] tracking-[0.3em] translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">{item.category}</span>
+                    <span className="text-secondary font-black uppercase text-xs tracking-widest translate-y-4 group-hover:translate-y-0 transition-transform duration-500 delay-75">{item.category}</span>
                   </div>
                 </div>
               </div>
@@ -238,7 +238,7 @@ const Gallery: React.FC = () => {
       </section>
 
       {/* Media Stats Banner */}
-      <section className="py-24 bg-primary text-white overflow-hidden relative">
+      <section className="py-14 md:py-16 bg-primary text-white overflow-hidden relative">
         <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: `url('/images/homeGallery1.jpg')`, backgroundSize: '400px' }}></div>
         <div className="container mx-auto px-6 relative z-10">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-12 text-center">
@@ -253,7 +253,7 @@ const Gallery: React.FC = () => {
                   <stat.icon size={28} className="text-secondary group-hover:text-white" />
                 </div>
                 <h3 className="text-4xl md:text-5xl font-black mb-2">{stat.val}</h3>
-                <p className="text-[10px] uppercase font-black tracking-widest text-white/40">{stat.label}</p>
+                <p className="text-xs uppercase font-black tracking-widest text-white/40">{stat.label}</p>
               </div>
             ))}
           </div>
@@ -272,24 +272,24 @@ const Gallery: React.FC = () => {
               src={selectedMedia.url}
               controls
               autoPlay
-              className="max-w-full max-h-[80vh] rounded-2xl shadow-2xl animate-zoom-in"
+              className="max-w-full max-min-h-[380px] md:min-h-[440px] py-14 md:py-16 pt-32 rounded-2xl shadow-lg animate-zoom-in"
               onClick={(e) => e.stopPropagation()}
             />
           ) : (
             <img 
               src={selectedMedia.url} 
-              className="max-w-full max-h-full object-contain rounded-2xl shadow-2xl animate-zoom-in" 
+              className="max-w-full max-h-full object-contain rounded-2xl shadow-lg animate-zoom-in" 
               alt={selectedMedia.title} 
               onClick={(e) => e.stopPropagation()}
             />
           )}
           
           <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex items-center space-x-6 text-white/60" onClick={(e) => e.stopPropagation()}>
-             <a href={selectedMedia.url} download className="hover:text-secondary transition-colors flex items-center gap-2 text-[10px] font-black uppercase tracking-widest">
+             <a href={selectedMedia.url} download className="hover:text-secondary transition-colors flex items-center gap-2 text-xs font-black uppercase tracking-widest">
                 <Download size={18} /> Download
              </a>
              <div className="w-px h-6 bg-white/10"></div>
-             <button type="button" onClick={() => { if (navigator.share) { navigator.share({ title: 'KPS Gallery', url: window.location.href }).catch(() => {}); } else { navigator.clipboard?.writeText(window.location.href); } }} className="hover:text-secondary transition-colors flex items-center gap-2 text-[10px] font-black uppercase tracking-widest">
+             <button type="button" onClick={() => { if (navigator.share) { navigator.share({ title: 'KPS Gallery', url: window.location.href }).catch(() => {}); } else { navigator.clipboard?.writeText(window.location.href); } }} className="hover:text-secondary transition-colors flex items-center gap-2 text-xs font-black uppercase tracking-widest">
                 <Share2 size={18} /> Share
              </button>
           </div>
@@ -297,15 +297,15 @@ const Gallery: React.FC = () => {
       )}
 
       {/* Social CTA */}
-      <section className="py-24 bg-white text-center">
+      <section className="py-14 md:py-16 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
-           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Relive the moments that <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">define us.</span></h2>
+           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Relive the moments that <br /> <span className="text-secondary not-italic">define us.</span></h2>
            <p className="text-black max-w-xl mx-auto mb-12">Follow our journey in real-time on our social handles for daily updates and live event coverage.</p>
            <div className="flex flex-wrap justify-center gap-6">
-              <a href="https://www.instagram.com/kpscbse?igsh=ZnB5cm4ya2p6bXBt" target="_blank" rel="noopener noreferrer" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-block">
+              <a href="https://www.instagram.com/kpscbse?igsh=ZnB5cm4ya2p6bXBt" target="_blank" rel="noopener noreferrer" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-block">
                  Follow on Instagram
               </a>
-              <a href="https://youtube.com/@kps_cbse?si=-KFwPAut3yTHvs1a" target="_blank" rel="noopener noreferrer" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all inline-block">
+              <a href="https://youtube.com/@kps_cbse?si=-KFwPAut3yTHvs1a" target="_blank" rel="noopener noreferrer" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all inline-block">
                  Our YouTube Channel
               </a>
            </div>

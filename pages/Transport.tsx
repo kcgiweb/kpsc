@@ -38,18 +38,18 @@ const Transport: React.FC = () => {
       <section className="relative h-[45vh] flex items-center justify-center overflow-hidden bg-primary">
         <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: `url('/images/homeGallery1.jpg')`, backgroundSize: '400px' }}></div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Mobility & Safety</h4>
-          <h1 className="text-white text-5xl md:text-7xl font-serif font-black mb-4 reveal delay-100 italic">Smart <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Transport.</span></h1>
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Mobility & Safety</h4>
+          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-black mb-4 reveal delay-100 italic">Smart <span className="text-secondary not-italic">Transport.</span></h1>
           <p className="text-white/40 max-w-xl mx-auto text-sm reveal delay-200 uppercase tracking-widest font-black">Connected. Controlled. Comfortable.</p>
         </div>
       </section>
 
-      <section className="py-24 bg-white">
+      <section className="py-14 md:py-16 bg-white">
         <div className="container mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {features.map((item, i) => (
               <div key={i} className="reveal group" style={{ transitionDelay: `${i * 100}ms` }}>
-                <div className="bg-gray-50 p-10 rounded-[3rem] border border-gray-100 hover:shadow-2xl transition-all duration-500 text-center flex flex-col items-center h-full">
+                <div className="bg-gray-50 p-10 rounded-2xl border border-gray-100 hover:shadow-lg transition-all duration-500 text-center flex flex-col items-center h-full">
                   <div className="w-14 h-14 rounded-2xl bg-white flex items-center justify-center text-secondary mb-8 group-hover:bg-primary group-hover:text-white transition-all shadow-lg">
                     <item.icon size={28} />
                   </div>
@@ -62,14 +62,14 @@ const Transport: React.FC = () => {
         </div>
       </section>
 
-      <section className="py-24 bg-gray-50 overflow-hidden">
+      <section className="py-14 md:py-16 bg-gray-50 overflow-hidden">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row gap-20">
+          <div className="flex flex-col lg:flex-row gap-10 lg:gap-12">
             <div className="lg:w-2/3 reveal">
                <h2 className="text-4xl font-serif font-bold text-primary mb-12">Zone Coverage</h2>
                <div className="space-y-6">
                   {zones.map((zone, i) => (
-                    <div key={i} className="bg-white p-8 rounded-[2.5rem] shadow-sm border border-gray-100 flex items-center justify-between group">
+                    <div key={i} className="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between group">
                        <div className="flex items-center gap-6">
                           <div className="w-12 h-12 rounded-full bg-secondary/10 flex items-center justify-center text-secondary">
                              <MapPin size={24} />
@@ -80,7 +80,7 @@ const Transport: React.FC = () => {
                           </div>
                        </div>
                        <div className="text-right">
-                          <p className="text-[10px] font-black uppercase tracking-widest text-black">Avg. Arrival</p>
+                          <p className="text-xs font-black uppercase tracking-widest text-black">Avg. Arrival</p>
                           <p className="text-primary font-black text-lg">{zone.timing}</p>
                        </div>
                     </div>
@@ -89,14 +89,13 @@ const Transport: React.FC = () => {
             </div>
 
             <div className="lg:w-1/3 reveal delay-400">
-               <div className="bg-primary rounded-[3rem] p-12 text-white relative overflow-hidden h-full">
-                  <div className="absolute top-0 right-0 w-32 h-32 bg-secondary/10 rounded-full blur-2xl"></div>
+               <div className="bg-primary rounded-2xl p-12 text-white relative overflow-hidden h-full">
                   <Download className="text-secondary mb-8" size={48} />
                   <h3 className="text-2xl font-serif font-bold mb-6 italic">Enroll in Transport</h3>
                   <p className="text-white/40 text-sm leading-relaxed mb-10">
                     Download the transport policy and application form to secure a seat for the upcoming academic session.
                   </p>
-                  <Link to="/contact" className="w-full bg-secondary text-white py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-xl block text-center">
+                  <Link to="/contact" className="w-full bg-secondary text-white py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-xl block text-center">
                     Enquire for Transport
                   </Link>
                </div>
@@ -105,10 +104,10 @@ const Transport: React.FC = () => {
         </div>
       </section>
 
-      <section className="py-24 bg-white text-center">
+      <section className="py-14 md:py-16 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
-           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic">Punctuality with <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Peace of Mind.</span></h2>
-           <Link to="/contact" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all inline-block">
+           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic">Punctuality with <span className="text-secondary not-italic">Peace of Mind.</span></h2>
+           <Link to="/contact" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all inline-block">
               Contact Transport Manager
            </Link>
         </div>

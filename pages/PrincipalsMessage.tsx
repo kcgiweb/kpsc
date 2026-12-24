@@ -49,7 +49,7 @@ const PrincipalsMessage: React.FC = () => {
             </script>
          </Helmet>
          {/* Editorial Hero */}
-         <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
+         <section className="relative min-h-[340px] md:min-h-[400px] py-20 pt-28 flex items-center justify-center overflow-hidden">
             <div className="absolute inset-0">
                <img
                   src="/images/homeAcademics.JPG"
@@ -60,8 +60,8 @@ const PrincipalsMessage: React.FC = () => {
             </div>
             <div className="container mx-auto px-6 relative z-10">
                <div className="max-w-3xl reveal">
-                  <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6">Executive Insight</h4>
-                  <h1 className="text-white text-5xl md:text-8xl font-serif font-black mb-8 leading-tight">
+                  <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6">Executive Insight</h4>
+                  <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-black mb-8 leading-tight">
                      Letter from <br /> the <span className="text-secondary italic">Principal.</span>
                   </h1>
                   <div className="flex items-center space-x-4">
@@ -73,15 +73,15 @@ const PrincipalsMessage: React.FC = () => {
          </section>
 
          {/* Main Profile & Message */}
-         <section className="py-24 relative overflow-hidden">
+         <section className="py-14 md:py-16 relative overflow-hidden">
             <div className="container mx-auto px-6">
                <div className="flex flex-col lg:flex-row gap-24">
                   {/* Left Column: Image & Bio */}
                   <div className="lg:w-1/3 reveal">
                      <div className="sticky top-32">
                         <div className="relative">
-                           <div className="absolute inset-0 bg-secondary/10 rounded-[3rem] translate-x-4 translate-y-4 -rotate-2"></div>
-                           <div className="relative rounded-[3rem] overflow-hidden shadow-2xl">
+                           <div className="absolute inset-0 bg-secondary/10 rounded-2xl translate-x-4 translate-y-4 -rotate-2"></div>
+                           <div className="relative rounded-2xl overflow-hidden shadow-lg">
                               <img
                                  src="/images/principal.jpeg"
                                  className="w-full aspect-[4/5] object-cover"
@@ -89,9 +89,9 @@ const PrincipalsMessage: React.FC = () => {
                               />
                            </div>
                         </div>
-                        <div className="mt-12 p-10 bg-gray-50 rounded-[2.5rem] border border-gray-100">
+                        <div className="mt-12 p-10 bg-gray-50 rounded-2xl border border-gray-100">
                            <h3 className="text-2xl font-serif font-bold text-primary mb-2">Principal</h3>
-                           <p className="text-secondary font-black uppercase text-[10px] tracking-widest mb-6">Karnataka Public School</p>
+                           <p className="text-secondary font-black uppercase text-xs tracking-widest mb-6">Karnataka Public School</p>
                            <div className="space-y-4">
                               <div className="flex items-center space-x-3 text-black hover:text-primary transition-colors cursor-pointer">
                                  <Mail size={16} />
@@ -138,8 +138,8 @@ const PrincipalsMessage: React.FC = () => {
 
                         <div className="mt-20 pt-10 border-t border-gray-100">
                            <p className="text-2xl font-poppins font-bold text-primary mb-2">Ms. Radha Vijaykumar</p>
-                           <p className="text-secondary font-black uppercase text-[10px] tracking-widest">Principal,</p>
-                           <p className="text-secondary font-black uppercase text-[10px] tracking-widest">Karnataka Public School</p>
+                           <p className="text-secondary font-black uppercase text-xs tracking-widest">Principal,</p>
+                           <p className="text-secondary font-black uppercase text-xs tracking-widest">Karnataka Public School</p>
                         </div>
                      </div>
                   </div>
@@ -148,10 +148,10 @@ const PrincipalsMessage: React.FC = () => {
          </section>
 
          {/* Strategic Priorities */}
-         <section className="py-24 bg-gray-50 overflow-hidden">
+         <section className="py-14 md:py-16 bg-gray-50 overflow-hidden">
             <div className="container mx-auto px-6">
                <div className="text-center max-w-2xl mx-auto mb-20 reveal">
-                  <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">The KPS Manifesto</h4>
+                  <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">The KPS Manifesto</h4>
                   <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6">Our Strategic Pillars</h2>
                   <p className="text-black">A clear-eyed focus on the elements that ensure student success in the 21st century.</p>
                </div>
@@ -159,7 +159,7 @@ const PrincipalsMessage: React.FC = () => {
                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
                   {priorities.map((item, i) => (
                      <div key={i} className="reveal group" style={{ transitionDelay: `${i * 150}ms` }}>
-                        <div className="bg-white p-10 rounded-[3rem] shadow-[0_20px_50px_-15px_rgba(0,0,0,0.05)] border border-gray-100 hover:-translate-y-4 transition-all duration-500 h-full flex flex-col items-center text-center">
+                        <div className="bg-white p-10 rounded-2xl shadow-[0_20px_50px_-15px_rgba(0,0,0,0.05)] border border-gray-100 hover:-translate-y-4 transition-all duration-500 h-full flex flex-col items-center text-center">
                            <div className="w-16 h-16 rounded-2xl bg-primary/5 flex items-center justify-center text-secondary mb-8 group-hover:bg-secondary group-hover:text-white transition-all">
                               <item.icon size={32} />
                            </div>
@@ -173,11 +173,10 @@ const PrincipalsMessage: React.FC = () => {
          </section>
 
          {/* Footer Invite Section */}
-         <section className="py-24 bg-white">
+         <section className="py-14 md:py-16 bg-white">
             <div className="container mx-auto px-6">
-               <div className="bg-secondary p-1 rounded-[4rem] shadow-2xl reveal">
-                  <div className="bg-primary rounded-[3.8rem] py-20 px-10 text-center relative overflow-hidden">
-                     <div className="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-3xl"></div>
+               <div className="bg-secondary p-1 rounded-2xl shadow-lg reveal">
+                  <div className="bg-primary rounded-2xl py-20 px-10 text-center relative overflow-hidden">
                      <h2 className="text-4xl md:text-6xl font-serif font-bold text-white mb-8 relative z-10">Discover Our <span className="text-secondary">Excellence.</span></h2>
                      <p className="text-white text-lg mb-12 relative z-10 max-w-2xl mx-auto">
                         Step inside a world where potential meets opportunity. Our campus is open for visits.

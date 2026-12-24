@@ -61,7 +61,7 @@ const Careers: React.FC = () => {
     <main className="bg-white min-h-screen">
       <SEO title="Careers" />
       {/* Hero Section */}
-      <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-[340px] md:min-h-[400px] py-20 pt-28 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
             src="/images/homeGallery1.jpg" 
@@ -72,9 +72,9 @@ const Careers: React.FC = () => {
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/40 to-primary"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Join Our Team</h4>
-          <h1 className="text-white text-5xl md:text-7xl font-serif font-black mb-8 leading-tight reveal delay-100 italic">
-            Shape the <span className="text-secondary not-italic underline decoration-4 underline-offset-8">Future.</span>
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Join Our Team</h4>
+          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-black mb-8 leading-tight reveal delay-100 italic">
+            Shape the <span className="text-secondary not-italic">Future.</span>
           </h1>
           <p className="text-white max-w-2xl mx-auto text-lg reveal delay-200 font-medium">
             Be a part of a vibrant community dedicated to educational excellence and holistic growth.
@@ -83,22 +83,22 @@ const Careers: React.FC = () => {
       </section>
 
       {/* Open Positions */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-14 md:py-16 bg-gray-50">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-3xl mx-auto mb-16 reveal">
-            <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Opportunities</h4>
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 italic">Current <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Openings.</span></h2>
+            <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Opportunities</h4>
+            <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 italic">Current <span className="text-secondary not-italic">Openings.</span></h2>
             <p className="text-black">Explore exciting career opportunities at Karnataka Public School.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {positions.map((job, index) => (
-              <div key={index} className="bg-white p-8 rounded-[2rem] shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 group reveal" style={{ transitionDelay: `${index * 100}ms` }}>
+              <div key={index} className="bg-white p-8 rounded-xl shadow-lg hover:shadow-lg transition-all duration-300 border border-gray-100 group reveal" style={{ transitionDelay: `${index * 100}ms` }}>
                 <div className="flex justify-between items-start mb-6">
                   <div className="bg-primary/5 p-3 rounded-xl text-primary group-hover:bg-primary group-hover:text-white transition-colors">
                     <Briefcase size={24} />
                   </div>
-                  <span className="bg-secondary/10 text-secondary px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider">
+                  <span className="bg-secondary/10 text-secondary px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider">
                     {job.type}
                   </span>
                 </div>
@@ -135,9 +135,9 @@ const Careers: React.FC = () => {
       </section>
 
       {/* CTA / Contact for Careers */}
-      <section className="py-24 bg-white">
+      <section className="py-14 md:py-16 bg-white">
         <div className="container mx-auto px-6">
-          <div className="bg-primary rounded-[3rem] p-12 lg:p-20 text-center text-white relative overflow-hidden reveal">
+          <div className="bg-primary rounded-2xl p-8 md:p-12 text-center text-white relative overflow-hidden reveal">
             <div className="absolute inset-0 opacity-10" style={{ backgroundImage: `url('/images/patterns/cubes.png')` }}></div>
             <div className="relative z-10 max-w-2xl mx-auto">
               <h2 className="text-3xl md:text-4xl font-serif font-bold mb-6 italic">Don't see a suitable role?</h2>

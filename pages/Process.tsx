@@ -77,7 +77,7 @@ const Process: React.FC = () => {
     <main className="bg-white min-h-screen">
       <SEO title="Process" />
       {/* Hero Section */}
-      <section className="relative h-[60vh] flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-[340px] md:min-h-[400px] py-20 pt-28 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
             src="/images/homeAcademics.JPG" 
@@ -87,9 +87,9 @@ const Process: React.FC = () => {
           <div className="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Begin the Journey</h4>
-          <h1 className="text-white text-5xl md:text-8xl font-serif font-black mb-6 reveal delay-100 italic">
-            Admission <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Process.</span>
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Begin the Journey</h4>
+          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-black mb-6 reveal delay-100 italic">
+            Admission <span className="text-secondary not-italic">Process.</span>
           </h1>
           <p className="text-white/60 max-w-2xl mx-auto text-lg reveal delay-200">
             A transparent and parent-friendly roadmap to joining the Karnataka Public School family.
@@ -98,10 +98,10 @@ const Process: React.FC = () => {
       </section>
 
       {/* The Roadmap */}
-      <section className="py-24 bg-white relative">
+      <section className="py-14 md:py-16 bg-white relative">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-3xl mx-auto mb-20 reveal">
-            <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Five Steps to Excellence</h4>
+            <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Five Steps to Excellence</h4>
             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight">The KPS <span className="italic">Roadmap.</span></h2>
           </div>
 
@@ -112,11 +112,11 @@ const Process: React.FC = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 relative z-10">
               {steps.map((step, i) => (
                 <div key={i} className="reveal group" style={{ transitionDelay: `${i * 150}ms` }}>
-                  <div className="bg-white p-8 rounded-[2.5rem] border border-gray-100 shadow-lg hover:shadow-2xl transition-all duration-500 h-full flex flex-col items-center text-center group-hover:-translate-y-4">
+                  <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-lg hover:shadow-lg transition-all duration-500 h-full flex flex-col items-center text-center group-hover:-translate-y-4">
                     <div className="w-16 h-16 rounded-full bg-primary/5 flex items-center justify-center text-secondary mb-6 group-hover:bg-primary group-hover:text-white transition-all shadow-inner">
                       <step.icon size={28} />
                     </div>
-                    <span className="text-[10px] font-black uppercase tracking-[0.3em] text-secondary mb-3">{step.tag}</span>
+                    <span className="text-xs font-black uppercase tracking-widest text-secondary mb-3">{step.tag}</span>
                     <h3 className="text-xl font-bold text-primary mb-4">{step.title}</h3>
                     <p className="text-black text-[13px] leading-relaxed">{step.desc}</p>
                   </div>
@@ -128,21 +128,21 @@ const Process: React.FC = () => {
       </section>
 
       {/* Eligibility & Documents */}
-      <section className="py-24 bg-gray-50 overflow-hidden">
+      <section className="py-14 md:py-16 bg-gray-50 overflow-hidden">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row gap-20">
+          <div className="flex flex-col lg:flex-row gap-10 lg:gap-12">
             {/* Age Criteria */}
             <div className="lg:w-1/2 reveal">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Entry Eligibility</h4>
-              <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-10 leading-tight italic">Age <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Criteria.</span></h2>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Entry Eligibility</h4>
+              <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-10 leading-tight italic">Age <span className="text-secondary not-italic">Criteria.</span></h2>
               
-              <div className="bg-white rounded-[3rem] overflow-hidden shadow-xl border border-gray-100">
+              <div className="bg-white rounded-2xl overflow-hidden shadow-xl border border-gray-100">
                 <table className="w-full text-left">
                   <thead>
                     <tr className="bg-primary text-white">
-                      <th className="px-8 py-5 text-[10px] font-black uppercase tracking-widest">Grade</th>
-                      <th className="px-8 py-5 text-[10px] font-black uppercase tracking-widest">Minimum Age</th>
-                      <th className="px-8 py-5 text-[10px] font-black uppercase tracking-widest text-right">Reference</th>
+                      <th className="px-8 py-5 text-xs font-black uppercase tracking-widest">Grade</th>
+                      <th className="px-8 py-5 text-xs font-black uppercase tracking-widest">Minimum Age</th>
+                      <th className="px-8 py-5 text-xs font-black uppercase tracking-widest text-right">Reference</th>
                     </tr>
                   </thead>
                   <tbody className="divide-y divide-gray-100">
@@ -150,7 +150,7 @@ const Process: React.FC = () => {
                       <tr key={i} className="hover:bg-gray-50/50 transition-colors">
                         <td className="px-8 py-5 font-black text-primary">{row.grade}</td>
                         <td className="px-8 py-5 text-black font-medium">{row.age}</td>
-                        <td className="px-8 py-5 text-black text-[10px] font-bold text-right">{row.cutOff}</td>
+                        <td className="px-8 py-5 text-black text-xs font-bold text-right">{row.cutOff}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -166,8 +166,8 @@ const Process: React.FC = () => {
 
             {/* Document Checklist */}
             <div className="lg:w-1/2 reveal delay-400">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Essential Paperwork</h4>
-              <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-10 leading-tight italic">Document <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Checklist.</span></h2>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Essential Paperwork</h4>
+              <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-10 leading-tight italic">Document <span className="text-secondary not-italic">Checklist.</span></h2>
               
               <div className="grid grid-cols-1 gap-4">
                 {documents.map((doc, i) => (
@@ -185,12 +185,12 @@ const Process: React.FC = () => {
       </section>
 
       {/* Policies Spotlight */}
-      <section className="py-24 bg-primary text-white overflow-hidden relative">
+      <section className="py-14 md:py-16 bg-primary text-white overflow-hidden relative">
         <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: `url('/images/homeGallery1.jpg')`, backgroundSize: '400px' }}></div>
         <div className="container mx-auto px-6 relative z-10">
-          <div className="flex flex-col lg:flex-row items-center gap-20">
+          <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-12">
             <div className="lg:w-1/2 reveal">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Commitment to Fairness</h4>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Commitment to Fairness</h4>
               <h2 className="text-4xl md:text-5xl font-serif font-bold mb-10 leading-tight italic text-white">Ethical <span className="text-secondary not-italic">Admissions.</span></h2>
               <div className="space-y-8">
                 <div className="flex gap-6 group">
@@ -214,8 +214,7 @@ const Process: React.FC = () => {
               </div>
             </div>
             <div className="lg:w-1/2 reveal delay-400">
-               <div className="bg-white rounded-[4rem] p-12 lg:p-20 text-primary shadow-2xl relative overflow-hidden">
-                  <div className="absolute top-0 right-0 w-32 h-32 bg-primary/5 rounded-full blur-2xl"></div>
+               <div className="bg-white rounded-2xl p-8 md:p-12 text-primary shadow-lg relative overflow-hidden">
                   <Calendar className="text-secondary mb-8" size={64} strokeWidth={1.5} />
                   <h3 className="text-3xl font-serif font-bold mb-6 italic">Admission Cycle</h3>
                   <p className="text-black text-lg leading-relaxed mb-10 font-medium">
@@ -223,11 +222,11 @@ const Process: React.FC = () => {
                   </p>
                   <div className="flex flex-col gap-3">
                      <div className="flex justify-between items-center py-3 border-b border-gray-100">
-                        <span className="text-[10px] font-black uppercase text-black">Phase 1</span>
+                        <span className="text-xs font-black uppercase text-black">Phase 1</span>
                         <span className="font-bold text-sm">November - January</span>
                      </div>
                      <div className="flex justify-between items-center py-3">
-                        <span className="text-[10px] font-black uppercase text-black">Phase 2</span>
+                        <span className="text-xs font-black uppercase text-black">Phase 2</span>
                         <span className="font-bold text-sm">February - April</span>
                      </div>
                   </div>
@@ -238,11 +237,11 @@ const Process: React.FC = () => {
       </section>
 
       {/* FAQs and Contact */}
-      <section className="py-24 bg-white">
+      <section className="py-14 md:py-16 bg-white">
         <div className="container mx-auto px-6">
-           <div className="flex flex-col lg:flex-row gap-20">
+           <div className="flex flex-col lg:flex-row gap-10 lg:gap-12">
               <div className="lg:w-1/2 reveal">
-                 <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Support & Queries</h4>
+                 <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Support & Queries</h4>
                  <h2 className="text-4xl font-serif font-bold text-primary mb-8 leading-tight">Got <span className="text-secondary">Questions?</span></h2>
                  <p className="text-black text-lg mb-10 leading-relaxed">
                    We understand that choosing the right school is a monumental decision. Our team is here to guide you through every nuance of the KPS experience.
@@ -262,7 +261,7 @@ const Process: React.FC = () => {
                    ))}
                  </div>
 
-                 <Link to="/admissions/faqs" className="inline-flex items-center bg-gray-100 text-primary px-8 py-4 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+                 <Link to="/admissions/faqs" className="inline-flex items-center bg-gray-100 text-primary px-8 py-4 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all">
                     View Full FAQ Library
                  </Link>
               </div>
@@ -277,14 +276,14 @@ const Process: React.FC = () => {
       </section>
 
       {/* Footer Note */}
-      <section className="py-24 bg-gray-50 text-center">
+      <section className="py-14 md:py-16 bg-gray-50 text-center">
         <div className="container mx-auto px-6 reveal">
-           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">The future of your child <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">starts here.</span></h2>
+           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">The future of your child <br /> <span className="text-secondary not-italic">starts here.</span></h2>
            <div className="flex flex-wrap justify-center gap-6">
-              <Link to="/contact" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-block">
+              <Link to="/contact" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-block">
                  Request Prospectus
               </Link>
-              <Link to="/about/why-kps" className="bg-white border-2 border-primary text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
+              <Link to="/about/why-kps" className="bg-white border-2 border-primary text-primary px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
                  Why Choose KPS?
               </Link>
            </div>

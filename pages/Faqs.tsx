@@ -135,9 +135,9 @@ const Faqs: React.FC = () => {
           <div className="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Support Center</h4>
-          <h1 className="text-white text-5xl md:text-8xl font-serif font-black mb-6 reveal delay-100 italic">
-            Help & <span className="text-secondary not-italic underline decoration-2 underline-offset-8">FAQs.</span>
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Support Center</h4>
+          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-black mb-6 reveal delay-100 italic">
+            Help & <span className="text-secondary not-italic">FAQs.</span>
           </h1>
           <p className="text-white/60 max-w-2xl mx-auto text-lg reveal delay-200">
             Find quick answers to common queries or reach out to our dedicated support team for personalized assistance.
@@ -146,7 +146,7 @@ const Faqs: React.FC = () => {
       </section>
 
       {/* Main Content Area */}
-      <section className="py-24 bg-[#fcfcfc]">
+      <section className="py-14 md:py-16 bg-[#fcfcfc]">
         <div className="container mx-auto px-6">
           <div className="flex flex-col lg:flex-row gap-16">
             
@@ -167,8 +167,8 @@ const Faqs: React.FC = () => {
                     />
                   </div>
 
-                  <div className="bg-white rounded-[2.5rem] p-8 border border-gray-50 shadow-sm">
-                     <h4 className="text-[10px] font-black uppercase tracking-widest text-black mb-6 px-2">Categories</h4>
+                  <div className="bg-white rounded-2xl p-8 border border-gray-50 shadow-sm">
+                     <h4 className="text-xs font-black uppercase tracking-widest text-black mb-6 px-2">Categories</h4>
                      <div className="space-y-2">
                         {categories.map((cat) => (
                            <button
@@ -191,12 +191,11 @@ const Faqs: React.FC = () => {
                      </div>
                   </div>
 
-                  <div className="bg-secondary rounded-[2.5rem] p-10 text-white relative overflow-hidden shadow-2xl">
-                     <div className="absolute top-0 right-0 w-24 h-24 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2 blur-2xl"></div>
+                  <div className="bg-secondary rounded-2xl p-10 text-white relative overflow-hidden shadow-lg">
                      <MessageCircle className="mb-6 opacity-50" size={40} />
                      <h4 className="text-xl font-bold mb-4">Still need help?</h4>
                      <p className="text-white/80 text-xs leading-relaxed mb-8">Can't find the answer you're looking for? Our counselors are ready to help.</p>
-                     <Link to="/contact" className="inline-flex items-center gap-2 bg-white text-primary px-6 py-3 rounded-xl font-black text-[10px] uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
+                     <Link to="/contact" className="inline-flex items-center gap-2 bg-white text-primary px-6 py-3 rounded-xl font-black text-xs uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
                         Chat with us <ArrowRight size={14} />
                      </Link>
                   </div>
@@ -216,8 +215,8 @@ const Faqs: React.FC = () => {
                   {filteredFaqs.map((faq, i) => (
                     <div 
                       key={i} 
-                      className={`bg-white rounded-[2.5rem] border transition-all duration-500 overflow-hidden ${
-                        openIndex === i ? 'border-secondary shadow-2xl' : 'border-gray-100 hover:border-secondary/30'
+                      className={`bg-white rounded-2xl border transition-all duration-500 overflow-hidden ${
+                        openIndex === i ? 'border-secondary shadow-lg' : 'border-gray-100 hover:border-secondary/30'
                       }`}
                     >
                       <button 
@@ -226,7 +225,7 @@ const Faqs: React.FC = () => {
                         className="w-full flex items-center justify-between px-8 py-8 text-left"
                       >
                         <div className="flex items-center gap-6">
-                           <span className="text-[10px] font-black text-secondary w-8 tracking-widest">{String(i + 1).padStart(2, '0')}</span>
+                           <span className="text-xs font-black text-secondary w-8 tracking-widest">{String(i + 1).padStart(2, '0')}</span>
                            <h3 className={`text-lg md:text-xl font-bold transition-colors ${openIndex === i ? 'text-primary' : 'text-black'}`}>
                              {faq.question}
                            </h3>
@@ -243,8 +242,8 @@ const Faqs: React.FC = () => {
                              {faq.answer}
                            </p>
                            <div className="mt-8 flex items-center gap-3">
-                              <span className="text-[9px] font-black uppercase tracking-widest text-black">Category:</span>
-                              <span className="bg-primary/5 text-primary px-3 py-1 rounded-lg text-[9px] font-black uppercase tracking-widest">{faq.category}</span>
+                              <span className="text-xs font-black uppercase tracking-widest text-black">Category:</span>
+                              <span className="bg-primary/5 text-primary px-3 py-1 rounded-lg text-xs font-black uppercase tracking-widest">{faq.category}</span>
                            </div>
                         </div>
                       </div>
@@ -252,7 +251,7 @@ const Faqs: React.FC = () => {
                   ))}
 
                   {filteredFaqs.length === 0 && (
-                    <div className="py-32 text-center bg-white rounded-[3rem] border border-dashed border-gray-200">
+                    <div className="py-32 text-center bg-white rounded-2xl border border-dashed border-gray-200">
                        <Search className="mx-auto text-black mb-8" size={80} />
                        <h3 className="text-2xl font-serif font-bold text-black">No results for "{searchQuery}"</h3>
                        <button type="button" onClick={() => {setSearchQuery(''); setActiveCategory('All');}} className="mt-6 text-secondary font-black uppercase tracking-widest text-xs underline underline-offset-4">Reset filters</button>
@@ -266,7 +265,7 @@ const Faqs: React.FC = () => {
       </section>
 
       {/* Support Hotlines */}
-      <section className="py-24 bg-primary text-white overflow-hidden relative">
+      <section className="py-14 md:py-16 bg-primary text-white overflow-hidden relative">
          <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: `url('/images/homeGallery1.jpg')`, backgroundSize: '400px' }}></div>
          <div className="container mx-auto px-6 relative z-10">
             <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
@@ -280,7 +279,7 @@ const Faqs: React.FC = () => {
                        <div className="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center text-secondary mb-6 group-hover:bg-secondary group-hover:text-white transition-all shadow-xl">
                           <item.icon size={28} />
                        </div>
-                       <h4 className="text-[10px] font-black uppercase tracking-widest text-white/40 mb-2">{item.label}</h4>
+                       <h4 className="text-xs font-black uppercase tracking-widest text-white/40 mb-2">{item.label}</h4>
                        <p className="text-xl font-bold group-hover:text-secondary transition-colors">{item.val}</p>
                     </div>
                  </div>
@@ -290,14 +289,14 @@ const Faqs: React.FC = () => {
       </section>
 
       {/* Footer Note */}
-      <section className="py-24 bg-white text-center">
+      <section className="py-14 md:py-16 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
-           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Your child's success is our <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">highest priority.</span></h2>
+           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Your child's success is our <br /> <span className="text-secondary not-italic">highest priority.</span></h2>
            <div className="flex flex-wrap justify-center gap-6">
-              <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+              <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  Back to Admission Process
               </Link>
-              <Link to="/about/us" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+              <Link to="/about/us" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all">
                  Learn more About Us
               </Link>
            </div>

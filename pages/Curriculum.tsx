@@ -101,8 +101,8 @@ const Curriculum: React.FC = () => {
           <div className="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-primary/20"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Academic Framework</h4>
-          <h1 className="text-white text-5xl md:text-8xl font-serif font-black mb-8 leading-tight">
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Academic Framework</h4>
+          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-black mb-8 leading-tight">
             Curriculum <br /> with <span className="text-secondary italic">Conscience.</span>
           </h1>
           <p className="text-white/90 text-lg max-w-3xl mx-auto leading-relaxed font-medium reveal delay-100">
@@ -112,10 +112,10 @@ const Curriculum: React.FC = () => {
       </section>
 
       {/* Teaching Approach */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-14 md:py-16 bg-gray-50">
         <div className="container mx-auto px-6">
           <div className="text-center mb-16 reveal">
-            <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Methodology</h4>
+            <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Methodology</h4>
             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary">Teaching Approach</h2>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -126,7 +126,7 @@ const Curriculum: React.FC = () => {
               { title: "Individual Attention", desc: "Teachers provide personalized support to ensure every child progresses confidently at their own pace.", icon: Users },
               { title: "Continuous Assessment", desc: "Regular assessments, assignments, and feedback help track student growth rather than rely solely on examinations.", icon: Target }
             ].map((item, i) => (
-              <div key={i} className="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-lg hover:shadow-2xl transition-all duration-300 reveal">
+              <div key={i} className="bg-white p-10 rounded-2xl border border-gray-100 shadow-lg hover:shadow-lg transition-all duration-300 reveal">
                 <item.icon className="text-secondary mb-6" size={40} />
                 <h3 className="text-xl font-bold text-primary mb-4">{item.title}</h3>
                 <p className="text-black/70 text-sm leading-relaxed">{item.desc}</p>
@@ -137,10 +137,10 @@ const Curriculum: React.FC = () => {
       </section>
 
       {/* Subjects Offered */}
-      <section className="py-24 bg-white">
+      <section className="py-14 md:py-16 bg-white">
         <div className="container mx-auto px-6">
           <div className="text-center mb-20 reveal">
-            <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Academic Structure</h4>
+            <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Academic Structure</h4>
             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary">Subjects Offered</h2>
             <p className="text-black/60 mt-4 font-bold uppercase tracking-widest text-xs">(As per CBSE Guidelines)</p>
           </div>
@@ -149,7 +149,7 @@ const Curriculum: React.FC = () => {
             {/* Primary */}
             <div className="flex flex-col lg:flex-row gap-12 items-center reveal">
                <div className="lg:w-1/3">
-                  <div className="bg-orange-50 p-10 rounded-[3rem] text-center">
+                  <div className="bg-orange-50 p-10 rounded-2xl text-center">
                      <Lightbulb className="text-orange-500 mx-auto mb-6" size={48} />
                      <h3 className="text-2xl font-bold text-primary mb-2">Primary School</h3>
                      <p className="text-secondary font-black uppercase tracking-widest text-xs">Classes I–V</p>
@@ -170,7 +170,7 @@ const Curriculum: React.FC = () => {
             {/* Middle */}
             <div className="flex flex-col lg:flex-row-reverse gap-12 items-center reveal">
                <div className="lg:w-1/3">
-                  <div className="bg-blue-50 p-10 rounded-[3rem] text-center">
+                  <div className="bg-blue-50 p-10 rounded-2xl text-center">
                      <BookOpen className="text-blue-500 mx-auto mb-6" size={48} />
                      <h3 className="text-2xl font-bold text-primary mb-2">Middle School</h3>
                      <p className="text-secondary font-black uppercase tracking-widest text-xs">Classes VI–VIII</p>
@@ -191,7 +191,7 @@ const Curriculum: React.FC = () => {
             {/* Secondary */}
             <div className="flex flex-col lg:flex-row gap-12 items-center reveal">
                <div className="lg:w-1/3">
-                  <div className="bg-purple-50 p-10 rounded-[3rem] text-center">
+                  <div className="bg-purple-50 p-10 rounded-2xl text-center">
                      <GraduationCap className="text-purple-500 mx-auto mb-6" size={48} />
                      <h3 className="text-2xl font-bold text-primary mb-2">Secondary School</h3>
                      <p className="text-secondary font-black uppercase tracking-widest text-xs">Classes IX–X</p>
@@ -213,12 +213,12 @@ const Curriculum: React.FC = () => {
       </section>
 
       {/* Download Section */}
-      <section className="py-24 bg-white">
+      <section className="py-14 md:py-16 bg-white">
         <div className="container mx-auto px-6">
-          <div className="bg-secondary p-1 rounded-[4rem] shadow-2xl reveal">
-            <div className="bg-white rounded-[3.8rem] py-20 px-10 text-center">
+          <div className="bg-secondary p-1 rounded-2xl shadow-lg reveal">
+            <div className="bg-white rounded-2xl py-20 px-10 text-center">
               <BookOpen className="text-secondary mx-auto mb-8" size={64} />
-              <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Deep dive into our <span className="text-secondary not-italic underline decoration-2 underline-offset-8">syllabi.</span></h2>
+              <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Deep dive into our <span className="text-secondary not-italic">syllabi.</span></h2>
               <p className="text-black text-lg max-w-2xl mx-auto mb-12">
                 Download grade-specific curriculum maps and academic planning calendars for the current academic session.
               </p>

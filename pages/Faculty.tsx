@@ -85,8 +85,8 @@ const Faculty: React.FC = () => {
       <section className="bg-primary pt-40 pb-24 relative overflow-hidden">
         <div className="absolute inset-0 opacity-5 pointer-events-none" style={{ backgroundImage: `url('/images/homeGallery1.jpg')`, backgroundSize: '400px' }}></div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Our Academic Strength</h4>
-          <h1 className="text-white text-5xl md:text-7xl font-serif font-black mb-6 reveal delay-100">Faculty <span className="text-secondary italic">Directory.</span></h1>
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Our Academic Strength</h4>
+          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-black mb-6 reveal delay-100">Faculty <span className="text-secondary italic">Directory.</span></h1>
           <p className="text-white/60 max-w-2xl mx-auto text-lg reveal delay-200">A comprehensive listing of our world-class educators, their qualifications, and specialized domains.</p>
         </div>
       </section>
@@ -101,7 +101,7 @@ const Faculty: React.FC = () => {
                 <button type="button"
                   key={dept}
                   onClick={() => setActiveDept(dept)}
-                  className={`px-5 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest whitespace-nowrap transition-all border ${
+                  className={`px-5 py-2.5 rounded-full text-xs font-black uppercase tracking-widest whitespace-nowrap transition-all border ${
                     activeDept === dept 
                     ? 'bg-secondary border-secondary text-white shadow-lg shadow-secondary/20' 
                     : 'bg-white border-gray-200 text-black hover:border-secondary hover:text-secondary'
@@ -133,7 +133,7 @@ const Faculty: React.FC = () => {
       {/* Table Section */}
       <section className="py-20">
         <div className="container mx-auto px-6">
-          <div className="reveal bg-white rounded-[2.5rem] shadow-2xl shadow-primary/5 overflow-hidden border border-gray-100">
+          <div className="reveal bg-white rounded-2xl shadow-lg shadow-primary/5 overflow-hidden border border-gray-100">
             <div className="overflow-x-auto">
               <table className="w-full text-left border-collapse">
                 <thead>
@@ -159,12 +159,12 @@ const Faculty: React.FC = () => {
                             <span className="text-primary font-bold text-lg leading-none mb-2 group-hover:text-secondary transition-colors">{faculty.name}</span>
                             <div className="flex items-center space-x-2">
                               <Briefcase size={12} className="text-secondary" />
-                              <span className="text-[10px] font-black uppercase tracking-widest text-black">{faculty.designation}</span>
+                              <span className="text-xs font-black uppercase tracking-widest text-black">{faculty.designation}</span>
                             </div>
                           </div>
                         </td>
                         <td className="px-8 py-7">
-                          <span className="px-4 py-1.5 rounded-lg bg-primary/5 text-primary text-[10px] font-black uppercase tracking-widest border border-primary/5">
+                          <span className="px-4 py-1.5 rounded-lg bg-primary/5 text-primary text-xs font-black uppercase tracking-widest border border-primary/5">
                             {faculty.dept}
                           </span>
                         </td>
@@ -178,7 +178,7 @@ const Faculty: React.FC = () => {
                     ))
                   ) : (
                     <tr>
-                      <td colSpan={4} className="px-8 py-24 text-center">
+                      <td colSpan={4} className="px-8 py-14 md:py-16 text-center">
                         <Users className="mx-auto text-black mb-6" size={64} />
                         <h3 className="text-2xl font-serif font-bold text-black">No Faculty Found</h3>
                         <p className="text-black text-sm mt-2">Try adjusting your search or department filter.</p>
@@ -193,11 +193,11 @@ const Faculty: React.FC = () => {
       </section>
 
       {/* Professional Standards Section */}
-      <section className="py-24 bg-primary relative overflow-hidden text-white">
+      <section className="py-14 md:py-16 bg-primary relative overflow-hidden text-white">
         <div className="container mx-auto px-6 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-16 items-center">
             <div className="lg:col-span-2 reveal">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Quality Assurance</h4>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Quality Assurance</h4>
               <h2 className="text-4xl md:text-5xl font-serif font-bold mb-8 leading-tight">Elite Global Standards <br /> In Pedagogy.</h2>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-10">
                 <div className="flex space-x-5">
@@ -217,11 +217,11 @@ const Faculty: React.FC = () => {
               </div>
             </div>
             <div className="reveal delay-400">
-               <div className="p-10 rounded-[3rem] border border-white/10 bg-white/5 backdrop-blur-md text-center">
+               <div className="p-10 rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md text-center">
                   <h3 className="text-secondary font-black text-5xl mb-4 italic">100%</h3>
                   <p className="text-white font-bold uppercase tracking-[0.2em] text-[11px] mb-8">Certified Educators</p>
                   {/* Fixed: Added Link import above to resolve undefined reference */}
-                  <Link to="/about/philosophy" className="inline-flex items-center text-secondary font-black text-[10px] uppercase tracking-widest hover:text-white transition-colors">
+                  <Link to="/about/philosophy" className="inline-flex items-center text-secondary font-black text-xs uppercase tracking-widest hover:text-white transition-colors">
                     Learn Culture <ChevronRight size={14} className="ml-2" />
                   </Link>
                </div>
@@ -231,16 +231,16 @@ const Faculty: React.FC = () => {
       </section>
 
       {/* Simple CTA */}
-      <section className="py-24 bg-white">
+      <section className="py-14 md:py-16 bg-white">
         <div className="container mx-auto px-6 text-center reveal">
           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8">Join the Academic Legacy</h2>
           <p className="text-black max-w-2xl mx-auto mb-12 text-lg">We are always scouting for high-caliber educators who are passionate about sculpting the leaders of tomorrow.</p>
           <div className="flex justify-center gap-6">
-            <Link to="/careers" className="bg-secondary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-primary transition-all shadow-xl inline-block">
+            <Link to="/careers" className="bg-secondary text-white px-10 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-primary transition-all shadow-xl inline-block">
               Apply as Faculty
             </Link>
             {/* Fixed: Added Link import above to resolve undefined reference */}
-            <Link to="/admissions/process" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+            <Link to="/admissions/process" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all">
               Student Admission
             </Link>
           </div>

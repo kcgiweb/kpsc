@@ -29,7 +29,7 @@ const LegalPage: React.FC<{ kind: 'privacy' | 'terms' }> = ({ kind }) => {
   const title = isPrivacy ? 'Privacy Policy' : 'Terms of Service';
   const sections = isPrivacy ? privacy : terms;
   return (
-    <main className="container mx-auto px-4 py-24 max-w-3xl">
+    <main className="container mx-auto px-4 py-14 md:py-16 max-w-3xl">
       <SEO
         title={title}
         description={isPrivacy

@@ -23,25 +23,25 @@ const AdmissionsPopup: React.FC = () => {
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/60 backdrop-blur-sm animate-fade-in">
-      <div className="bg-white rounded-[2rem] shadow-2xl w-full max-w-lg relative overflow-hidden animate-zoom-in border-4 border-secondary/20">
+    <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm">
+      <div className="bg-white rounded-2xl shadow-xl w-full max-w-lg relative overflow-hidden border border-gray-200">
         
         {/* Close Button */}
         <button type="button" 
           onClick={handleClose}
           aria-label="Close admissions dialog"
-          className="absolute top-4 right-4 w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center text-gray-500 hover:bg-red-50 hover:text-red-500 transition-all z-10"
+          className="absolute top-4 right-4 w-9 h-9 bg-gray-100 rounded-full flex items-center justify-center text-gray-500 hover:bg-gray-200 hover:text-gray-800 transition-colors z-10"
         >
-          <X size={20} />
+          <X size={18} />
         </button>
 
         <div className="flex flex-col md:flex-row">
           {/* Content Side */}
-          <div className="w-full p-8 md:p-10">
-            <div className="text-center mb-6">
-              <span className="bg-secondary/10 text-secondary px-4 py-1.5 rounded-full text-[10px] font-black uppercase tracking-widest mb-4 inline-block">Admissions Open 2026-27</span>
-              <h2 className="text-3xl font-serif font-bold text-primary mb-2">Join Our Legacy</h2>
-              <p className="text-gray-500 text-sm">Fill out the form below to enquire about admissions.</p>
+          <div className="w-full p-6 md:p-8">
+            <div className="text-center mb-4">
+              <span className="bg-secondary/10 text-secondary px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider mb-3 inline-block">Admissions Open 2026-27</span>
+              <h2 className="text-2xl font-serif font-bold text-primary mb-1">Join Our Legacy</h2>
+              <p className="text-gray-600 text-sm">Fill out the form below to enquire about admissions.</p>
             </div>
 
             <div className="mt-4 min-h-[400px]">

@@ -70,20 +70,20 @@ const Achievements: React.FC = () => {
     <main className="bg-white min-h-screen">
       <SEO title="Achievements" />
       {/* Editorial Hero */}
-      <section className="relative h-[80vh] flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-[380px] md:min-h-[440px] py-14 md:py-16 pt-32 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
             src="/images/homeAcademics.JPG" 
-            className="w-full h-full object-cover scale-100 animate-[zoom_20s_infinite_alternate]" 
+            className="w-full h-full object-cover" 
             alt="Awards and Trophies" 
           />
           <div className="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/40 to-primary"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">A Legacy of Triumph</h4>
-          <h1 className="text-white text-6xl md:text-9xl font-serif font-black mb-8 leading-tight reveal delay-100 italic">
-            Pride of <span className="text-secondary not-italic underline decoration-4 underline-offset-8">KPS.</span>
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">A Legacy of Triumph</h4>
+          <h1 className="text-white text-4xl sm:text-5xl md:text-6xl font-serif font-black mb-8 leading-tight reveal delay-100 italic">
+            Pride of <span className="text-secondary not-italic">KPS.</span>
           </h1>
           <p className="text-white/70 max-w-2xl mx-auto text-lg reveal delay-200 font-medium">
             Celebrating the grit, talent, and unwavering pursuit of excellence that defines our student body and institution.
@@ -92,12 +92,12 @@ const Achievements: React.FC = () => {
       </section>
 
       {/* The Pursuit of Excellence */}
-      <section className="py-24 relative overflow-hidden bg-white">
+      <section className="py-14 md:py-16 relative overflow-hidden bg-white">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row items-center gap-20">
+          <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-12">
             <div className="lg:w-1/2 reveal">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Our Standard</h4>
-              <h2 className="text-4xl md:text-6xl font-serif font-bold text-primary mb-8 leading-tight italic">Winning is a <br /><span className="text-secondary not-italic underline decoration-2 underline-offset-8">Habit.</span></h2>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Our Standard</h4>
+              <h2 className="text-4xl md:text-6xl font-serif font-bold text-primary mb-8 leading-tight italic">Winning is a <br /><span className="text-secondary not-italic">Habit.</span></h2>
               <div className="space-y-6 text-black text-lg leading-relaxed">
                 <p>
                   At Karnataka Public School, excellence is not a destination but a continuous journey. Our students are encouraged to push boundaries, embrace challenges, and redefine what is possible in every field they choose.
@@ -109,19 +109,19 @@ const Achievements: React.FC = () => {
               <div className="mt-12 flex items-center gap-10">
                  <div>
                     <span className="text-4xl font-black text-primary italic">#1</span>
-                    <p className="text-[9px] font-black uppercase tracking-widest text-black mt-2">Ranked Academic Wing</p>
+                    <p className="text-xs font-black uppercase tracking-widest text-black mt-2">Ranked Academic Wing</p>
                  </div>
                  <div className="w-px h-12 bg-gray-100"></div>
                  <div>
                     <span className="text-4xl font-black text-primary italic">500+</span>
-                    <p className="text-[9px] font-black uppercase tracking-widest text-black mt-2">Annual Trophies</p>
+                    <p className="text-xs font-black uppercase tracking-widest text-black mt-2">Annual Trophies</p>
                  </div>
               </div>
             </div>
             <div className="lg:w-1/2 reveal delay-400">
                <div className="relative p-8">
-                  <div className="absolute inset-0 bg-primary/5 rounded-[4rem] rotate-3 border border-primary/10"></div>
-                  <div className="relative rounded-[3.5rem] overflow-hidden shadow-2xl border-b-[12px] border-secondary">
+                  <div className="absolute inset-0 bg-primary/5 rounded-2xl rotate-3 border border-primary/10"></div>
+                  <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary">
                      <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Successful Students" />
                      <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
                      <div className="absolute bottom-10 left-10 text-white">
@@ -136,10 +136,10 @@ const Achievements: React.FC = () => {
       </section>
 
       {/* Awards Grid Section */}
-      <section className="py-24 bg-gray-50 relative z-10">
+      <section className="py-14 md:py-16 bg-gray-50 relative z-10">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-4xl mx-auto mb-16 reveal">
-             <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-xs mb-4">Recognition</h4>
+             <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Recognition</h4>
              <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6">Awards & Accolades</h2>
              <p className="text-xl text-black/70 font-medium">Honoring our commitment to excellence in education.</p>
           </div>
@@ -251,13 +251,13 @@ const Achievements: React.FC = () => {
                 bg: "bg-amber-50"
               }
             ].map((award, i) => (
-              <div key={i} className="reveal group bg-white p-6 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col items-center text-center">
+              <div key={i} className="reveal group bg-white p-6 rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 flex flex-col items-center text-center">
                  <div className="w-full h-56 mb-6 relative rounded-2xl overflow-hidden shadow-sm">
                     <img src={award.image} alt={award.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                  </div>
                  <div className="mb-4 flex items-center justify-center gap-2">
-                    <span className="bg-primary text-white text-[10px] font-black uppercase px-3 py-1 rounded-full shadow-md">{award.year}</span>
-                    <span className="text-[9px] font-black uppercase tracking-widest text-secondary">{award.org}</span>
+                    <span className="bg-primary text-white text-xs font-black uppercase px-3 py-1 rounded-full shadow-md">{award.year}</span>
+                    <span className="text-xs font-black uppercase tracking-widest text-secondary">{award.org}</span>
                  </div>
                  <h3 className="text-xl font-bold text-primary mb-3 leading-tight">{award.title}</h3>
                  <p className="text-black/70 text-sm leading-relaxed">{award.desc}</p>
@@ -268,24 +268,24 @@ const Achievements: React.FC = () => {
       </section>
 
       {/* Navigation Hub Grid */}
-      <section className="py-24 bg-gray-50 overflow-hidden">
+      <section className="py-14 md:py-16 bg-gray-50 overflow-hidden">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-3xl mx-auto mb-20 reveal">
-             <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Milestone Directory</h4>
-             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 italic">Hall of <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Fame.</span></h2>
+             <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Milestone Directory</h4>
+             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 italic">Hall of <span className="text-secondary not-italic">Fame.</span></h2>
              <p className="text-black">Explore our diverse portfolio of accomplishments across academic, athletic, and cultural spheres.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {achievementHubs.map((card, i) => (
               <Link to={card.path} key={i} className="reveal group" style={{ transitionDelay: `${i * 100}ms` }}>
-                <div className="bg-white p-12 rounded-[3rem] border border-gray-100 shadow-sm h-full flex flex-col hover:shadow-2xl hover:-translate-y-2 transition-all duration-500">
+                <div className="bg-white p-12 rounded-2xl border border-gray-100 shadow-sm h-full flex flex-col hover:shadow-lg hover:-translate-y-2 transition-all duration-500">
                    <div className={`w-14 h-14 rounded-2xl ${card.bg} ${card.accent} flex items-center justify-center mb-8 group-hover:bg-primary group-hover:text-white transition-all`}>
                       <card.icon size={28} />
                    </div>
                    <h3 className="text-2xl font-serif font-bold text-primary mb-4">{card.title}</h3>
                    <p className="text-black text-sm leading-relaxed mb-10 flex-grow">{card.desc}</p>
-                   <span className="text-[10px] font-black uppercase tracking-widest text-secondary flex items-center gap-2 group-hover:text-primary transition-colors">
+                   <span className="text-xs font-black uppercase tracking-widest text-secondary flex items-center gap-2 group-hover:text-primary transition-colors">
                      Explore Milestones <ChevronRight size={14} className="group-hover:translate-x-1 transition-transform" />
                    </span>
                 </div>
@@ -296,7 +296,7 @@ const Achievements: React.FC = () => {
       </section>
 
       {/* Highlights Banner */}
-      <section className="py-24 bg-primary text-white overflow-hidden relative">
+      <section className="py-14 md:py-16 bg-primary text-white overflow-hidden relative">
         <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: `url('/images/homeGallery1.jpg')`, backgroundSize: '400px' }}></div>
         <div className="container mx-auto px-6 relative z-10">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-12 text-center">
@@ -306,7 +306,7 @@ const Achievements: React.FC = () => {
                   <stat.icon size={32} className="text-secondary group-hover:text-white" />
                 </div>
                 <h3 className="text-4xl md:text-5xl font-black mb-2">{stat.val}</h3>
-                <p className="text-[10px] uppercase font-black tracking-[0.3em] text-white/40">{stat.label}</p>
+                <p className="text-xs uppercase font-black tracking-widest text-white/40">{stat.label}</p>
               </div>
             ))}
           </div>
@@ -314,12 +314,12 @@ const Achievements: React.FC = () => {
       </section>
 
       {/* Featured Accomplishment Spotlight */}
-      <section className="py-24 bg-white overflow-hidden">
+      <section className="py-14 md:py-16 bg-white overflow-hidden">
         <div className="container mx-auto px-6">
-           <div className="flex flex-col lg:flex-row-reverse items-center gap-20">
+           <div className="flex flex-col lg:flex-row-reverse items-center gap-10 lg:gap-12">
               <div className="lg:w-1/2 reveal">
-                 <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Spotlight</h4>
-                 <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Board Result <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Excellence.</span></h2>
+                 <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Spotlight</h4>
+                 <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Board Result <span className="text-secondary not-italic">Excellence.</span></h2>
                  <p className="text-black text-lg mb-10 leading-relaxed font-medium">
                    For the 10th consecutive year, Karnataka Public School has achieved a 100% pass percentage in CBSE Class 12 Boards, with over 65% of our students scoring above 90%.
                  </p>
@@ -341,7 +341,7 @@ const Achievements: React.FC = () => {
                  </div>
               </div>
               <div className="lg:w-1/2 reveal delay-400">
-                 <div className="relative rounded-[4rem] overflow-hidden shadow-2xl border-b-[10px] border-secondary">
+                 <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary">
                     <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Graduation Day" />
                  </div>
               </div>
@@ -350,13 +350,11 @@ const Achievements: React.FC = () => {
       </section>
 
       {/* Cultural & Arts Recognition */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-14 md:py-16 bg-gray-50">
         <div className="container mx-auto px-6">
-           <div className="bg-primary rounded-[4rem] p-12 lg:p-24 shadow-2xl relative overflow-hidden text-white flex flex-col lg:flex-row items-center gap-20">
-              <div className="absolute top-0 right-0 w-96 h-96 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
-              
+           <div className="bg-primary rounded-2xl p-8 md:p-12 shadow-lg relative overflow-hidden text-white flex flex-col lg:flex-row items-center gap-10 lg:gap-12">
               <div className="lg:w-1/2 reveal">
-                 <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Creative Laurels</h4>
+                 <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Creative Laurels</h4>
                  <h2 className="text-4xl md:text-5xl font-serif font-bold mb-8 italic">The KPS <br /><span className="text-secondary not-italic">Stage.</span></h2>
                  <p className="text-white/60 text-lg mb-10 leading-relaxed font-medium">
                    Our students don't just excel in textbooks; they dominate the stage. From the National Debating Union to International Art Biennales, KPS talent is recognized globally.
@@ -374,7 +372,7 @@ const Achievements: React.FC = () => {
               </div>
 
               <div className="lg:w-1/2 reveal delay-400">
-                 <div className="rounded-[2.5rem] overflow-hidden shadow-2xl aspect-[4/3]">
+                 <div className="rounded-2xl overflow-hidden shadow-lg aspect-[4/3]">
                     <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Cultural Success" />
                  </div>
               </div>
@@ -383,14 +381,14 @@ const Achievements: React.FC = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-white text-center">
+      <section className="py-14 md:py-16 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
-           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Be part of our <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">unfolding legacy.</span></h2>
+           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Be part of our <br /> <span className="text-secondary not-italic">unfolding legacy.</span></h2>
            <div className="flex flex-wrap justify-center gap-6">
-              <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+              <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  Apply for Admission
               </Link>
-              <Link to="/media/gallery" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+              <Link to="/media/gallery" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all">
                  View Recent Victories
               </Link>
            </div>

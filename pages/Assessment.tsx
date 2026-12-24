@@ -45,8 +45,8 @@ const Assessment: React.FC = () => {
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/40 to-primary"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Assessment Framework</h4>
-          <h1 className="text-white text-5xl md:text-8xl font-serif font-black mb-6 reveal delay-100">
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Assessment Framework</h4>
+          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-black mb-6 reveal delay-100">
             Measuring <span className="text-secondary italic">Potential.</span>
           </h1>
           <p className="text-white max-w-2xl mx-auto text-lg reveal delay-200 font-medium">
@@ -56,11 +56,11 @@ const Assessment: React.FC = () => {
       </section>
 
       {/* Philosophy of Evaluation */}
-      <section className="py-24 relative overflow-hidden bg-white">
+      <section className="py-14 md:py-16 relative overflow-hidden bg-white">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row gap-20 items-center">
+          <div className="flex flex-col lg:flex-row gap-10 lg:gap-12 items-center">
             <div className="lg:w-1/2 reveal">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Our Methodology</h4>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Our Methodology</h4>
               <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight">Evaluation for <br /> Learning.</h2>
               <div className="space-y-6 text-black text-lg leading-relaxed">
                 <p>
@@ -70,8 +70,8 @@ const Assessment: React.FC = () => {
             </div>
             <div className="lg:w-1/2 reveal delay-400">
                <div className="relative p-8">
-                  <div className="absolute inset-0 bg-primary/5 rounded-[4rem] rotate-3"></div>
-                  <div className="relative bg-white p-12 rounded-[3.5rem] shadow-2xl border border-gray-100">
+                  <div className="absolute inset-0 bg-primary/5 rounded-2xl rotate-3"></div>
+                  <div className="relative bg-white p-12 rounded-2xl shadow-lg border border-gray-100">
                      <BarChart3 className="text-secondary mb-8" size={64} strokeWidth={1.5} />
                      <h3 className="text-2xl font-serif font-bold text-primary mb-6 italic">The 360° Report</h3>
                      <p className="text-black leading-relaxed mb-8">
@@ -79,7 +79,7 @@ const Assessment: React.FC = () => {
                      </p>
                      <div className="w-full h-px bg-gray-100 mb-8"></div>
                      <div className="flex justify-between items-center">
-                        <span className="text-[10px] font-black uppercase tracking-widest text-black">Accredited by</span>
+                        <span className="text-xs font-black uppercase tracking-widest text-black">Accredited by</span>
                         <div className="font-black text-primary text-sm">CBSE / NCERT</div>
                      </div>
                   </div>
@@ -90,11 +90,11 @@ const Assessment: React.FC = () => {
       </section>
 
       {/* Detailed Assessment Structure */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-14 md:py-16 bg-gray-50">
          <div className="container mx-auto px-6">
             <div className="space-y-20">
                {/* 1. Competency Based Assessment */}
-               <div className="bg-white p-12 rounded-[3rem] shadow-xl border border-gray-100 reveal">
+               <div className="bg-white p-12 rounded-2xl shadow-xl border border-gray-100 reveal">
                   <h3 className="text-2xl font-serif font-bold text-primary mb-6">1. Competency Based Assessment (As per CBSE 2024–25 Guidelines)</h3>
                   <p className="text-black text-sm leading-relaxed mb-6">
                      CBSE has emphasized competency focused questions to discourage rote learning and promote analytical and problem solving skills.
@@ -121,7 +121,7 @@ const Assessment: React.FC = () => {
 
                {/* 2. CCE Approach */}
                <div className="flex flex-col lg:flex-row gap-12 reveal">
-                  <div className="lg:w-1/2 bg-white p-12 rounded-[3rem] shadow-xl border border-gray-100">
+                  <div className="lg:w-1/2 bg-white p-12 rounded-2xl shadow-xl border border-gray-100">
                      <h3 className="text-2xl font-serif font-bold text-primary mb-6">2. Continuous & Comprehensive Evaluation (CCE)</h3>
                      <p className="text-black text-sm mb-6">Although updated over time, CBSE continues to emphasize ongoing assessment practices that support holistic development.</p>
                      
@@ -131,7 +131,7 @@ const Assessment: React.FC = () => {
                      <h4 className="font-bold text-secondary text-sm uppercase tracking-widest mb-3">Summative Assessment</h4>
                      <p className="text-xs text-black/70">End of term assessments and CBSE Board Examinations evaluate overall understanding.</p>
                   </div>
-                  <div className="lg:w-1/2 bg-white p-12 rounded-[3rem] shadow-xl border border-gray-100">
+                  <div className="lg:w-1/2 bg-white p-12 rounded-2xl shadow-xl border border-gray-100">
                      <h3 className="text-2xl font-serif font-bold text-primary mb-6">3. Internal & External Assessments</h3>
                      <p className="text-black text-sm mb-6">CBSE mandates a balanced evaluation system:</p>
                      <ul className="space-y-4">
@@ -155,7 +155,7 @@ const Assessment: React.FC = () => {
 
                {/* 4 & 5. Practical & Holistic */}
                <div className="grid grid-cols-1 md:grid-cols-2 gap-12 reveal">
-                  <div className="bg-white p-12 rounded-[3rem] shadow-xl border border-gray-100">
+                  <div className="bg-white p-12 rounded-2xl shadow-xl border border-gray-100">
                      <h3 className="text-2xl font-serif font-bold text-primary mb-6">4. Practical & Project Based Evaluation</h3>
                      <p className="text-black text-sm mb-6">For subjects like Science, Mathematics, Social Science, IT, and Languages, CBSE includes:</p>
                      <div className="flex flex-wrap gap-3">
@@ -164,7 +164,7 @@ const Assessment: React.FC = () => {
                         ))}
                      </div>
                   </div>
-                  <div className="bg-white p-12 rounded-[3rem] shadow-xl border border-gray-100">
+                  <div className="bg-white p-12 rounded-2xl shadow-xl border border-gray-100">
                      <h3 className="text-2xl font-serif font-bold text-primary mb-6">5. Holistic Assessment (NEP 2020)</h3>
                      <p className="text-black text-sm mb-6">CBSE encourages evaluating students on:</p>
                      <ul className="space-y-2">
@@ -181,12 +181,12 @@ const Assessment: React.FC = () => {
       </section>
 
       {/* Parent Teacher Meetings */}
-      <section className="py-24 bg-white overflow-hidden">
+      <section className="py-14 md:py-16 bg-white overflow-hidden">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row-reverse gap-20 items-center">
+          <div className="flex flex-col lg:flex-row-reverse gap-10 lg:gap-12 items-center">
             <div className="lg:w-1/2 reveal">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Collaborative Progress</h4>
-              <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Parental <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Partnership.</span></h2>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Collaborative Progress</h4>
+              <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Parental <span className="text-secondary not-italic">Partnership.</span></h2>
               <div className="space-y-8">
                 <div className="flex gap-6 group">
                    <div className="shrink-0 w-14 h-14 rounded-2xl bg-secondary/10 flex items-center justify-center text-secondary group-hover:bg-secondary group-hover:text-white transition-all">
@@ -209,7 +209,7 @@ const Assessment: React.FC = () => {
               </div>
             </div>
             <div className="lg:w-1/2 reveal delay-400">
-               <div className="relative rounded-[4rem] overflow-hidden shadow-2xl border-b-[10px] border-secondary">
+               <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary">
                   <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Parent Teacher Interaction" />
                </div>
             </div>
@@ -218,26 +218,26 @@ const Assessment: React.FC = () => {
       </section>
 
       {/* Graduation & Excellence */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-14 md:py-16 bg-gray-50">
         <div className="container mx-auto px-6">
-          <div className="bg-white rounded-[4rem] p-12 lg:p-24 shadow-2xl shadow-primary/5 flex flex-col lg:flex-row items-center gap-16 reveal">
+          <div className="bg-white rounded-2xl p-8 md:p-12 shadow-lg shadow-primary/5 flex flex-col lg:flex-row items-center gap-16 reveal">
              <div className="lg:w-2/3">
-                <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Board Preparedness</h4>
+                <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Board Preparedness</h4>
                 <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight">Elite Performance <br /> in Grades 10 & 12.</h2>
                 <p className="text-black text-lg mb-10 leading-relaxed">
                    For our senior students, the assessment system shifts gears towards competitive excellence. Weekly mock tests, specialized remedial workshops, and individual counselor sessions ensure that every student is board-ready.
                 </p>
                 <div className="flex flex-wrap gap-4">
-                   <Link to="/achievements/results" className="bg-secondary text-white px-10 py-4 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-primary transition-all flex items-center group shadow-xl">
+                   <Link to="/achievements/results" className="bg-secondary text-white px-10 py-4 rounded-full font-black text-xs uppercase tracking-widest hover:bg-primary transition-all flex items-center group shadow-xl">
                       View Board Results <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" size={16} />
                    </Link>
                 </div>
              </div>
              <div className="lg:w-1/3">
-                <div className="relative p-12 bg-primary rounded-[3rem] text-center text-white overflow-hidden">
+                <div className="relative p-12 bg-primary rounded-2xl text-center text-white overflow-hidden">
                    <GraduationCap className="text-secondary mx-auto mb-6" size={64} strokeWidth={1.5} />
                    <h3 className="text-2xl font-serif font-bold mb-4 italic">Distinction</h3>
-                   <p className="text-white text-[10px] font-black uppercase tracking-widest">A Legacy of Top Ranks</p>
+                   <p className="text-white text-xs font-black uppercase tracking-widest">A Legacy of Top Ranks</p>
                 </div>
              </div>
           </div>
@@ -245,14 +245,14 @@ const Assessment: React.FC = () => {
       </section>
 
       {/* Final CTA */}
-      <section className="py-24 bg-white text-center">
+      <section className="py-14 md:py-16 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight">Investing in your child's <br /> <span className="text-secondary italic">complete success.</span></h2>
           <div className="flex justify-center gap-6">
-            <Link to="/admissions/process" className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+            <Link to="/admissions/process" className="bg-primary text-white px-10 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                Apply for 2026-27
             </Link>
-            <Link to="/academics/overview" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+            <Link to="/academics/overview" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all">
                Back to Overview
             </Link>
           </div>

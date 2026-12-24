@@ -86,9 +86,9 @@ const Uniform: React.FC = () => {
           <div className="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Unity & Discipline</h4>
-          <h1 className="text-white text-5xl md:text-8xl font-serif font-black mb-6 reveal delay-100 italic">
-            School <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Uniform.</span>
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Unity & Discipline</h4>
+          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-black mb-6 reveal delay-100 italic">
+            School <span className="text-secondary not-italic">Uniform.</span>
           </h1>
           <p className="text-white max-w-2xl mx-auto text-lg reveal delay-200">
             Our uniform is a badge of pride, representing the equality and collective spirit of the KPS family.
@@ -97,22 +97,22 @@ const Uniform: React.FC = () => {
       </section>
 
       {/* Uniform Details */}
-      <section className="py-24 bg-white relative">
+      <section className="py-14 md:py-16 bg-white relative">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-3xl mx-auto mb-20 reveal">
-            <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">The Dress Code</h4>
+            <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">The Dress Code</h4>
             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 leading-tight">Identity in <span className="italic">Every Thread.</span></h2>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {uniforms.map((set, i) => (
               <div key={i} className="reveal group" style={{ transitionDelay: `${i * 150}ms` }}>
-                <div className="bg-gray-50 p-12 rounded-[3.5rem] border border-gray-100 hover:shadow-2xl transition-all duration-500 h-full flex flex-col items-start relative overflow-hidden">
+                <div className="bg-gray-50 p-12 rounded-2xl border border-gray-100 hover:shadow-lg transition-all duration-500 h-full flex flex-col items-start relative overflow-hidden">
                   <div className={`w-16 h-16 rounded-2xl ${set.bg} ${set.accent} flex items-center justify-center mb-10 group-hover:bg-primary group-hover:text-white transition-colors`}>
                     <set.icon size={32} />
                   </div>
                   <h3 className="text-2xl font-serif font-bold text-primary mb-2 italic">{set.title}</h3>
-                  <p className="text-[10px] font-black uppercase tracking-[0.2em] text-secondary mb-8">{set.grades}</p>
+                  <p className="text-xs font-black uppercase tracking-[0.2em] text-secondary mb-8">{set.grades}</p>
                   
                   <ul className="space-y-4 mb-10 flex-grow">
                     {set.items.map((item, idx) => (
@@ -124,7 +124,7 @@ const Uniform: React.FC = () => {
                   </ul>
                   
                   <div className="w-full pt-8 border-t border-gray-200">
-                    <p className="text-[9px] font-black uppercase tracking-widest text-black">Standard fit mandatory</p>
+                    <p className="text-xs font-black uppercase tracking-widest text-black">Standard fit mandatory</p>
                   </div>
                 </div>
               </div>
@@ -134,12 +134,12 @@ const Uniform: React.FC = () => {
       </section>
 
       {/* House System */}
-      <section className="py-24 bg-gray-50 overflow-hidden relative">
+      <section className="py-14 md:py-16 bg-gray-50 overflow-hidden relative">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row gap-20 items-center">
+          <div className="flex flex-col lg:flex-row gap-10 lg:gap-12 items-center">
             <div className="lg:w-1/2 reveal">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">The House System</h4>
-              <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Color of <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Camaraderie.</span></h2>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">The House System</h4>
+              <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Color of <span className="text-secondary not-italic">Camaraderie.</span></h2>
               <p className="text-black text-lg mb-10 leading-relaxed font-medium">
                 Students are assigned to one of our four houses, fostering healthy competition and teamwork during sports and co-curricular events.
               </p>
@@ -149,14 +149,14 @@ const Uniform: React.FC = () => {
                     <div className={`w-10 h-10 rounded-full ${house.color} shadow-inner`}></div>
                     <div>
                       <h4 className="font-bold text-primary">{house.name}</h4>
-                      <p className="text-[9px] font-black uppercase tracking-widest text-black">{house.desc}</p>
+                      <p className="text-xs font-black uppercase tracking-widest text-black">{house.desc}</p>
                     </div>
                   </div>
                 ))}
               </div>
             </div>
             <div className="lg:w-1/2 reveal delay-400">
-              <div className="relative p-10 bg-white rounded-[4rem] shadow-2xl">
+              <div className="relative p-10 bg-white rounded-2xl shadow-lg">
                  <Palette className="text-secondary mb-8" size={64} strokeWidth={1.5} />
                  <h3 className="text-3xl font-serif font-bold mb-6 text-primary italic">PE Schedule</h3>
                  <p className="text-black leading-relaxed mb-8">
@@ -173,11 +173,11 @@ const Uniform: React.FC = () => {
       </section>
 
       {/* Grooming Standards */}
-      <section className="py-24 bg-primary text-white overflow-hidden relative">
+      <section className="py-14 md:py-16 bg-primary text-white overflow-hidden relative">
         <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: `url('/images/homeGallery1.jpg')`, backgroundSize: '400px' }}></div>
         <div className="container mx-auto px-6 relative z-10 text-center">
           <div className="max-w-3xl mx-auto mb-20 reveal">
-             <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Aesthetics of Excellence</h4>
+             <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Aesthetics of Excellence</h4>
              <h2 className="text-4xl md:text-5xl font-serif font-bold mb-8 italic text-white leading-tight">Grooming <span className="text-secondary not-italic">Standards.</span></h2>
           </div>
 
@@ -203,17 +203,17 @@ const Uniform: React.FC = () => {
       </section>
 
       {/* Procurement Hub */}
-      <section className="py-24 bg-white">
+      <section className="py-14 md:py-16 bg-white">
         <div className="container mx-auto px-6">
-           <div className="bg-gray-50 rounded-[4rem] p-12 lg:p-24 shadow-2xl shadow-primary/5 flex flex-col lg:flex-row items-center gap-16 reveal">
+           <div className="bg-gray-50 rounded-2xl p-8 md:p-12 shadow-lg shadow-primary/5 flex flex-col lg:flex-row items-center gap-16 reveal">
               <div className="lg:w-1/2">
-                 <div className="relative rounded-[3rem] overflow-hidden shadow-2xl">
+                 <div className="relative rounded-2xl overflow-hidden shadow-lg">
                     <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="School Uniform Shop" />
                     <div className="absolute inset-0 bg-primary/20 mix-blend-overlay"></div>
                  </div>
               </div>
               <div className="lg:w-1/2">
-                 <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Vendor Information</h4>
+                 <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Vendor Information</h4>
                  <h2 className="text-4xl font-serif font-bold text-primary mb-8 leading-tight">Where to <span className="text-secondary">Procure.</span></h2>
                  <p className="text-black text-lg mb-8 leading-relaxed">
                    To maintain shade consistency and quality standards, the school has authorized select vendors to provide the official KPS uniform sets.
@@ -240,19 +240,19 @@ const Uniform: React.FC = () => {
       </section>
 
       {/* Download Handbook */}
-      <section className="py-24 bg-white text-center">
+      <section className="py-14 md:py-16 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
            <div className="max-w-4xl mx-auto flex flex-col items-center">
               <Download className="text-secondary mb-8" size={64} strokeWidth={1.5} />
-              <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-10 italic">Uniform <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Visual Guide.</span></h2>
+              <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-10 italic">Uniform <span className="text-secondary not-italic">Visual Guide.</span></h2>
               <p className="text-black text-lg mb-12 max-w-2xl">
                 Download our visual handbook for a complete lookbook of regular, PE, and winter uniforms for all grade levels.
               </p>
               <div className="flex flex-wrap justify-center gap-6">
-                 <Link to="/contact" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-flex items-center group">
+                 <Link to="/contact" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-flex items-center group">
                     Request Visual Guide <ArrowRight className="ml-2 group-hover:translate-x-1 transition-transform" size={16} />
                  </Link>
-                 <Link to="/school/conduct" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+                 <Link to="/school/conduct" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all">
                     View Code of Conduct
                  </Link>
               </div>
@@ -261,10 +261,10 @@ const Uniform: React.FC = () => {
       </section>
 
       {/* Footer Note */}
-      <section className="py-24 bg-gray-50 text-center">
+      <section className="py-14 md:py-16 bg-gray-50 text-center">
         <div className="container mx-auto px-6 reveal">
-           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">"A sharp appearance reflects <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">a sharp mind."</span></h2>
-           <Link to="/school/timings" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">"A sharp appearance reflects <br /> <span className="text-secondary not-italic">a sharp mind."</span></h2>
+           <Link to="/school/timings" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
               Back to School Life
            </Link>
         </div>

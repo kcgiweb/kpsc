@@ -62,20 +62,20 @@ const Media: React.FC = () => {
     <main className="bg-white min-h-screen">
       <SEO title="Media" />
       {/* Editorial Hero */}
-      <section className="relative h-[80vh] flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-[380px] md:min-h-[440px] py-14 md:py-16 pt-32 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
             src="/images/homeAcademics.JPG" 
-            className="w-full h-full object-cover scale-100 animate-[zoom_20s_infinite_alternate]" 
+            className="w-full h-full object-cover" 
             alt="School Media and Events" 
           />
           <div className="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/40 to-primary"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Communication & Presence</h4>
-          <h1 className="text-white text-6xl md:text-9xl font-serif font-black mb-8 leading-tight reveal delay-100 italic">
-            Media at <span className="text-secondary not-italic underline decoration-4 underline-offset-8">KPS.</span>
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Communication & Presence</h4>
+          <h1 className="text-white text-4xl sm:text-5xl md:text-6xl font-serif font-black mb-8 leading-tight reveal delay-100 italic">
+            Media at <span className="text-secondary not-italic">KPS.</span>
           </h1>
           <p className="text-white/70 max-w-2xl mx-auto text-lg reveal delay-200 font-medium">
             Narrating the stories of growth, achievement, and community that define the Karnataka Public School legacy.
@@ -84,12 +84,12 @@ const Media: React.FC = () => {
       </section>
 
       {/* The Storytelling Section */}
-      <section className="py-24 relative overflow-hidden bg-white">
+      <section className="py-14 md:py-16 relative overflow-hidden bg-white">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row items-center gap-20">
+          <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-12">
             <div className="lg:w-1/2 reveal">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Our Voice</h4>
-              <h2 className="text-4xl md:text-6xl font-serif font-bold text-primary mb-8 leading-tight italic">Capturing <br /><span className="text-secondary not-italic underline decoration-2 underline-offset-8">Excellence.</span></h2>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Our Voice</h4>
+              <h2 className="text-4xl md:text-6xl font-serif font-bold text-primary mb-8 leading-tight italic">Capturing <br /><span className="text-secondary not-italic">Excellence.</span></h2>
               <div className="space-y-6 text-black text-lg leading-relaxed">
                 <p>
                   At KPS, every day is a story of discovery. Through our various media channels, we aim to provide parents, alumni, and the wider community a transparent window into the vibrant life of our students.
@@ -101,19 +101,19 @@ const Media: React.FC = () => {
               <div className="mt-12 flex items-center gap-10">
                  <div>
                     <span className="text-4xl font-black text-primary italic">10k+</span>
-                    <p className="text-[9px] font-black uppercase tracking-widest text-black mt-2">Annual Mentions</p>
+                    <p className="text-xs font-black uppercase tracking-widest text-black mt-2">Annual Mentions</p>
                  </div>
                  <div className="w-px h-12 bg-gray-100"></div>
                  <div>
                     <span className="text-4xl font-black text-primary italic">Global</span>
-                    <p className="text-[9px] font-black uppercase tracking-widest text-black mt-2">Digital Reach</p>
+                    <p className="text-xs font-black uppercase tracking-widest text-black mt-2">Digital Reach</p>
                  </div>
               </div>
             </div>
             <div className="lg:w-1/2 reveal delay-400">
                <div className="relative p-8">
-                  <div className="absolute inset-0 bg-primary/5 rounded-[4rem] rotate-3 border border-primary/10"></div>
-                  <div className="relative rounded-[3.5rem] overflow-hidden shadow-2xl border-b-[12px] border-secondary">
+                  <div className="absolute inset-0 bg-primary/5 rounded-2xl rotate-3 border border-primary/10"></div>
+                  <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary">
                      <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="School Cultural Event" />
                      <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
                      <div className="absolute bottom-10 left-10 text-white">
@@ -128,24 +128,24 @@ const Media: React.FC = () => {
       </section>
 
       {/* Navigation Hub Grid */}
-      <section className="py-24 bg-gray-50 overflow-hidden">
+      <section className="py-14 md:py-16 bg-gray-50 overflow-hidden">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-3xl mx-auto mb-20 reveal">
-             <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Explore Content</h4>
-             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 italic">The Media <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Blueprint.</span></h2>
+             <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Explore Content</h4>
+             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 italic">The Media <span className="text-secondary not-italic">Blueprint.</span></h2>
              <p className="text-black">Dive into the various facets of our institutional storytelling and community engagement.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {mediaHubs.map((card, i) => (
               <Link to={card.path} key={i} className="reveal group" style={{ transitionDelay: `${i * 100}ms` }}>
-                <div className="bg-white p-12 rounded-[3rem] border border-gray-100 shadow-sm h-full flex flex-col hover:shadow-2xl hover:-translate-y-2 transition-all duration-500">
+                <div className="bg-white p-12 rounded-2xl border border-gray-100 shadow-sm h-full flex flex-col hover:shadow-lg hover:-translate-y-2 transition-all duration-500">
                    <div className={`w-14 h-14 rounded-2xl ${card.bg} ${card.accent} flex items-center justify-center mb-8 group-hover:bg-primary group-hover:text-white transition-all`}>
                       <card.icon size={28} />
                    </div>
                    <h3 className="text-2xl font-serif font-bold text-primary mb-4">{card.title}</h3>
                    <p className="text-black text-sm leading-relaxed mb-10 flex-grow">{card.desc}</p>
-                   <span className="text-[10px] font-black uppercase tracking-widest text-secondary flex items-center gap-2 group-hover:text-primary transition-colors">
+                   <span className="text-xs font-black uppercase tracking-widest text-secondary flex items-center gap-2 group-hover:text-primary transition-colors">
                      View Section <ChevronRight size={14} className="group-hover:translate-x-1 transition-transform" />
                    </span>
                 </div>
@@ -156,12 +156,12 @@ const Media: React.FC = () => {
       </section>
 
       {/* Featured Video Spotlight */}
-      <section className="py-24 bg-primary text-white overflow-hidden relative">
+      <section className="py-14 md:py-16 bg-primary text-white overflow-hidden relative">
         <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: `url('/images/homeGallery1.jpg')`, backgroundSize: '400px' }}></div>
         <div className="container mx-auto px-6 relative z-10">
-           <div className="flex flex-col lg:flex-row-reverse items-center gap-20">
+           <div className="flex flex-col lg:flex-row-reverse items-center gap-10 lg:gap-12">
               <div className="lg:w-1/2 reveal">
-                 <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Cinema of Learning</h4>
+                 <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Cinema of Learning</h4>
                  <h2 className="text-4xl md:text-5xl font-serif font-bold mb-8 italic">The KPS <span className="text-secondary not-italic">Showreel.</span></h2>
                  <p className="text-white/60 text-lg mb-10 leading-relaxed font-medium">
                    Witness the scale, the energy, and the passion that pulse through our campus every day. Our high-production values reflect our commitment to excellence in everything we do.
@@ -179,15 +179,15 @@ const Media: React.FC = () => {
               </div>
 
               <div className="lg:w-1/2 reveal delay-400">
-                 <div className="relative rounded-[4rem] overflow-hidden shadow-2xl group cursor-pointer border-8 border-white/5">
+                 <div className="relative rounded-2xl overflow-hidden shadow-lg group cursor-pointer border-8 border-white/5">
                     <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover grayscale opacity-50 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-1000" alt="Video Placeholder" />
                     <div className="absolute inset-0 flex items-center justify-center">
-                       <div className="w-24 h-24 rounded-full bg-secondary text-white flex items-center justify-center shadow-2xl transform group-hover:scale-110 transition-transform">
+                       <div className="w-24 h-24 rounded-full bg-secondary text-white flex items-center justify-center shadow-lg transform group-hover:scale-110 transition-transform">
                           <Play fill="white" size={32} />
                        </div>
                     </div>
                     <div className="absolute bottom-6 left-6 text-white bg-black/40 backdrop-blur-md px-6 py-3 rounded-2xl border border-white/10">
-                       <p className="text-[10px] font-black uppercase tracking-widest text-secondary mb-1">Now Playing</p>
+                       <p className="text-xs font-black uppercase tracking-widest text-secondary mb-1">Now Playing</p>
                        <h4 className="font-bold text-sm">25 Years of Building Excellence</h4>
                     </div>
                  </div>
@@ -197,11 +197,11 @@ const Media: React.FC = () => {
       </section>
 
       {/* Social Media Grid Teaser */}
-      <section className="py-24 bg-white overflow-hidden">
+      <section className="py-14 md:py-16 bg-white overflow-hidden">
         <div className="container mx-auto px-6">
            <div className="text-center max-w-3xl mx-auto mb-20 reveal">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Connect with us</h4>
-              <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 italic">Daily <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Conversations.</span></h2>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Connect with us</h4>
+              <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 italic">Daily <span className="text-secondary not-italic">Conversations.</span></h2>
               <p className="text-black">Join our digital family for real-time updates, student features, and behind-the-scenes glimpses of campus life.</p>
            </div>
 
@@ -215,9 +215,9 @@ const Media: React.FC = () => {
                 { icon: Bookmark, color: "text-secondary", label: "News Feed", val: "Daily" }
               ].map((social, i) => (
                 <div key={i} className="reveal group" style={{ transitionDelay: `${i * 100}ms` }}>
-                   <div className="bg-gray-50 rounded-[2.5rem] p-8 h-full flex flex-col items-center text-center border border-gray-100 hover:shadow-xl hover:bg-white transition-all duration-500">
+                   <div className="bg-gray-50 rounded-2xl p-8 h-full flex flex-col items-center text-center border border-gray-100 hover:shadow-xl hover:bg-white transition-all duration-500">
                       <social.icon size={32} className={`${social.color} mb-6 group-hover:scale-110 transition-transform`} />
-                      <h4 className="text-[10px] font-black uppercase tracking-widest text-black mb-2">{social.label}</h4>
+                      <h4 className="text-xs font-black uppercase tracking-widest text-black mb-2">{social.label}</h4>
                       <p className="text-lg font-black text-primary">{social.val}</p>
                    </div>
                 </div>
@@ -227,29 +227,29 @@ const Media: React.FC = () => {
       </section>
 
       {/* Media Interaction Policy */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-14 md:py-16 bg-gray-50">
         <div className="container mx-auto px-6">
-           <div className="bg-white rounded-[4rem] p-12 lg:p-24 shadow-2xl shadow-primary/5 flex flex-col lg:flex-row items-center gap-16 reveal">
+           <div className="bg-white rounded-2xl p-8 md:p-12 shadow-lg shadow-primary/5 flex flex-col lg:flex-row items-center gap-16 reveal">
               <div className="lg:w-2/3">
-                 <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Policy & Relations</h4>
+                 <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Policy & Relations</h4>
                  <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight">Press & Public <br />Relations.</h2>
                  <p className="text-black text-lg mb-10 leading-relaxed font-medium">
                    For media enquiries, interview requests with the management, or high-resolution brand assets, please reach out to our communications department. We maintain an open-door policy for credible institutional reporting.
                  </p>
                  <div className="flex flex-wrap gap-4">
-                    <Link to="/contact" className="bg-primary text-white px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-block">
+                    <Link to="/contact" className="bg-primary text-white px-10 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-block">
                        Request Media Kit
                     </Link>
-                    <Link to="/contact" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+                    <Link to="/contact" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all">
                        Contact Press Office
                     </Link>
                  </div>
               </div>
               <div className="lg:w-1/3">
-                 <div className="relative p-12 bg-secondary rounded-[3rem] text-center text-white overflow-hidden shadow-xl">
+                 <div className="relative p-12 bg-secondary rounded-2xl text-center text-white overflow-hidden shadow-xl">
                     <Tv className="text-primary mx-auto mb-6" size={64} strokeWidth={1.5} />
                     <h3 className="text-2xl font-serif font-bold mb-4 italic text-primary">In the News</h3>
-                    <p className="text-primary/60 text-[10px] font-black uppercase tracking-widest">Featured in 50+ Publications</p>
+                    <p className="text-primary/60 text-xs font-black uppercase tracking-widest">Featured in 50+ Publications</p>
                  </div>
               </div>
            </div>
@@ -257,14 +257,14 @@ const Media: React.FC = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-white text-center">
+      <section className="py-14 md:py-16 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
-           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Be part of the <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">continuing story.</span></h2>
+           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Be part of the <br /> <span className="text-secondary not-italic">continuing story.</span></h2>
            <div className="flex flex-wrap justify-center gap-6">
-              <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+              <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  Admissions 2026-27
               </Link>
-              <Link to="/media/news" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+              <Link to="/media/news" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all">
                  Recent News
               </Link>
            </div>

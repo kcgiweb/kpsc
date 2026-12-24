@@ -26,10 +26,10 @@ const Header: React.FC = () => {
   return (
     <>
       {/* Top Utility Bar */}
-      <div className={`hidden lg:flex bg-primary h-10 w-full fixed top-0 left-0 z-[60] text-white/80 items-center justify-between px-8 text-[11px] font-bold uppercase tracking-widest transition-transform duration-300 ${scrolled ? '-translate-y-full' : 'translate-y-0'}`}>
+      <div className={`hidden lg:flex bg-primary h-9 w-full fixed top-0 left-0 z-[60] text-white/90 items-center justify-between px-8 text-xs font-medium tracking-wide transition-transform duration-300 ${scrolled ? '-translate-y-full' : 'translate-y-0'}`}>
         <div className="flex items-center space-x-6">
-          <div className="flex items-center space-x-2"><Phone size={12} className="text-secondary" /> <span>9071887788</span></div>
-          <div className="flex items-center space-x-2"><Mail size={12} className="text-secondary" /> <span>Info@kpscbse.edu.in</span></div>
+          <a href="tel:+919071887788" className="flex items-center space-x-2 hover:text-secondary transition-colors"><Phone size={12} className="text-secondary" /> <span>9071887788</span></a>
+          <a href="mailto:Info@kpscbse.edu.in" className="flex items-center space-x-2 hover:text-secondary transition-colors"><Mail size={12} className="text-secondary" /> <span>Info@kpscbse.edu.in</span></a>
         </div>
         <div className="flex items-center space-x-4">
           <a href="https://www.facebook.com/share/1Hj2pKYsVa/" target="_blank" rel="noopener noreferrer" aria-label="Visit our Facebook page"><Facebook size={14} className="hover:text-secondary cursor-pointer" /></a>
@@ -39,17 +39,17 @@ const Header: React.FC = () => {
         </div>
       </div>
 
-      <header className={`fixed w-full z-50 transition-all duration-500 ${scrolled ? 'glass-header py-2 shadow-xl top-0' : 'bg-transparent py-6 lg:top-10'
+      <header className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'glass-header py-2 shadow-md border-b border-gray-100 top-0' : 'bg-gradient-to-b from-black/50 to-transparent py-3 lg:top-9'
         }`}>
         <div className="container mx-auto px-4 flex items-center justify-between">
-          <Link to="/" className="flex items-center space-x-3 group" aria-label="Karnataka Public School Home">
-            <div className="w-64 h-20 flex items-center justify-start transition-transform group-hover:scale-105 mr-8">
-              <img src="/images/kps-logo.png" alt="KPS Logo" width="256" height="80" fetchPriority="high" className="w-full h-full object-contain object-left" />
+          <Link to="/" className="flex items-center group" aria-label="Karnataka Public School Home">
+            <div className={`w-48 h-14 md:w-56 md:h-16 flex items-center justify-start transition-all duration-200 group-hover:scale-[1.02] mr-4 ${scrolled ? '' : 'bg-white/95 px-2.5 py-1 rounded-lg shadow-sm'}`}>
+              <img src="/images/kps-logo.png" alt="KPS Logo" width="224" height="64" fetchPriority="high" className="w-full h-full object-contain object-left" />
             </div>
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden xl:flex items-center space-x-2">
+          <nav className="hidden xl:flex items-center space-x-1">
             {NAVIGATION.map((item) => (
               <div
                 key={item.path}
@@ -60,24 +60,24 @@ const Header: React.FC = () => {
                 <div className="flex items-center space-x-1">
                   <Link
                     to={item.path}
-                    className={`py-2 text-[12px] font-bold uppercase tracking-widest transition-colors nav-item-border ${scrolled ? 'text-black hover:text-primary' : 'text-white hover:text-secondary'
+                    className={`py-2 text-xs font-semibold uppercase tracking-wider transition-colors nav-item-border ${scrolled ? 'text-gray-900 hover:text-primary' : 'text-white hover:text-secondary'
                       }`}
                   >
                     {item.label}
                   </Link>
                   {item.children && (
-                    <ChevronDown size={14} className={scrolled ? 'text-black' : 'text-white/60'} />
+                    <ChevronDown size={13} className={scrolled ? 'text-gray-500' : 'text-white/70'} />
                   )}
                 </div>
 
                 {item.children && activeDropdown === item.label && (
-                  <div className="absolute top-full left-0 w-64 bg-white shadow-[0_30px_60px_-15px_rgba(0,0,0,0.3)] rounded-md border-t-4 border-secondary py-3 mt-0 transition-all animate-fade-in">
+                  <div className="absolute top-full left-0 w-56 bg-white shadow-lg rounded-lg border border-gray-100 border-t-2 border-t-secondary py-1.5 mt-0 transition-all">
                     {item.children.map((child) => (
                       <Link
                         key={child.path}
                         to={child.path}
                         aria-label={`${item.label} - ${child.label}`}
-                        className="block px-8 py-3 text-[11px] font-bold uppercase tracking-wider text-black hover:bg-gray-50 hover:text-primary transition-all border-b border-gray-50 last:border-0"
+                        className="block px-5 py-2.5 text-xs font-medium text-gray-800 hover:bg-gray-50 hover:text-primary transition-colors border-b border-gray-50 last:border-0"
                       >
                         {child.label}
                       </Link>
@@ -90,7 +90,7 @@ const Header: React.FC = () => {
               href="https://admissions.kcgiedu.org/"
               target="_blank"
               rel="noopener noreferrer"
-              className="ml-6 bg-secondary text-white px-8 py-3 rounded-full text-xs font-black uppercase tracking-widest hover:bg-primary transition-all shadow-lg transform hover:-translate-y-1 inline-block text-center"
+              className="ml-4 bg-secondary text-white px-5 py-2.5 rounded-lg text-xs font-bold uppercase tracking-wider hover:bg-primary transition-colors shadow-sm inline-block text-center"
             >
               Apply Now
             </a>

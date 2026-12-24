@@ -72,20 +72,20 @@ const Sports: React.FC = () => {
     <main className="bg-white min-h-screen">
       <SEO title="Sports" />
       {/* Editorial Hero */}
-      <section className="relative h-[80vh] flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-[380px] md:min-h-[440px] py-14 md:py-16 pt-32 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
             src="/images/homeGallery1.jpg" 
-            className="w-full h-full object-cover scale-100 animate-[zoom_20s_infinite_alternate]" 
+            className="w-full h-full object-cover" 
             alt="School Sports Action" 
           />
           <div className="absolute inset-0 bg-primary/85 mix-blend-multiply"></div>
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/40 to-primary"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Physical Vitality</h4>
-          <h1 className="text-white text-6xl md:text-9xl font-serif font-black mb-8 leading-tight reveal delay-100 italic">
-            The KPS <span className="text-secondary not-italic underline decoration-4 underline-offset-8">Wolves.</span>
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Physical Vitality</h4>
+          <h1 className="text-white text-4xl sm:text-5xl md:text-6xl font-serif font-black mb-8 leading-tight reveal delay-100 italic">
+            The KPS <span className="text-secondary not-italic">Wolves.</span>
           </h1>
           <p className="text-white max-w-2xl mx-auto text-lg reveal delay-200 font-medium">
             Building resilience, discipline, and teamwork through a world-class athletic program that champions growth over winning.
@@ -94,12 +94,12 @@ const Sports: React.FC = () => {
       </section>
 
       {/* The Arena of Excellence */}
-      <section className="py-24 relative overflow-hidden bg-white">
+      <section className="py-14 md:py-16 relative overflow-hidden bg-white">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row items-center gap-20">
+          <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-12">
             <div className="lg:w-1/2 reveal">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Our Philosophy</h4>
-              <h2 className="text-4xl md:text-6xl font-serif font-bold text-primary mb-8 leading-tight italic">Sports for <br /><span className="text-secondary not-italic underline decoration-2 underline-offset-8">Life.</span></h2>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Our Philosophy</h4>
+              <h2 className="text-4xl md:text-6xl font-serif font-bold text-primary mb-8 leading-tight italic">Sports for <br /><span className="text-secondary not-italic">Life.</span></h2>
               <div className="space-y-6 text-black text-lg leading-relaxed">
                 <p>
                   At Karnataka Public School, we believe that the playing field is the ultimate classroom for character. Our sports curriculum is designed to instill the values of grit, integrity, and collaborative leadership.
@@ -111,18 +111,18 @@ const Sports: React.FC = () => {
               <div className="mt-12 grid grid-cols-2 gap-8">
                  <div>
                     <span className="text-4xl font-black text-primary italic">10+</span>
-                    <p className="text-[9px] font-black uppercase tracking-widest text-black mt-2">Professional Coaches</p>
+                    <p className="text-xs font-black uppercase tracking-widest text-black mt-2">Professional Coaches</p>
                  </div>
                  <div>
                     <span className="text-4xl font-black text-primary italic">15+</span>
-                    <p className="text-[9px] font-black uppercase tracking-widest text-black mt-2">Sports Disciplines</p>
+                    <p className="text-xs font-black uppercase tracking-widest text-black mt-2">Sports Disciplines</p>
                  </div>
               </div>
             </div>
             <div className="lg:w-1/2 reveal delay-400">
                <div className="relative p-8">
-                  <div className="absolute inset-0 bg-primary/5 rounded-[4rem] rotate-3 border border-primary/10"></div>
-                  <div className="relative rounded-[3.5rem] overflow-hidden shadow-2xl border-b-[12px] border-secondary">
+                  <div className="absolute inset-0 bg-primary/5 rounded-2xl rotate-3 border border-primary/10"></div>
+                  <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary">
                      <img src="/images/homeGallery1.jpg" className="w-full h-full object-cover" alt="Football Match" />
                      <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
                      <div className="absolute bottom-10 left-10 text-white">
@@ -137,24 +137,24 @@ const Sports: React.FC = () => {
       </section>
 
       {/* Hall of Fame - Victory Grid */}
-      <section className="py-24 bg-gray-50 overflow-hidden">
+      <section className="py-14 md:py-16 bg-gray-50 overflow-hidden">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-3xl mx-auto mb-20 reveal">
-             <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">The Triumph Log</h4>
-             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 italic">Milestones on <span className="text-secondary not-italic underline decoration-2 underline-offset-8">the Field.</span></h2>
+             <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">The Triumph Log</h4>
+             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 italic">Milestones on <span className="text-secondary not-italic">the Field.</span></h2>
              <p className="text-black">Celebrating the championship legacy of our students across state and national levels.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {sportsWins.map((card, i) => (
               <div key={i} className="reveal group" style={{ transitionDelay: `${i * 150}ms` }}>
-                <div className="bg-white p-12 rounded-[4rem] border border-gray-100 shadow-sm h-full flex flex-col hover:shadow-2xl transition-all duration-500">
+                <div className="bg-white p-12 rounded-2xl border border-gray-100 shadow-sm h-full flex flex-col hover:shadow-lg transition-all duration-500">
                    <div className="flex items-start gap-8">
                       <div className={`w-20 h-20 rounded-3xl ${card.bg} ${card.accent} flex items-center justify-center shrink-0 group-hover:bg-primary group-hover:text-white transition-all shadow-lg`}>
                          <card.icon size={36} />
                       </div>
                       <div>
-                         <span className="text-[10px] font-black uppercase tracking-widest text-secondary mb-2 block">{card.event}</span>
+                         <span className="text-xs font-black uppercase tracking-widest text-secondary mb-2 block">{card.event}</span>
                          <h3 className="text-2xl font-serif font-bold text-primary mb-4">{card.title}</h3>
                          <p className="text-black text-sm leading-relaxed">{card.desc}</p>
                       </div>
@@ -167,12 +167,12 @@ const Sports: React.FC = () => {
       </section>
 
       {/* Facilities Grid Section */}
-      <section className="py-24 bg-primary text-white overflow-hidden relative">
+      <section className="py-14 md:py-16 bg-primary text-white overflow-hidden relative">
         <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: `url('/images/homeGallery1.jpg')`, backgroundSize: '400px' }}></div>
         <div className="container mx-auto px-6 relative z-10">
-           <div className="flex flex-col lg:flex-row items-center gap-20">
+           <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-12">
               <div className="lg:w-1/2 reveal">
-                 <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">The Infrastructure</h4>
+                 <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">The Infrastructure</h4>
                  <h2 className="text-4xl md:text-5xl font-serif font-bold mb-8 italic">World-Class <span className="text-secondary not-italic">Arenas.</span></h2>
                  <p className="text-white text-lg mb-10 leading-relaxed font-medium">
                    Our campus features professional-grade sports facilities that allow students to train in an environment that matches global standards.
@@ -188,7 +188,7 @@ const Sports: React.FC = () => {
               </div>
 
               <div className="lg:w-1/2 reveal delay-400">
-                 <div className="relative rounded-[4rem] overflow-hidden shadow-2xl border-8 border-white/5 bg-white p-12 text-primary">
+                 <div className="relative rounded-2xl overflow-hidden shadow-lg border-8 border-white/5 bg-white p-12 text-primary">
                     <Quote className="text-secondary mb-8" size={64} strokeWidth={1} />
                     <p className="text-2xl font-serif italic text-primary leading-relaxed mb-10">
                       "Training at KPS gave me the stamina and technique to compete at the national level. Our coaches are more than just trainers; they are life mentors."
@@ -197,7 +197,7 @@ const Sports: React.FC = () => {
                        <div className="w-12 h-12 rounded-full bg-secondary/20 flex items-center justify-center text-primary font-black">RH</div>
                        <div>
                           <h5 className="font-bold text-primary italic">Rohan Hegde</h5>
-                          <p className="text-[10px] font-black uppercase text-black tracking-widest">National Swimmer, Batch 2023</p>
+                          <p className="text-xs font-black uppercase text-black tracking-widest">National Swimmer, Batch 2023</p>
                        </div>
                     </div>
                  </div>
@@ -207,12 +207,12 @@ const Sports: React.FC = () => {
       </section>
 
       {/* Training & Mentorship Section */}
-      <section className="py-24 bg-white overflow-hidden">
+      <section className="py-14 md:py-16 bg-white overflow-hidden">
         <div className="container mx-auto px-6">
-           <div className="flex flex-col lg:flex-row-reverse items-center gap-20">
+           <div className="flex flex-col lg:flex-row-reverse items-center gap-10 lg:gap-12">
               <div className="lg:w-1/2 reveal">
-                 <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">The Mentorship</h4>
-                 <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Coached by <br /><span className="text-secondary not-italic underline decoration-2 underline-offset-8">The Best.</span></h2>
+                 <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">The Mentorship</h4>
+                 <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Coached by <br /><span className="text-secondary not-italic">The Best.</span></h2>
                  <p className="text-black text-lg mb-10 leading-relaxed font-medium">
                    Our coaching staff includes former national-level athletes and AFC/BCCI licensed trainers. We provide integrated sports training during school hours and specialized academies in the evening.
                  </p>
@@ -234,7 +234,7 @@ const Sports: React.FC = () => {
                  </div>
               </div>
               <div className="lg:w-1/2 reveal delay-400">
-                 <div className="relative rounded-[4rem] overflow-hidden shadow-2xl border-b-[10px] border-secondary aspect-[4/5]">
+                 <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary aspect-[4/5]">
                     <img src="/images/homeGallery1.jpg" className="w-full h-full object-cover" alt="School Basketball Court" />
                  </div>
               </div>
@@ -243,14 +243,14 @@ const Sports: React.FC = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-gray-50 text-center">
+      <section className="py-14 md:py-16 bg-gray-50 text-center">
         <div className="container mx-auto px-6 reveal">
-           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Empower your child's <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">athletic potential.</span></h2>
+           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Empower your child's <br /> <span className="text-secondary not-italic">athletic potential.</span></h2>
            <div className="flex flex-wrap justify-center gap-6">
-              <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+              <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  Apply for Admission
               </Link>
-              <Link to="/media/gallery" className="bg-white border-2 border-primary text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
+              <Link to="/media/gallery" className="bg-white border-2 border-primary text-primary px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
                  View Sports Gallery
               </Link>
            </div>

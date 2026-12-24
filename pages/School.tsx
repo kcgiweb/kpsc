@@ -70,20 +70,20 @@ const School: React.FC = () => {
     <main className="bg-white min-h-screen">
       <SEO title="School" />
       {/* Editorial Hero */}
-      <section className="relative h-[80vh] flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-[380px] md:min-h-[440px] py-14 md:py-16 pt-32 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
             src="/images/homeGallery1.jpg" 
-            className="w-full h-full object-cover scale-100 animate-[zoom_20s_infinite_alternate]" 
+            className="w-full h-full object-cover" 
             alt="Students in School Courtyard" 
           />
           <div className="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/40 to-primary"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">The Student Experience</h4>
-          <h1 className="text-white text-6xl md:text-9xl font-serif font-black mb-8 leading-tight reveal delay-100 italic">
-            School <span className="text-secondary not-italic underline decoration-4 underline-offset-8">Life.</span>
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">The Student Experience</h4>
+          <h1 className="text-white text-4xl sm:text-5xl md:text-6xl font-serif font-black mb-8 leading-tight reveal delay-100 italic">
+            School <span className="text-secondary not-italic">Life.</span>
           </h1>
           <p className="text-white/70 max-w-2xl mx-auto text-lg reveal delay-200 font-medium">
             Beyond the classroom, KPS is a vibrant ecosystem where friendships are forged, characters are built, and dreams take flight.
@@ -92,12 +92,12 @@ const School: React.FC = () => {
       </section>
 
       {/* The Essence of KPS Life */}
-      <section className="py-24 relative overflow-hidden bg-white">
+      <section className="py-14 md:py-16 relative overflow-hidden bg-white">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row items-center gap-20">
+          <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-12">
             <div className="lg:w-1/2 reveal">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Our Community</h4>
-              <h2 className="text-4xl md:text-6xl font-serif font-bold text-primary mb-8 leading-tight italic">A Home Away <br /><span className="text-secondary not-italic underline decoration-2 underline-offset-8">From Home.</span></h2>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Our Community</h4>
+              <h2 className="text-4xl md:text-6xl font-serif font-bold text-primary mb-8 leading-tight italic">A Home Away <br /><span className="text-secondary not-italic">From Home.</span></h2>
               <div className="space-y-6 text-black text-lg leading-relaxed">
                 <p>
                   At Karnataka Public School, school life is an intricate tapestry of academic pursuits and holistic development. We believe that every moment spent on campus is an opportunity for learning: whether it is the morning assembly, a collaborative lab session, or a friendly game on the field.
@@ -109,19 +109,19 @@ const School: React.FC = () => {
               <div className="mt-12 flex items-center gap-10">
                  <div>
                     <span className="text-4xl font-black text-primary italic">100%</span>
-                    <p className="text-[9px] font-black uppercase tracking-widest text-black mt-2">Safe Campus</p>
+                    <p className="text-xs font-black uppercase tracking-widest text-black mt-2">Safe Campus</p>
                  </div>
                  <div className="w-px h-12 bg-gray-100"></div>
                  <div>
                     <span className="text-4xl font-black text-primary italic">25+</span>
-                    <p className="text-[9px] font-black uppercase tracking-widest text-black mt-2">Hobby Clubs</p>
+                    <p className="text-xs font-black uppercase tracking-widest text-black mt-2">Hobby Clubs</p>
                  </div>
               </div>
             </div>
             <div className="lg:w-1/2 reveal delay-400">
                <div className="relative p-8">
-                  <div className="absolute inset-0 bg-primary/5 rounded-[4rem] rotate-3 border border-primary/10"></div>
-                  <div className="relative rounded-[3.5rem] overflow-hidden shadow-2xl border-b-[12px] border-secondary">
+                  <div className="absolute inset-0 bg-primary/5 rounded-2xl rotate-3 border border-primary/10"></div>
+                  <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary">
                      <img src="/images/homeGallery1.jpg" className="w-full h-full object-cover" alt="Cultural Event at School" />
                      <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
                      <div className="absolute bottom-10 left-10 text-white">
@@ -136,24 +136,24 @@ const School: React.FC = () => {
       </section>
 
       {/* Navigation Hub Grid */}
-      <section className="py-24 bg-gray-50 overflow-hidden">
+      <section className="py-14 md:py-16 bg-gray-50 overflow-hidden">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-3xl mx-auto mb-20 reveal">
-             <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Operations & Conduct</h4>
-             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 italic">The KPS <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Standard.</span></h2>
+             <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Operations & Conduct</h4>
+             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 italic">The KPS <span className="text-secondary not-italic">Standard.</span></h2>
              <p className="text-black">Essential information regarding the daily functioning and ethical guidelines of our institution.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             {schoolHubs.map((card, i) => (
               <Link to={card.path} key={i} className="reveal group" style={{ transitionDelay: `${i * 100}ms` }}>
-                <div className="bg-white p-12 rounded-[3rem] border border-gray-100 shadow-sm h-full flex flex-col hover:shadow-2xl hover:-translate-y-2 transition-all duration-500">
+                <div className="bg-white p-12 rounded-2xl border border-gray-100 shadow-sm h-full flex flex-col hover:shadow-lg hover:-translate-y-2 transition-all duration-500">
                    <div className={`w-14 h-14 rounded-2xl ${card.bg} ${card.accent} flex items-center justify-center mb-8 group-hover:bg-primary group-hover:text-white transition-all`}>
                       <card.icon size={28} />
                    </div>
                    <h3 className="text-2xl font-serif font-bold text-primary mb-4">{card.title}</h3>
                    <p className="text-black text-sm leading-relaxed mb-10 flex-grow">{card.desc}</p>
-                   <span className="text-[10px] font-black uppercase tracking-widest text-secondary flex items-center gap-2 group-hover:text-primary transition-colors">
+                   <span className="text-xs font-black uppercase tracking-widest text-secondary flex items-center gap-2 group-hover:text-primary transition-colors">
                      Explore Section <ChevronRight size={14} className="group-hover:translate-x-1 transition-transform" />
                    </span>
                 </div>
@@ -164,7 +164,7 @@ const School: React.FC = () => {
       </section>
 
       {/* Statistics Banner */}
-      <section className="py-24 bg-primary text-white overflow-hidden relative">
+      <section className="py-14 md:py-16 bg-primary text-white overflow-hidden relative">
         <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: `url('/images/homeGallery1.jpg')`, backgroundSize: '400px' }}></div>
         <div className="container mx-auto px-6 relative z-10">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-12 text-center">
@@ -174,7 +174,7 @@ const School: React.FC = () => {
                   <stat.icon size={32} className="text-secondary group-hover:text-white" />
                 </div>
                 <h3 className="text-4xl md:text-5xl font-black mb-2">{stat.value}</h3>
-                <p className="text-[10px] uppercase font-black tracking-[0.3em] text-white/40">{stat.label}</p>
+                <p className="text-xs uppercase font-black tracking-widest text-white/40">{stat.label}</p>
               </div>
             ))}
           </div>
@@ -182,12 +182,12 @@ const School: React.FC = () => {
       </section>
 
       {/* Culture & Clubs */}
-      <section className="py-24 bg-white overflow-hidden">
+      <section className="py-14 md:py-16 bg-white overflow-hidden">
         <div className="container mx-auto px-6">
-           <div className="flex flex-col lg:flex-row-reverse items-center gap-20">
+           <div className="flex flex-col lg:flex-row-reverse items-center gap-10 lg:gap-12">
               <div className="lg:w-1/2 reveal">
-                 <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Engagement</h4>
-                 <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Clubs & <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Societies.</span></h2>
+                 <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Engagement</h4>
+                 <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Clubs & <span className="text-secondary not-italic">Societies.</span></h2>
                  <p className="text-black text-lg mb-10 leading-relaxed font-medium">
                    From the Robotics Guild to the Debating Union, KPS offers a diverse range of over 25 clubs that allow students to pursue their passions beyond the standard curriculum.
                  </p>
@@ -209,7 +209,7 @@ const School: React.FC = () => {
                  </div>
               </div>
               <div className="lg:w-1/2 reveal delay-400">
-                 <div className="relative rounded-[4rem] overflow-hidden shadow-2xl border-b-[10px] border-secondary">
+                 <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary">
                     <img src="/images/homeGallery1.jpg" className="w-full h-full object-cover" alt="Students Collaborative Project" />
                  </div>
               </div>
@@ -218,13 +218,11 @@ const School: React.FC = () => {
       </section>
 
       {/* Dining & Social Section */}
-      <section className="py-24 bg-gray-50">
+      <section className="py-14 md:py-16 bg-gray-50">
         <div className="container mx-auto px-6">
-           <div className="bg-primary rounded-[4rem] p-12 lg:p-24 shadow-2xl relative overflow-hidden text-white flex flex-col lg:flex-row items-center gap-20">
-              <div className="absolute top-0 right-0 w-96 h-96 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
-              
+           <div className="bg-primary rounded-2xl p-8 md:p-12 shadow-lg relative overflow-hidden text-white flex flex-col lg:flex-row items-center gap-10 lg:gap-12">
               <div className="lg:w-1/2 reveal">
-                 <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Nutritional Wellness</h4>
+                 <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Nutritional Wellness</h4>
                  <h2 className="text-4xl md:text-5xl font-serif font-bold mb-8 italic">The KPS <br /><span className="text-secondary not-italic">Cafeteria.</span></h2>
                  <p className="text-white/60 text-lg mb-10 leading-relaxed font-medium">
                    Our school dining hall serves nutritious, multi-cuisine meals planned by professional dieticians. We emphasize table manners and the social joy of communal eating.
@@ -242,7 +240,7 @@ const School: React.FC = () => {
               </div>
 
               <div className="lg:w-1/2 reveal delay-400">
-                 <div className="rounded-[2.5rem] overflow-hidden shadow-2xl aspect-[4/3]">
+                 <div className="rounded-2xl overflow-hidden shadow-lg aspect-[4/3]">
                     <img src="/images/homeGallery1.jpg" className="w-full h-full object-cover" alt="Student Dining" />
                  </div>
               </div>
@@ -251,14 +249,14 @@ const School: React.FC = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-24 bg-white text-center">
+      <section className="py-14 md:py-16 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
-           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Be part of our <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">vibrant community.</span></h2>
+           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Be part of our <br /> <span className="text-secondary not-italic">vibrant community.</span></h2>
            <div className="flex flex-wrap justify-center gap-6">
-              <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+              <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  Apply for Admission
               </Link>
-              <Link to="/media/gallery" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+              <Link to="/media/gallery" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all">
                  View Life in Pictures
               </Link>
            </div>

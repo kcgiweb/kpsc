@@ -79,9 +79,9 @@ const Kit: React.FC = () => {
           <div className="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Equipped for Excellence</h4>
-          <h1 className="text-white text-5xl md:text-8xl font-serif font-black mb-6 reveal delay-100 italic">
-            The KPS <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Kit.</span>
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Equipped for Excellence</h4>
+          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-black mb-6 reveal delay-100 italic">
+            The KPS <span className="text-secondary not-italic">Kit.</span>
           </h1>
           <p className="text-white max-w-2xl mx-auto text-lg reveal delay-200">
             Every tool required to transform potential into performance. Explore the comprehensive KPS student kit.
@@ -90,12 +90,12 @@ const Kit: React.FC = () => {
       </section>
 
       {/* Intro Section */}
-      <section className="py-24 bg-white relative">
+      <section className="py-14 md:py-16 bg-white relative">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row gap-20 items-center">
+          <div className="flex flex-col lg:flex-row gap-10 lg:gap-12 items-center">
             <div className="lg:w-1/2 reveal">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">The KPS Bundle</h4>
-              <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">All-in-One <br /><span className="text-secondary not-italic underline decoration-2 underline-offset-8">Readiness.</span></h2>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">The KPS Bundle</h4>
+              <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">All-in-One <br /><span className="text-secondary not-italic">Readiness.</span></h2>
               <p className="text-black text-lg mb-8 leading-relaxed font-medium">
                 To ensure a seamless start to the academic year, KPS provides a standardized 'Student Kit'. This bundle ensures that every child has access to high-quality, eco-friendly materials that align perfectly with our pedagogical needs.
               </p>
@@ -113,8 +113,8 @@ const Kit: React.FC = () => {
             </div>
             <div className="lg:w-1/2 reveal delay-400">
               <div className="relative p-8">
-                 <div className="absolute inset-0 bg-primary/5 rounded-[4rem] rotate-2"></div>
-                 <div className="relative rounded-[3.5rem] overflow-hidden shadow-2xl">
+                 <div className="absolute inset-0 bg-primary/5 rounded-2xl rotate-2"></div>
+                 <div className="relative rounded-2xl overflow-hidden shadow-lg">
                     <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Student Kit Bag" />
                  </div>
               </div>
@@ -124,17 +124,17 @@ const Kit: React.FC = () => {
       </section>
 
       {/* Kit Categories Breakdown */}
-      <section className="py-24 bg-gray-50 overflow-hidden relative">
+      <section className="py-14 md:py-16 bg-gray-50 overflow-hidden relative">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-3xl mx-auto mb-20 reveal">
-            <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Kit Components</h4>
+            <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Kit Components</h4>
             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6 leading-tight italic">Standard <span className="text-secondary not-italic">Equipage.</span></h2>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {kitCategories.map((kit, i) => (
               <div key={i} className="reveal group" style={{ transitionDelay: `${i * 150}ms` }}>
-                <div className="bg-white p-12 rounded-[3.5rem] border border-gray-100 hover:shadow-2xl transition-all duration-500 h-full flex flex-col items-start">
+                <div className="bg-white p-12 rounded-2xl border border-gray-100 hover:shadow-lg transition-all duration-500 h-full flex flex-col items-start">
                   <div className={`w-16 h-16 rounded-2xl ${kit.bg} ${kit.accent} flex items-center justify-center mb-10 group-hover:bg-primary group-hover:text-white transition-colors`}>
                     <kit.icon size={32} />
                   </div>
@@ -151,7 +151,7 @@ const Kit: React.FC = () => {
                   </ul>
                   
                   <div className="w-full pt-8 border-t border-gray-200">
-                    <p className="text-[9px] font-black uppercase tracking-widest text-black">Included in Annual Resource Fee</p>
+                    <p className="text-xs font-black uppercase tracking-widest text-black">Included in Annual Resource Fee</p>
                   </div>
                 </div>
               </div>
@@ -161,17 +161,17 @@ const Kit: React.FC = () => {
       </section>
 
       {/* Tech Kit Detail (Callout) */}
-      <section className="py-24 bg-primary text-white overflow-hidden relative">
+      <section className="py-14 md:py-16 bg-primary text-white overflow-hidden relative">
         <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: `url('/images/homeGallery1.jpg')`, backgroundSize: '400px' }}></div>
         <div className="container mx-auto px-6 relative z-10">
-          <div className="flex flex-col lg:flex-row-reverse items-center gap-20">
+          <div className="flex flex-col lg:flex-row-reverse items-center gap-10 lg:gap-12">
             <div className="lg:w-1/2 reveal">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Digital Backbone</h4>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Digital Backbone</h4>
               <h2 className="text-4xl md:text-5xl font-serif font-bold mb-10 leading-tight italic">The Smart <span className="text-secondary not-italic">Device Policy.</span></h2>
               <p className="text-white text-lg mb-10 leading-relaxed font-medium">
                 KPS is a 'Blended Learning' campus. Students from Grade 5 and above are issued a high-performance personal learning device pre-loaded with our Learning Management System (LMS) and filtered internet security.
               </p>
-              <div className="bg-white/5 p-8 rounded-[2.5rem] border border-white/10">
+              <div className="bg-white/5 p-8 rounded-2xl border border-white/10">
                 <div className="flex items-center gap-4 mb-6">
                   <Sparkles className="text-secondary" size={32} strokeWidth={1.5} />
                   <h4 className="text-xl font-bold italic text-white">Cloud Integrated</h4>
@@ -182,7 +182,7 @@ const Kit: React.FC = () => {
               </div>
             </div>
             <div className="lg:w-1/2 reveal delay-400">
-              <div className="relative p-10 bg-white rounded-[4rem] text-primary shadow-2xl">
+              <div className="relative p-10 bg-white rounded-2xl text-primary shadow-lg">
                  <Laptop className="text-secondary mb-8" size={64} strokeWidth={1.5} />
                  <h3 className="text-3xl font-serif font-bold mb-6 italic">Device Specifications</h3>
                  <div className="space-y-4 mb-10">
@@ -198,7 +198,7 @@ const Kit: React.FC = () => {
                    ))}
                  </div>
                  <div className="bg-primary/5 p-6 rounded-2xl border border-primary/10">
-                    <p className="text-[10px] font-black uppercase tracking-widest text-primary">Insurance & Security</p>
+                    <p className="text-xs font-black uppercase tracking-widest text-primary">Insurance & Security</p>
                     <p className="text-sm font-bold mt-2">Fully insured with school-monitored parental controls.</p>
                  </div>
               </div>
@@ -208,17 +208,17 @@ const Kit: React.FC = () => {
       </section>
 
       {/* Procurement / Collection Schedule */}
-      <section className="py-24 bg-white overflow-hidden">
+      <section className="py-14 md:py-16 bg-white overflow-hidden">
         <div className="container mx-auto px-6">
-           <div className="bg-gray-50 rounded-[4rem] p-12 lg:p-24 shadow-2xl shadow-primary/5 flex flex-col lg:flex-row items-center gap-16 reveal">
+           <div className="bg-gray-50 rounded-2xl p-8 md:p-12 shadow-lg shadow-primary/5 flex flex-col lg:flex-row items-center gap-16 reveal">
               <div className="lg:w-1/2">
-                 <div className="relative rounded-[3rem] overflow-hidden shadow-2xl">
+                 <div className="relative rounded-2xl overflow-hidden shadow-lg">
                     <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Student Resource Center" />
                     <div className="absolute inset-0 bg-primary/20 mix-blend-overlay"></div>
                  </div>
               </div>
               <div className="lg:w-1/2">
-                 <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Collection Points</h4>
+                 <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Collection Points</h4>
                  <h2 className="text-4xl font-serif font-bold text-primary mb-8 leading-tight">Procurement & <span className="text-secondary">Pickup.</span></h2>
                  <p className="text-black text-lg mb-10 leading-relaxed">
                    The Student Kit is distributed at the 'Resource Center' within the campus. Parents are requested to follow the time-slots assigned for their child's grade level.
@@ -245,11 +245,11 @@ const Kit: React.FC = () => {
       </section>
 
       {/* Important Notice */}
-      <section className="py-24 bg-white text-center">
+      <section className="py-14 md:py-16 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
            <div className="max-w-4xl mx-auto flex flex-col items-center">
               <Info className="text-secondary mb-8" size={64} strokeWidth={1.5} />
-              <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-10 italic">Important <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Notices.</span></h2>
+              <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-10 italic">Important <span className="text-secondary not-italic">Notices.</span></h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-left w-full">
                  <div className="p-8 bg-gray-50 rounded-3xl border border-gray-100">
                     <h4 className="text-lg font-bold text-primary mb-4">Labeling Policy</h4>
@@ -265,14 +265,14 @@ const Kit: React.FC = () => {
       </section>
 
       {/* Footer Invite */}
-      <section className="py-24 bg-gray-50 text-center">
+      <section className="py-14 md:py-16 bg-gray-50 text-center">
         <div className="container mx-auto px-6 reveal">
-           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Prepared for the journey of <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">lifelong discovery.</span></h2>
+           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Prepared for the journey of <br /> <span className="text-secondary not-italic">lifelong discovery.</span></h2>
            <div className="flex flex-wrap justify-center gap-6">
-              <Link to="/school/uniform" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+              <Link to="/school/uniform" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  View School Uniform
               </Link>
-              <Link to="/admissions/process" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all">
+              <Link to="/admissions/process" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all">
                  Join the KPS Family
               </Link>
            </div>

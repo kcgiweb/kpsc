@@ -132,9 +132,9 @@ const News: React.FC = () => {
           <div className="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Stay Informed</h4>
-          <h1 className="text-white text-5xl md:text-8xl font-serif font-black mb-6 reveal delay-100 italic">
-            News & <span className="text-secondary not-italic underline decoration-2 underline-offset-8">Events.</span>
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Stay Informed</h4>
+          <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-black mb-6 reveal delay-100 italic">
+            News & <span className="text-secondary not-italic">Events.</span>
           </h1>
           <p className="text-white max-w-2xl mx-auto text-lg reveal delay-200">
             Capturing the milestones, achievements, and vibrant daily life of the KPS community.
@@ -146,14 +146,14 @@ const News: React.FC = () => {
       {featuredItem && activeTab === 'All' && !searchQuery && (
         <section className="py-20 -mt-20 relative z-20">
           <div className="container mx-auto px-6">
-            <div className="reveal bg-white rounded-[4rem] overflow-hidden shadow-2xl flex flex-col lg:flex-row border border-gray-100">
+            <div className="reveal bg-white rounded-2xl overflow-hidden shadow-lg flex flex-col lg:flex-row border border-gray-100">
               <div className="lg:w-1/2">
                 <img src={featuredItem.image} className="w-full h-full object-cover" alt="Featured News" />
               </div>
-              <div className="lg:w-1/2 p-12 lg:p-24 flex flex-col justify-center">
+              <div className="lg:w-1/2 p-8 md:p-12 flex flex-col justify-center">
                 <div className="flex items-center gap-3 mb-6">
-                  <span className="bg-secondary text-white px-4 py-1.5 rounded-full text-[10px] font-black uppercase tracking-widest">{featuredItem.category}</span>
-                  <span className="text-black font-bold text-[10px] uppercase tracking-widest">{featuredItem.date}</span>
+                  <span className="bg-secondary text-white px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest">{featuredItem.category}</span>
+                  <span className="text-black font-bold text-xs uppercase tracking-widest">{featuredItem.date}</span>
                 </div>
                 <h2 className="text-4xl lg:text-5xl font-serif font-bold text-primary mb-8 leading-tight">{featuredItem.title}</h2>
                 <p className="text-black text-lg leading-relaxed mb-10">{featuredItem.excerpt}</p>
@@ -176,7 +176,7 @@ const News: React.FC = () => {
                   key={cat}
                   type="button"
                   onClick={() => setActiveTab(cat)}
-                  className={`px-8 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all border whitespace-nowrap ${
+                  className={`px-8 py-2.5 rounded-full text-xs font-black uppercase tracking-widest transition-all border whitespace-nowrap ${
                     activeTab === cat 
                       ? 'bg-secondary border-secondary text-white shadow-xl shadow-secondary/20' 
                       : 'bg-white border-gray-200 text-black hover:border-secondary hover:text-secondary'
@@ -205,31 +205,31 @@ const News: React.FC = () => {
       </section>
 
       {/* News Grid */}
-      <section className="py-24">
+      <section className="py-14 md:py-16">
         <div className="container mx-auto px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
             {filteredNews.map((news, i) => (
               <div 
                 key={news.id} 
-                className="reveal group bg-white rounded-[3rem] border border-gray-100 shadow-xl overflow-hidden hover:shadow-2xl transition-all duration-700 hover:-translate-y-2"
+                className="reveal group bg-white rounded-2xl border border-gray-100 shadow-xl overflow-hidden hover:shadow-lg transition-all duration-700 hover:-translate-y-2"
                 style={{ transitionDelay: `${(i % 3) * 150}ms` }}
               >
                 <div className="relative h-64 overflow-hidden">
                   <img src={news.image} className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" alt={news.title} />
                   <div className="absolute top-6 left-6">
-                    <span className="bg-white/90 backdrop-blur-md px-4 py-1.5 rounded-full text-[9px] font-black uppercase tracking-widest text-primary shadow-lg">
+                    <span className="bg-white/90 backdrop-blur-md px-4 py-1.5 rounded-full text-xs font-black uppercase tracking-widest text-primary shadow-lg">
                       {news.category}
                     </span>
                   </div>
                 </div>
                 <div className="p-10">
-                  <div className="flex items-center gap-3 text-black text-[10px] font-bold uppercase tracking-widest mb-4">
+                  <div className="flex items-center gap-3 text-black text-xs font-bold uppercase tracking-widest mb-4">
                     <Calendar size={12} /> {news.date}
                   </div>
                   <h3 className="text-2xl font-serif font-bold text-primary mb-6 group-hover:text-secondary transition-colors line-clamp-2">{news.title}</h3>
                   <p className="text-black text-sm leading-relaxed mb-8 line-clamp-3">{news.excerpt}</p>
                   <div className="flex items-center justify-between">
-                    <Link to="/media/gallery" className="text-primary font-black uppercase tracking-[0.2em] text-[10px] hover:text-secondary transition-colors">
+                    <Link to="/media/gallery" className="text-primary font-black uppercase tracking-[0.2em] text-xs hover:text-secondary transition-colors">
                       Read More
                     </Link>
                     <div className="flex gap-4">
@@ -251,17 +251,16 @@ const News: React.FC = () => {
       </section>
 
       {/* Newsletter Section */}
-      <section className="py-24 bg-gray-50 relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-secondary/5 rounded-full blur-[120px] -translate-y-1/2 translate-x-1/2"></div>
+      <section className="py-14 md:py-16 bg-gray-50 relative overflow-hidden">
         <div className="container mx-auto px-6 relative z-10">
-          <div className="flex flex-col lg:flex-row gap-20 items-center">
+          <div className="flex flex-col lg:flex-row gap-10 lg:gap-12 items-center">
             <div className="lg:w-1/2 reveal">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">The Monthly Digest</h4>
-              <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-10 italic">The KPS <br /><span className="text-secondary not-italic underline decoration-2 underline-offset-8">Chronicle.</span></h2>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">The Monthly Digest</h4>
+              <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-10 italic">The KPS <br /><span className="text-secondary not-italic">Chronicle.</span></h2>
               <p className="text-black text-lg mb-10 leading-relaxed font-medium">
                 Our official newsletter, "The KPS Chronicle," captures the month's highlights, student creative writing pieces, and important academic notifications.
               </p>
-              <div className="bg-white p-8 rounded-[3rem] border border-gray-100 shadow-xl max-w-md">
+              <div className="bg-white p-8 rounded-2xl border border-gray-100 shadow-xl max-w-md">
                  <h4 className="text-xl font-bold text-primary mb-6">Subscribe to Digital Copy</h4>
                  <form className="flex flex-col gap-4">
                     <label htmlFor="news-email" className="sr-only">Parent email address</label>
@@ -273,7 +272,7 @@ const News: React.FC = () => {
                       placeholder="Parent's email address" 
                       className="px-6 py-4 rounded-2xl bg-gray-50 border border-gray-100 focus:outline-none focus:ring-4 focus:ring-secondary/10 transition-all text-sm font-medium"
                     />
-                    <button type="submit" className="bg-primary text-white py-4 rounded-2xl font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-lg flex items-center justify-center gap-3 group">
+                    <button type="submit" className="bg-primary text-white py-4 rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-lg flex items-center justify-center gap-3 group">
                        Sign Me Up <Mail size={16} className="group-hover:translate-x-1 transition-transform" />
                     </button>
                  </form>
@@ -283,13 +282,13 @@ const News: React.FC = () => {
             <div className="lg:w-1/2 reveal delay-400">
                <div className="space-y-6 w-full">
                   {newsletters.map((nl, i) => (
-                    <div key={i} className="bg-white p-8 rounded-[2.5rem] border border-gray-100 shadow-sm group hover:border-secondary hover:shadow-xl transition-all duration-500 flex items-center justify-between">
+                    <div key={i} className="bg-white p-8 rounded-2xl border border-gray-100 shadow-sm group hover:border-secondary hover:shadow-xl transition-all duration-500 flex items-center justify-between">
                        <div className="flex items-center gap-6">
                           <div className="w-14 h-14 rounded-2xl bg-primary/5 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all">
                              <FileText size={24} />
                           </div>
                           <div>
-                             <p className="text-[9px] font-black uppercase tracking-widest text-secondary mb-1">{nl.month}</p>
+                             <p className="text-xs font-black uppercase tracking-widest text-secondary mb-1">{nl.month}</p>
                              <h4 className="font-bold text-primary text-lg">{nl.name}</h4>
                           </div>
                        </div>
@@ -297,7 +296,7 @@ const News: React.FC = () => {
                           <div className="w-10 h-10 rounded-full border-2 border-gray-100 flex items-center justify-center text-black group-hover:border-secondary group-hover:text-secondary transition-colors">
                              <Download size={18} />
                           </div>
-                          <span className="text-[8px] font-black uppercase tracking-widest text-black group-hover:text-secondary mt-2">{nl.size}</span>
+                          <span className="text-xs font-black uppercase tracking-widest text-black group-hover:text-secondary mt-2">{nl.size}</span>
                        </Link>
                     </div>
                   ))}
@@ -308,7 +307,7 @@ const News: React.FC = () => {
       </section>
 
       {/* Social Media Grid Callout */}
-      <section className="py-24 bg-primary text-white overflow-hidden relative">
+      <section className="py-14 md:py-16 bg-primary text-white overflow-hidden relative">
          <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: `url('/images/homeGallery1.jpg')`, backgroundSize: '400px' }}></div>
          <div className="container mx-auto px-6 relative z-10 text-center">
             <h2 className="text-3xl md:text-5xl font-serif font-bold mb-12 italic">Join the <span className="text-secondary">Conversation.</span></h2>
@@ -321,7 +320,7 @@ const News: React.FC = () => {
                ].map((stat, i) => (
                  <div key={i} className="reveal group" style={{ transitionDelay: `${i * 150}ms` }}>
                     <h3 className="text-4xl md:text-5xl font-black text-secondary mb-2">{stat.val}</h3>
-                    <p className="text-[10px] font-black uppercase tracking-[0.2em] text-white mb-4">{stat.label}</p>
+                    <p className="text-xs font-black uppercase tracking-[0.2em] text-white mb-4">{stat.label}</p>
                     <p className="text-xs font-bold text-white group-hover:text-white transition-colors">{stat.handle}</p>
                  </div>
                ))}
@@ -330,14 +329,14 @@ const News: React.FC = () => {
       </section>
 
       {/* Footer CTA */}
-      <section className="py-24 bg-white text-center">
+      <section className="py-14 md:py-16 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
-           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Relive the moments that <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">define our legacy.</span></h2>
+           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Relive the moments that <br /> <span className="text-secondary not-italic">define our legacy.</span></h2>
            <div className="flex flex-wrap justify-center gap-6">
-              <Link to="/media/gallery" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
+              <Link to="/media/gallery" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
                  Photo Gallery
               </Link>
-              <Link to="/media" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-gray-200 transition-all inline-block">
+              <Link to="/media" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all inline-block">
                  In the Media
               </Link>
            </div>

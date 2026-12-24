@@ -281,7 +281,7 @@ const Home: React.FC = () => {
       />
 
       {/* Hero Section */}
-      <section className="relative h-screen w-full flex items-center justify-center overflow-hidden z-10">
+      <section className="relative h-[85vh] min-h-[540px] max-h-[820px] w-full flex items-center justify-center overflow-hidden z-10">
         <div className="absolute inset-0">
           <video
             className="w-full h-full object-cover"
@@ -299,27 +299,27 @@ const Home: React.FC = () => {
           </video>
         </div>
 
-        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent pointer-events-none" />
-        <div className="absolute bottom-20 left-0 right-0 px-4 text-center text-white">
-          <h1 className="text-3xl md:text-5xl font-serif font-bold drop-shadow-lg">
+        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-black/20 pointer-events-none" />
+        <div className="absolute bottom-16 left-0 right-0 px-4 text-center text-white">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-serif font-bold tracking-tight drop-shadow-md">
             CBSE School in Yelahanka, Bengaluru
           </h1>
-          <p className="mt-3 text-sm md:text-lg font-medium drop-shadow">
+          <p className="mt-3 text-sm md:text-base font-medium text-white/90 drop-shadow">
             Pre-Nursery to Class 10 · Hegde Nagar, Chokkanahalli · Since 2005
           </p>
         </div>
 
-        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center animate-bounce opacity-50">
-          <div className="w-px h-8 bg-white mb-2"></div>
-          <span className="text-white text-[9px] uppercase font-bold tracking-widest">Scroll</span>
+        <div className="absolute bottom-5 left-1/2 -translate-x-1/2 flex flex-col items-center opacity-70">
+          <div className="w-px h-6 bg-white mb-1.5"></div>
+          <span className="text-white text-[10px] uppercase font-semibold tracking-widest">Scroll</span>
         </div>
       </section>
 
       {/* Scrolling Orange Ticker */}
-      <div className="orange-ticker h-12 flex items-center relative z-20 shadow-2xl bg-[#E67E00] text-black">
-        <div className="animate-marquee flex items-center space-x-20 w-max px-10" style={{ animationDuration: '35s' }}>
+      <div className="orange-ticker h-10 flex items-center relative z-20 bg-[#E67E00] text-black">
+        <div className="animate-marquee flex items-center space-x-16 w-max px-8" style={{ animationDuration: '35s' }}>
           {[1, 2, 3, 4].map(i => (
-            <span key={i} className="text-xs font-black uppercase tracking-[0.3em] whitespace-nowrap text-black">
+            <span key={i} className="text-xs font-bold uppercase tracking-wider whitespace-nowrap text-black">
               Admissions open for Academic Year 2026-27. Visit campus for details. • Awarded "Best Infrastructure" by Education World 2023. • Pre-Nursery to Class 10 CBSE Curriculum · Hegde Nagar, Yelahanka.
             </span>
           ))}
@@ -327,49 +327,49 @@ const Home: React.FC = () => {
       </div>
 
       {/* Action Grid - Sequential Reveal */}
-      <section className="py-10 relative z-10">
+      <section className="py-12 md:py-16 relative z-10">
         <div className="container mx-auto px-6">
           <div className="flex flex-col lg:flex-row gap-8 items-stretch">
-            <div className="lg:w-3/4 grid grid-cols-1 md:grid-cols-3 gap-8 perspective-3000">
+            <div className="lg:w-3/4 grid grid-cols-1 md:grid-cols-3 gap-6">
               {[
-                { title: 'Admission Process', desc: 'Take the first step to prepare your child for life. Click here to view the application procedure.', link: '/admissions/process', img: '/images/homeAdmission Process.png', bg: 'bg-[#e3f2fd]', border: 'border-[#0d47a1]', text: 'text-[#1a237e]', accent: 'text-[#0d47a1]' },
-                { title: 'The Curriculum', desc: 'Thematic or Integrated approach to studying. Introduced in 1995-96, the study is based on themes.', link: '/academics/curriculum', img: '/images/homeCurriculum.png', bg: 'bg-[#fbe9e7]', border: 'border-[#d84315]', text: 'text-[#bf360c]', accent: 'text-[#d84315]' },
-                { title: 'Gallery', desc: 'Read and see articles and video clips on Karnataka Public School in the media & publications.', link: '/media/gallery', img: '/images/homeGallery1.jpg', bg: 'bg-[#f1f8e9]', border: 'border-[#558b2f]', text: 'text-[#33691e]', accent: 'text-[#558b2f]' },
+                { title: 'Admission Process', desc: 'Take the first step to prepare your child for life. View the application procedure.', link: '/admissions/process', img: '/images/homeAdmission Process.png', bg: 'bg-[#f4f8fc]', border: 'border-b-4 border-[#0d47a1]', text: 'text-[#1a237e]', accent: 'text-[#0d47a1]' },
+                { title: 'The Curriculum', desc: 'Thematic and integrated approach to studying designed for conceptual mastery.', link: '/academics/curriculum', img: '/images/homeCurriculum.png', bg: 'bg-[#fdf5f3]', border: 'border-b-4 border-[#d84315]', text: 'text-[#bf360c]', accent: 'text-[#d84315]' },
+                { title: 'Gallery', desc: 'Explore moments from campus life, celebrations, sports, and student achievements.', link: '/media/gallery', img: '/images/homeGallery1.jpg', bg: 'bg-[#f6faf2]', border: 'border-b-4 border-[#558b2f]', text: 'text-[#33691e]', accent: 'text-[#558b2f]' },
               ].map((card, i) => (
-                <div key={i} className="reveal card-container flex flex-col h-full preserve-3d" style={{ transitionDelay: `${i * 150}ms` }}>
-                  <div className={`${card.bg} rounded-[2.5rem] p-3 pb-0 border-b-[10px] ${card.border} card-3d-hover preserve-3d h-full shadow-2xl flex flex-col group transition-all duration-500`}>
-                    <div className="p-3 preserve-3d translate-z-image">
-                      <img src={card.img} className="w-full h-56 object-cover rounded-[2rem] shadow-lg group-hover:scale-105 transition-transform duration-700" alt={card.title} />
+                <div key={i} className="reveal flex flex-col h-full" style={{ transitionDelay: `${i * 100}ms` }}>
+                  <div className={`${card.bg} rounded-2xl p-3 pb-0 border border-gray-200/80 ${card.border} h-full shadow-sm hover:shadow-md flex flex-col group transition-all duration-300`}>
+                    <div className="p-2">
+                      <img src={card.img} className="w-full h-52 object-cover rounded-xl group-hover:scale-[1.02] transition-transform duration-500" alt={card.title} />
                     </div>
-                    <div className="p-8 pt-4 text-center flex-grow preserve-3d">
-                      <h3 className={`text-xl font-black ${card.text} mb-4 leading-tight translate-z-text`}>{card.title}</h3>
-                      <p className={`${card.accent} text-[14px] leading-relaxed mb-6 flex-grow font-medium translate-z-text`}>{card.desc}</p>
-                      <Link to={card.link} className={`inline-block ${card.accent} font-black text-md underline decoration-2 underline-offset-4 hover:text-primary transition-colors translate-z-text`}>Know More</Link>
+                    <div className="p-6 pt-3 text-center flex-grow flex flex-col">
+                      <h3 className={`text-lg font-serif font-bold ${card.text} mb-2.5 leading-snug`}>{card.title}</h3>
+                      <p className="text-gray-700 text-sm leading-relaxed mb-5 flex-grow">{card.desc}</p>
+                      <Link to={card.link} className={`inline-block ${card.accent} font-bold text-sm underline decoration-2 underline-offset-4 hover:text-primary transition-colors`}>Know More</Link>
                     </div>
                   </div>
                 </div>
               ))}
             </div>
 
-            <div className="reveal lg:w-1/4 bg-white rounded-[2.5rem] p-8 shadow-[0_15px_40px_-15px_rgba(0,0,0,0.08)] border border-gray-100 flex flex-col" style={{ transitionDelay: '450ms' }}>
-              <div className="flex items-center justify-between mb-6">
-                <h2 className="text-lg font-black text-primary uppercase tracking-[0.2em]">Events</h2>
-                <Link to="/media/news" className="text-[9px] text-secondary font-black uppercase tracking-[0.3em] hover:text-primary transition-colors">All</Link>
+            <div className="reveal lg:w-1/4 bg-white rounded-2xl p-6 shadow-sm border border-gray-200 flex flex-col" style={{ transitionDelay: '300ms' }}>
+              <div className="flex items-center justify-between mb-5 pb-3 border-b border-gray-100">
+                <h2 className="text-base font-serif font-bold text-primary uppercase tracking-wider">Events</h2>
+                <Link to="/media/news" className="text-xs text-secondary font-bold uppercase tracking-wider hover:text-primary transition-colors">View All</Link>
               </div>
-              <div className="space-y-6 flex-grow">
+              <div className="space-y-4 flex-grow">
                 {[
                   { title: 'National Mathematics Day 2026', cat: 'Events' },
                   { title: 'STEM Workshop', cat: 'Academics' },
                   { title: 'Bhavan\'s Exhibition 1st Prize', cat: 'Achievements' },
                   { title: 'Annual Sports Meet', cat: 'Sports' },
                 ].map((event, i) => (
-                  <Link key={i} to="/media/news" className="flex gap-4 group cursor-pointer items-center">
-                    <div className="shrink-0 w-12 h-12 bg-white rounded-xl shadow-[0_5px_15px_rgba(0,0,0,0.05)] border-b-4 border-secondary/20 group-hover:border-secondary transition-all flex items-center justify-center group-hover:-translate-y-1">
-                      <Calendar size={14} className="text-black group-hover:text-secondary transition-colors" />
+                  <Link key={i} to="/media/news" className="flex gap-3.5 group cursor-pointer items-center">
+                    <div className="shrink-0 w-10 h-10 bg-gray-50 rounded-lg border border-gray-200 group-hover:border-secondary transition-colors flex items-center justify-center">
+                      <Calendar size={15} className="text-primary group-hover:text-secondary transition-colors" />
                     </div>
                     <div className="flex flex-col">
-                      <h3 className="text-[13px] font-bold text-primary leading-tight group-hover:text-secondary transition-colors mb-0.5">{event.title}</h3>
-                      <span className="text-[8px] font-black text-secondary uppercase tracking-[0.2em]">{event.cat}</span>
+                      <h3 className="text-sm font-semibold text-gray-900 leading-snug group-hover:text-primary transition-colors">{event.title}</h3>
+                      <span className="text-xs font-medium text-secondary">{event.cat}</span>
                     </div>
                   </Link>
                 ))}
@@ -380,41 +380,39 @@ const Home: React.FC = () => {
       </section>
 
       {/* Philosophy Reveal */}
-      <section className="reveal py-12 bg-primary text-white relative overflow-hidden shadow-2xl z-10">
-        <div className="absolute -right-20 -bottom-20 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
+      <section className="reveal py-16 bg-primary text-white relative overflow-hidden z-10">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row gap-16 items-center">
+          <div className="flex flex-col lg:flex-row gap-12 items-center">
             <div className="lg:w-1/2 relative">
-              <div className="absolute -top-10 -left-10 w-40 h-40 bg-secondary/20 rounded-full blur-2xl"></div>
-              <img src="/images/home-about-pic.JPG" width="800" height="450" loading="lazy" className="rounded-[2rem] shadow-2xl relative z-10 w-full" alt="Director" />
-              <div className="absolute -bottom-8 -right-8 bg-white p-8 rounded-2xl shadow-2xl z-20 hidden md:block max-w-sm">
-                <Quote className="text-secondary mb-3" size={24} />
-                <p className="text-black italic text-md leading-relaxed mb-3">"At KPS, we empower future thinkers, innovators, and leaders who will shape the global narrative."</p>
-                <p className="text-primary font-black uppercase text-[10px] tracking-widest">Director's Message</p>
+              <img src="/images/home-about-pic.JPG" width="800" height="450" loading="lazy" className="rounded-2xl shadow-lg w-full" alt="Director" />
+              <div className="mt-4 md:mt-0 md:absolute md:-bottom-6 md:-right-6 bg-white p-6 rounded-xl shadow-lg border border-gray-100 z-20 max-w-sm">
+                <Quote className="text-secondary mb-2" size={20} />
+                <p className="text-gray-800 italic text-sm leading-relaxed mb-2">"At KPS, we empower future thinkers, innovators, and leaders who will shape the global narrative."</p>
+                <p className="text-primary font-bold uppercase text-xs tracking-wider">Director's Message</p>
               </div>
             </div>
             <div className="lg:w-1/2">
-              <p className="text-secondary font-black uppercase tracking-[0.4em] text-xs mb-4">Our Philosophy</p>
-              <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6 leading-[1.2]">A Tradition of <br /> Innovation.</h2>
-              <div className="space-y-4 text-white/70 text-md leading-relaxed">
-                <p>Karnataka Public School is designed to nurture curiosity, confidence, and character. We blend strong academic foundations with values based learning, ensuring every child grows into a responsible and capable global citizen.</p>
+              <p className="text-secondary font-bold uppercase tracking-widest text-xs mb-3">Our Philosophy</p>
+              <h2 className="text-3xl md:text-4xl font-serif font-bold mb-5 leading-tight">A Tradition of Innovation.</h2>
+              <div className="space-y-4 text-white/85 text-base leading-relaxed">
+                <p>Karnataka Public School is designed to nurture curiosity, confidence, and character. We blend strong academic foundations with values-based learning, ensuring every child grows into a responsible and capable global citizen.</p>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
                 <div className="flex items-center space-x-3">
-                  <div className="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-secondary"><Users size={24} /></div>
-                  <span className="font-bold text-[11px] tracking-widest uppercase">Student Centric Learning</span>
+                  <div className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center text-secondary shrink-0"><Users size={20} /></div>
+                  <span className="font-semibold text-xs tracking-wide uppercase">Student Centric Learning</span>
                 </div>
                 <div className="flex items-center space-x-3">
-                  <div className="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-secondary"><GraduationCap size={24} /></div>
-                  <span className="font-bold text-[11px] tracking-widest uppercase">Qualified & Dedicated Staff</span>
+                  <div className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center text-secondary shrink-0"><GraduationCap size={20} /></div>
+                  <span className="font-semibold text-xs tracking-wide uppercase">Qualified &amp; Dedicated Staff</span>
                 </div>
                 <div className="flex items-center space-x-3">
-                  <div className="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-secondary"><Heart size={24} /></div>
-                  <span className="font-bold text-[11px] tracking-widest uppercase">Holistic Development</span>
+                  <div className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center text-secondary shrink-0"><Heart size={20} /></div>
+                  <span className="font-semibold text-xs tracking-wide uppercase">Holistic Development</span>
                 </div>
                 <div className="flex items-center space-x-3">
-                  <div className="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-secondary"><ShieldCheck size={24} /></div>
-                  <span className="font-bold text-[11px] tracking-widest uppercase">Safe & Inclusive Environment</span>
+                  <div className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center text-secondary shrink-0"><ShieldCheck size={20} /></div>
+                  <span className="font-semibold text-xs tracking-wide uppercase">Safe &amp; Inclusive Environment</span>
                 </div>
               </div>
             </div>
@@ -423,15 +421,15 @@ const Home: React.FC = () => {
       </section>
 
       {/* New Initiatives Section */}
-      <section className="py-24 bg-gray-50 relative z-10">
+      <section className="py-16 bg-gray-50 relative z-10">
         <div className="container mx-auto px-6">
-          <div className="text-center max-w-4xl mx-auto mb-16 reveal">
-            <p className="text-secondary font-black uppercase tracking-[0.4em] text-xs mb-4">Future Ready</p>
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6">New Initiatives</h2>
-            <p className="text-xl text-black/70 font-medium">Transforming Education for Tomorrow!</p>
+          <div className="text-center max-w-3xl mx-auto mb-12 reveal">
+            <p className="text-secondary font-bold uppercase tracking-widest text-xs mb-2">Future Ready</p>
+            <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-3">New Initiatives</h2>
+            <p className="text-base text-gray-600">Transforming Education for Tomorrow</p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
               {
                 title: "Sports Excellence for All",
@@ -478,17 +476,17 @@ const Home: React.FC = () => {
             ].map((item, i, arr) => {
               const isMicrosoft = item.title === "Microsoft Elevate School";
               return (
-                <div key={i} className={`reveal group relative bg-white p-8 rounded-[2rem] shadow-sm hover:shadow-xl transition-all duration-300 border ${isMicrosoft ? 'border-secondary ring-4 ring-secondary/10 shadow-2xl scale-[1.02] z-10' : 'border-gray-100'} ${i === arr.length - 1 ? 'md:col-span-2 lg:col-span-1 lg:col-start-2' : ''}`}>
+                <div key={i} className={`reveal group relative bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-all duration-300 border ${isMicrosoft ? 'border-secondary/60' : 'border-gray-200'} ${i === arr.length - 1 ? 'md:col-span-2 lg:col-span-1 lg:col-start-2' : ''}`}>
                   {isMicrosoft && (
-                    <div className="absolute top-0 right-0 bg-secondary text-white text-[9px] font-black uppercase tracking-widest px-4 py-2 rounded-bl-2xl rounded-tr-[2rem]">
+                    <div className="absolute top-0 right-0 bg-secondary text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-bl-xl rounded-tr-xl">
                       Featured
                     </div>
                   )}
-                  <div className={`w-14 h-14 rounded-2xl ${item.color} flex items-center justify-center mb-6 group-hover:scale-110 transition-transform`}>
-                    <item.icon size={28} />
+                  <div className={`w-12 h-12 rounded-xl ${item.color} flex items-center justify-center mb-5 group-hover:scale-105 transition-transform`}>
+                    <item.icon size={24} />
                   </div>
-                  <h3 className={`text-xl font-bold mb-4 ${isMicrosoft ? 'text-secondary' : 'text-primary'}`}>{item.title}</h3>
-                  <p className="text-black/70 leading-relaxed text-sm">{item.desc}</p>
+                  <h3 className={`text-lg font-serif font-bold mb-2.5 ${isMicrosoft ? 'text-secondary' : 'text-primary'}`}>{item.title}</h3>
+                  <p className="text-gray-600 leading-relaxed text-sm">{item.desc}</p>
                 </div>
               );
             })}
@@ -497,53 +495,53 @@ const Home: React.FC = () => {
       </section>
 
       {/* Facilities Section */}
-      <section className="py-24 bg-white relative z-10">
+      <section className="py-16 bg-white relative z-10">
         <div className="container mx-auto px-6">
-          <div className="text-center max-w-4xl mx-auto mb-16 reveal">
-            <p className="text-secondary font-black uppercase tracking-[0.4em] text-xs mb-4">Infrastructure</p>
-            <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6">Our Facilities</h2>
-            <p className="text-xl text-black/70 font-medium">Creating an environment for growth and exploration.</p>
+          <div className="text-center max-w-3xl mx-auto mb-12 reveal">
+            <p className="text-secondary font-bold uppercase tracking-widest text-xs mb-2">Infrastructure</p>
+            <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-3">Our Facilities</h2>
+            <p className="text-base text-gray-600">Creating an environment for growth and exploration</p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 justify-center">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 justify-center">
             {[
               {
                 title: "Science Laboratory",
-                desc: "A fully equipped science lab that encourages exploration, experimentation, and hands on learning. Students actively engage in scientific inquiry under the guidance of trained educators.",
+                desc: "A fully equipped science lab that encourages exploration, experimentation, and hands-on learning under the guidance of trained educators.",
                 icon: Microscope,
                 color: "bg-teal-50 text-teal-600"
               },
               {
                 title: "Library",
-                desc: "A well stocked library with a diverse collection of storybooks, reference materials, and digital resources. It is a quiet and welcoming space that promotes reading habits and independent learning.",
+                desc: "A well-stocked library with storybooks, reference materials, and digital resources that promotes reading habits and independent learning.",
                 icon: LibraryIcon,
                 color: "bg-indigo-50 text-indigo-600"
               },
               {
                 title: "Playground",
-                desc: "A large outdoor playground that supports physical fitness and team sports. Students enjoy regular games, sports coaching, and free play sessions to build strength, coordination, and sportsmanship.",
+                desc: "A large outdoor playground supporting physical fitness, regular games, team sports coaching, and sportsmanship.",
                 icon: Trophy,
                 color: "bg-orange-50 text-orange-600"
               },
               {
                 title: "Assembly Area",
-                desc: "A dedicated assembly area where students gather for morning prayer, celebrations, cultural activities, and important announcements, fostering unity, discipline, and school spirit.",
+                desc: "A dedicated assembly area for morning prayer, celebrations, cultural activities, and announcements, fostering unity and school spirit.",
                 icon: Users,
                 color: "bg-rose-50 text-rose-600"
               },
               {
                 title: "Play Area",
-                desc: "A safe and child friendly play zone equipped with age appropriate equipment for young learners, encouraging exploration, fun, and motor skill development.",
+                desc: "A safe, child-friendly play zone equipped with age-appropriate equipment for young learners to build motor skills.",
                 icon: Star,
                 color: "bg-yellow-50 text-yellow-600"
               }
             ].map((facility, i) => (
-              <div key={i} className="reveal group bg-gray-50 p-8 rounded-[2rem] hover:bg-white hover:shadow-xl transition-all duration-300 border border-gray-100">
-                <div className={`w-14 h-14 rounded-2xl ${facility.color} flex items-center justify-center mb-6 group-hover:scale-110 transition-transform`}>
-                  <facility.icon size={28} />
+              <div key={i} className="reveal group bg-gray-50/70 p-6 rounded-xl hover:bg-white hover:shadow-md transition-all duration-300 border border-gray-200/80">
+                <div className={`w-12 h-12 rounded-xl ${facility.color} flex items-center justify-center mb-5 group-hover:scale-105 transition-transform`}>
+                  <facility.icon size={24} />
                 </div>
-                <h3 className="text-xl font-bold text-primary mb-4">{facility.title}</h3>
-                <p className="text-black/70 leading-relaxed text-sm">{facility.desc}</p>
+                <h3 className="text-lg font-serif font-bold text-primary mb-2.5">{facility.title}</h3>
+                <p className="text-gray-600 leading-relaxed text-sm">{facility.desc}</p>
               </div>
             ))}
           </div>
@@ -551,11 +549,11 @@ const Home: React.FC = () => {
       </section>
 
       {/* Virtual Tour Reveal */}
-      <section className="reveal relative py-16 z-10">
+      <section className="reveal relative py-12 z-10">
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h2 className="text-3xl md:text-5xl font-serif font-bold mb-10 text-primary">Virtual Tour of KPS</h2>
-          <div className="w-full max-w-6xl mx-auto perspective-3000">
-            <div className="bg-primary rounded-[2rem] p-6 md:p-10 shadow-[0_25px_60px_-15px_rgba(0,0,0,0.4)] border-b-[6px] border-secondary flex flex-wrap justify-between items-center gap-4">
+          <h2 className="text-3xl md:text-4xl font-serif font-bold mb-8 text-primary">Virtual Tour of KPS</h2>
+          <div className="w-full max-w-6xl mx-auto">
+            <div className="bg-primary rounded-2xl p-6 md:p-8 shadow-md border-b-4 border-secondary flex flex-wrap justify-between items-center gap-4">
               {[
                 { label: 'Laboratories', Icon: Microscope, link: '/infrastructure/details' },
                 { label: 'Smart Classrooms', Icon: Monitor, link: '/infrastructure/details' },
@@ -565,11 +563,11 @@ const Home: React.FC = () => {
                 { label: 'GPS Transport', Icon: MapPin, link: '/infrastructure/transport' },
                 { label: 'CCTV Surveillance', Icon: Camera, link: '/infrastructure/security' },
               ].map((item, i) => (
-                <Link key={i} to={item.link} className="flex flex-col items-center group cursor-pointer flex-1 min-w-[90px]">
-                  <div className="w-14 h-14 rounded-full bg-white flex items-center justify-center text-primary mb-3 shadow-xl group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
-                    <item.Icon size={26} strokeWidth={2} />
+                <Link key={i} to={item.link} className="flex flex-col items-center group cursor-pointer flex-1 min-w-[96px]">
+                  <div className="w-12 h-12 rounded-full bg-white flex items-center justify-center text-primary mb-2.5 shadow-sm group-hover:scale-105 transition-transform duration-300">
+                    <item.Icon size={22} strokeWidth={2} />
                   </div>
-                  <span className="text-white text-[9px] font-black uppercase tracking-wider text-center">{item.label}</span>
+                  <span className="text-white text-xs font-semibold tracking-wide text-center">{item.label}</span>
                 </Link>
               ))}
             </div>
@@ -578,23 +576,23 @@ const Home: React.FC = () => {
       </section>
 
       {/* Core Pillars Reveal */}
-      <section className="py-10 relative z-10">
-        <div className="container mx-auto px-6 pt-12 lg:pt-20">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 perspective-3000">
+      <section className="py-12 relative z-10">
+        <div className="container mx-auto px-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { title: 'Academics', desc: 'Every student, a unique story. Explore our diverse academics capturing personalized learning.', img: '/images/homeAcademics.JPG', color: '#1a237e', accent: '#0d47a1', bg: '#e3f2fd', link: '/academics/overview' },
-              { title: 'Facilities', desc: 'Imagine sparking your child\'s imagination in our bright and airy classrooms with interactive learning tools.', img: '/images/homeFacilities.png', color: '#bf360c', accent: '#d84315', bg: '#fbe9e7', link: '/infrastructure/overview' },
-              { title: 'Picture Gallery', desc: 'Step into our world! Our picture gallery captures the spirit of learning and fun at KPS.', img: '/images/homeGallery.jpg', color: '#33691e', accent: '#558b2f', bg: '#f1f8e9', link: '/media/gallery' }
+              { title: 'Academics', desc: 'Every student, a unique story. Explore our diverse academics capturing personalized learning.', img: '/images/homeAcademics.JPG', color: '#1a237e', accent: '#0d47a1', bg: '#f4f8fc', link: '/academics/overview' },
+              { title: 'Facilities', desc: 'Spark your child\'s imagination in our bright, airy classrooms with interactive learning tools.', img: '/images/homeFacilities.png', color: '#bf360c', accent: '#d84315', bg: '#fdf5f3', link: '/infrastructure/overview' },
+              { title: 'Picture Gallery', desc: 'Step into our world! Our picture gallery captures the spirit of learning and fun at KPS.', img: '/images/homeGallery.jpg', color: '#33691e', accent: '#558b2f', bg: '#f6faf2', link: '/media/gallery' }
             ].map((pillar, i) => (
-              <div key={i} className="reveal card-container preserve-3d" style={{ transitionDelay: `${i * 200}ms` }}>
-                <div className="rounded-[2.5rem] p-3 pb-0 border-b-[10px] card-3d-hover preserve-3d h-full shadow-2xl flex flex-col" style={{ backgroundColor: pillar.bg, borderColor: pillar.accent }}>
-                  <div className="p-3 preserve-3d translate-z-image">
-                    <img src={pillar.img} className="w-full h-56 object-cover rounded-[2rem] shadow-lg" alt={pillar.title} />
+              <div key={i} className="reveal" style={{ transitionDelay: `${i * 120}ms` }}>
+                <div className="rounded-2xl p-3 pb-0 border border-gray-200/80 border-b-4 h-full shadow-sm hover:shadow-md transition-all duration-300 flex flex-col" style={{ backgroundColor: pillar.bg, borderBottomColor: pillar.accent }}>
+                  <div className="p-2">
+                    <img src={pillar.img} className="w-full h-52 object-cover rounded-xl" alt={pillar.title} />
                   </div>
-                  <div className="p-8 pt-4 text-center flex-grow preserve-3d">
-                    <h3 className="text-xl font-black mb-4 translate-z-text" style={{ color: pillar.color }}>{pillar.title}</h3>
-                    <p className="text-[14px] leading-relaxed mb-8 translate-z-text" style={{ color: pillar.accent }}>{pillar.desc}</p>
-                    <Link to={pillar.link} className="inline-block font-black text-md underline decoration-2 underline-offset-4 hover:text-primary transition-colors translate-z-text" style={{ color: pillar.accent }}>Know More</Link>
+                  <div className="p-6 pt-3 text-center flex-grow flex flex-col">
+                    <h3 className="text-lg font-serif font-bold mb-2.5" style={{ color: pillar.color }}>{pillar.title}</h3>
+                    <p className="text-sm text-gray-700 leading-relaxed mb-5 flex-grow">{pillar.desc}</p>
+                    <Link to={pillar.link} className="inline-block font-bold text-sm underline decoration-2 underline-offset-4 hover:text-primary transition-colors" style={{ color: pillar.accent }}>Know More</Link>
                   </div>
                 </div>
               </div>
@@ -604,47 +602,47 @@ const Home: React.FC = () => {
       </section>
 
       {/* 2025 Academic Toppers Spotlight */}
-      <section className="py-20 bg-gray-50/80 relative z-10 border-y border-gray-100">
+      <section className="py-16 bg-gray-50 relative z-10 border-y border-gray-200/70">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 reveal">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 reveal">
             <div>
-              <div className="flex items-center gap-2 mb-3">
+              <div className="flex items-center gap-2 mb-2">
                 <Sparkles className="text-secondary" size={16} />
-                <p className="text-secondary font-black uppercase tracking-[0.4em] text-[11px]">Academic Brilliance</p>
+                <p className="text-secondary font-bold uppercase tracking-widest text-xs">Academic Brilliance</p>
               </div>
-              <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary">
-                Meet Our <span className="text-secondary italic">2025 Toppers.</span>
+              <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary">
+                Meet Our <span className="text-secondary">2025 Toppers</span>
               </h2>
             </div>
             <Link 
               to="/achievements/results" 
-              className="mt-6 md:mt-0 inline-flex items-center gap-2 text-primary hover:text-secondary font-bold text-sm transition-colors group"
+              className="mt-4 md:mt-0 inline-flex items-center gap-2 text-primary hover:text-secondary font-bold text-sm transition-colors group"
             >
               <span>View Full Results</span>
               <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {toppers2025.map((topper, i) => (
-              <div key={i} className="reveal group" style={{ transitionDelay: `${i * 150}ms` }}>
-                <div className="bg-white rounded-[2.5rem] p-6 border border-gray-100 shadow-md hover:shadow-2xl transition-all duration-500 h-full flex flex-col items-center text-center">
-                  <div className="relative w-full aspect-[4/5] rounded-[2rem] overflow-hidden mb-6 bg-gray-50 border border-gray-100 shadow-inner">
+              <div key={i} className="reveal group" style={{ transitionDelay: `${i * 100}ms` }}>
+                <div className="bg-white rounded-2xl p-5 border border-gray-200 shadow-sm hover:shadow-md transition-all duration-300 h-full flex flex-col items-center text-center">
+                  <div className="relative w-full aspect-[4/5] rounded-xl overflow-hidden mb-5 bg-gray-50 border border-gray-100">
                     <img 
                       src={topper.image} 
-                      className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105" 
+                      className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" 
                       alt={topper.name} 
                     />
-                    <div className="absolute top-3.5 right-3.5 bg-secondary text-white px-3.5 py-1.5 rounded-full font-black text-xs uppercase tracking-wider shadow-lg flex items-center gap-1.5 z-10">
+                    <div className="absolute top-3 right-3 bg-secondary text-white px-3 py-1 rounded-full font-bold text-xs shadow-sm flex items-center gap-1 z-10">
                       <Sparkles size={12} />
                       <span>{topper.badge}</span>
                     </div>
                   </div>
-                  <h3 className="text-xl md:text-2xl font-serif font-bold text-primary mb-1 italic">{topper.name}</h3>
-                  <p className="text-secondary font-black text-[11px] uppercase tracking-widest mb-6">Academic Excellence</p>
-                  <div className="mt-auto w-full pt-4 border-t border-gray-100 flex items-center justify-center gap-2">
+                  <h3 className="text-xl font-serif font-bold text-primary mb-1">{topper.name}</h3>
+                  <p className="text-secondary font-semibold text-xs uppercase tracking-wider mb-4">Academic Excellence</p>
+                  <div className="mt-auto w-full pt-3 border-t border-gray-100 flex items-center justify-center gap-2">
                     <Sparkles className="text-secondary" size={14} />
-                    <span className="text-[10px] font-black uppercase tracking-[0.2em] text-primary">Class of 2025</span>
+                    <span className="text-xs font-semibold uppercase tracking-wider text-gray-600">Class of 2025</span>
                   </div>
                 </div>
               </div>
@@ -654,31 +652,31 @@ const Home: React.FC = () => {
       </section>
 
       {/* Alumni Reveal */}
-      <section className="reveal py-12 bg-primary relative overflow-hidden shadow-2xl z-10" onMouseEnter={() => setIsAlumniPaused(true)} onMouseLeave={() => setIsAlumniPaused(false)}>
+      <section className="reveal py-16 bg-primary relative overflow-hidden z-10" onMouseEnter={() => setIsAlumniPaused(true)} onMouseLeave={() => setIsAlumniPaused(false)}>
         <div className="container mx-auto px-6">
-          <div className="flex flex-col md:flex-row items-end justify-between mb-8 text-white px-4">
+          <div className="flex flex-col md:flex-row items-end justify-between mb-8 text-white">
             <div className="max-w-xl">
-              <p className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-3">Our Legacy</p>
-              <h2 className="text-3xl md:text-5xl font-serif font-bold">Pride of KPS</h2>
+              <p className="text-secondary font-bold uppercase tracking-widest text-xs mb-2">Our Legacy</p>
+              <h2 className="text-3xl md:text-4xl font-serif font-bold">Pride of KPS</h2>
             </div>
-            <div className="flex space-x-3 mt-6 md:mt-0">
-              <button type="button" onClick={() => scroll(alumniScrollRef, 'left')} aria-label="Previous alumni" className="w-9 h-9 rounded-full border-2 border-white/20 text-white flex items-center justify-center hover:bg-secondary hover:border-secondary transition-all shadow-lg active:scale-95"><ChevronLeft size={16} /></button>
-              <button type="button" onClick={() => scroll(alumniScrollRef, 'right')} aria-label="Next alumni" className="w-9 h-9 rounded-full border-2 border-white/20 text-white flex items-center justify-center hover:bg-secondary hover:border-secondary transition-all shadow-lg active:scale-95"><ChevronRight size={16} /></button>
+            <div className="flex space-x-2.5 mt-4 md:mt-0">
+              <button type="button" onClick={() => scroll(alumniScrollRef, 'left')} aria-label="Previous alumni" className="w-9 h-9 rounded-full border border-white/30 text-white flex items-center justify-center hover:bg-secondary hover:border-secondary transition-colors"><ChevronLeft size={16} /></button>
+              <button type="button" onClick={() => scroll(alumniScrollRef, 'right')} aria-label="Next alumni" className="w-9 h-9 rounded-full border border-white/30 text-white flex items-center justify-center hover:bg-secondary hover:border-secondary transition-colors"><ChevronRight size={16} /></button>
             </div>
           </div>
-          <div ref={alumniScrollRef} className="flex overflow-x-auto gap-6 pb-6 px-4 no-scrollbar scroll-smooth">
+          <div ref={alumniScrollRef} className="flex overflow-x-auto gap-5 pb-4 no-scrollbar scroll-smooth">
             {alumniData.map((alum, i) => (
-              <div key={i} className="flex-shrink-0 w-[280px] md:w-[320px] bg-white rounded-[1.5rem] p-5 shadow-2xl flex flex-col items-center group transition-all duration-500 hover:scale-[1.02]">
-                <div className="w-24 h-24 rounded-full overflow-hidden mb-4 border-4 border-gray-50 shadow-xl group-hover:border-secondary transition-colors flex items-center justify-center bg-gray-100 text-4xl font-bold text-primary">
+              <div key={i} className="flex-shrink-0 w-[280px] md:w-[300px] bg-white rounded-2xl p-5 shadow-md flex flex-col items-center group transition-all duration-300">
+                <div className="w-20 h-20 rounded-full overflow-hidden mb-3 border-2 border-gray-100 group-hover:border-secondary transition-colors flex items-center justify-center bg-gray-50 text-3xl font-serif font-bold text-primary">
                   {alum.name.charAt(0)}
                 </div>
-                <h3 className="text-lg font-black text-primary mb-3 text-center group-hover:text-secondary transition-colors">{alum.name}</h3>
-                <div className="w-full h-px bg-gray-100 mb-4"></div>
-                <div className="w-full space-y-3">
-                  <div className="flex items-start space-x-2"><School className="text-secondary shrink-0 mt-0.5" size={14} /><p className="text-[10px] font-bold text-black leading-tight">{alum.school}</p></div>
-                  <div className="flex items-start space-x-2"><Briefcase className="text-secondary shrink-0 mt-0.5" size={14} /><p className="text-[10px] font-bold text-black leading-tight">{alum.field}</p></div>
-                  <div className="flex items-start space-x-2"><GraduationCap className="text-secondary shrink-0 mt-0.5" size={14} /><p className="text-[10px] font-bold text-black leading-tight">{alum.uni}</p></div>
-                  <div className="flex items-start space-x-2"><MapPin className="text-secondary shrink-0 mt-0.5" size={14} /><p className="text-[10px] font-bold text-black leading-tight">{alum.loc}</p></div>
+                <h3 className="text-lg font-serif font-bold text-primary mb-2.5 text-center">{alum.name}</h3>
+                <div className="w-full h-px bg-gray-100 mb-3"></div>
+                <div className="w-full space-y-2.5">
+                  <div className="flex items-start space-x-2"><School className="text-secondary shrink-0 mt-0.5" size={14} /><p className="text-xs font-medium text-gray-700 leading-snug">{alum.school}</p></div>
+                  <div className="flex items-start space-x-2"><Briefcase className="text-secondary shrink-0 mt-0.5" size={14} /><p className="text-xs font-medium text-gray-700 leading-snug">{alum.field}</p></div>
+                  <div className="flex items-start space-x-2"><GraduationCap className="text-secondary shrink-0 mt-0.5" size={14} /><p className="text-xs font-medium text-gray-700 leading-snug">{alum.uni}</p></div>
+                  <div className="flex items-start space-x-2"><MapPin className="text-secondary shrink-0 mt-0.5" size={14} /><p className="text-xs font-medium text-gray-700 leading-snug">{alum.loc}</p></div>
                 </div>
               </div>
             ))}
@@ -687,38 +685,38 @@ const Home: React.FC = () => {
       </section>
 
       {/* Student Feedback Reveal */}
-      <section className="reveal py-12 relative overflow-hidden z-10" onMouseEnter={() => setIsFeedbackPaused(true)} onMouseLeave={() => setIsFeedbackPaused(false)}>
+      <section className="reveal py-16 relative overflow-hidden z-10" onMouseEnter={() => setIsFeedbackPaused(true)} onMouseLeave={() => setIsFeedbackPaused(false)}>
         <div className="container mx-auto px-6">
-          <div className="flex flex-col md:flex-row items-end justify-between mb-8 px-4">
+          <div className="flex flex-col md:flex-row items-end justify-between mb-8">
             <div className="max-w-xl">
-              <p className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-3">Student Voices</p>
-              <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary">What Our Students Say</h2>
+              <p className="text-secondary font-bold uppercase tracking-widest text-xs mb-2">Student Voices</p>
+              <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary">What Our Students Say</h2>
             </div>
-            <div className="flex space-x-3 mt-6 md:mt-0">
-              <button type="button" onClick={() => scroll(feedbackScrollRef, 'left')} aria-label="Previous student testimonial" className="w-9 h-9 rounded-full border-2 border-primary/20 text-primary flex items-center justify-center hover:bg-secondary hover:text-white hover:border-secondary transition-all shadow-lg active:scale-95"><ChevronLeft size={16} /></button>
-              <button type="button" onClick={() => scroll(feedbackScrollRef, 'right')} aria-label="Next student testimonial" className="w-9 h-9 rounded-full border-2 border-primary/20 text-primary flex items-center justify-center hover:bg-secondary hover:text-white hover:border-secondary transition-all shadow-lg active:scale-95"><ChevronRight size={16} /></button>
+            <div className="flex space-x-2.5 mt-4 md:mt-0">
+              <button type="button" onClick={() => scroll(feedbackScrollRef, 'left')} aria-label="Previous student testimonial" className="w-9 h-9 rounded-full border border-gray-300 text-primary flex items-center justify-center hover:bg-secondary hover:text-white hover:border-secondary transition-colors"><ChevronLeft size={16} /></button>
+              <button type="button" onClick={() => scroll(feedbackScrollRef, 'right')} aria-label="Next student testimonial" className="w-9 h-9 rounded-full border border-gray-300 text-primary flex items-center justify-center hover:bg-secondary hover:text-white hover:border-secondary transition-colors"><ChevronRight size={16} /></button>
             </div>
           </div>
-          <div ref={feedbackScrollRef} className="flex overflow-x-auto gap-6 pb-6 px-4 no-scrollbar scroll-smooth">
+          <div ref={feedbackScrollRef} className="flex overflow-x-auto gap-5 pb-4 no-scrollbar scroll-smooth">
             {feedbackData.map((feedback, i) => (
-              <div key={i} className="flex-shrink-0 w-[280px] md:w-[320px] bg-white rounded-[1.5rem] p-5 shadow-xl flex flex-col group transition-all duration-500 hover:scale-[1.02] border border-gray-100">
+              <div key={i} className="flex-shrink-0 w-[280px] md:w-[320px] bg-white rounded-2xl p-5 shadow-sm hover:shadow-md flex flex-col group transition-all duration-300 border border-gray-200">
                 <div className="flex items-center space-x-3 mb-4">
-                  <div className="w-14 h-14 rounded-full overflow-hidden border-2 border-secondary shadow-md shrink-0">
+                  <div className="w-12 h-12 rounded-full overflow-hidden border-2 border-secondary shrink-0">
                     <img src={feedback.image} className="w-full h-full object-cover" alt={feedback.name} />
                   </div>
                   <div>
-                    <h3 className="text-md font-black text-primary group-hover:text-secondary transition-colors">{feedback.name}</h3>
-                    <p className="text-[9px] font-bold text-black uppercase tracking-widest">{feedback.grade}</p>
+                    <h3 className="text-base font-bold text-primary">{feedback.name}</h3>
+                    <p className="text-xs font-medium text-gray-500">{feedback.grade}</p>
                   </div>
                 </div>
                 <div className="relative mb-4 flex-grow">
-                  <Quote className="text-secondary/10 absolute -top-2 -left-2" size={32} />
-                  <p className="text-black font-medium italic leading-relaxed relative z-10 text-[13px]">"{feedback.text}"</p>
+                  <Quote className="text-secondary/15 absolute -top-1 -left-1" size={24} />
+                  <p className="text-gray-700 italic leading-relaxed relative z-10 text-sm">"{feedback.text}"</p>
                 </div>
-                <div className="w-full h-px bg-gray-50 mb-3"></div>
-                <div className="flex items-center space-x-3 text-secondary font-black text-[8px] uppercase tracking-widest">
-                  <MessageSquare size={10} />
-                  <span>Topic: {feedback.topic}</span>
+                <div className="w-full h-px bg-gray-100 mb-3"></div>
+                <div className="flex items-center space-x-2 text-secondary font-semibold text-xs">
+                  <MessageSquare size={12} />
+                  <span>{feedback.topic}</span>
                 </div>
               </div>
             ))}
@@ -727,29 +725,29 @@ const Home: React.FC = () => {
       </section>
 
       {/* Gallery Reveal */}
-      <section id="gallery" className="reveal py-12 relative overflow-hidden z-10">
+      <section id="gallery" className="reveal py-16 relative overflow-hidden z-10">
         <div className="container mx-auto px-6 relative z-10">
-          <div className="text-center mb-10">
-            <h2 className="text-4xl md:text-6xl font-sans font-black text-primary mb-10">Explore <span className="text-secondary">KPS</span> Gallery</h2>
+          <div className="text-center mb-8">
+            <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-6">Explore <span className="text-secondary">KPS</span> Gallery</h2>
             <div className="relative flex items-center max-w-5xl mx-auto mb-8 gap-2">
               <button
                 type="button"
                 onClick={() => galleryFilterScrollRef.current?.scrollBy({ left: -240, behavior: 'smooth' })}
                 aria-label="Scroll gallery categories left"
-                className="shrink-0 w-8 h-8 rounded-full border border-black/15 bg-white text-primary flex items-center justify-center hover:border-secondary hover:text-secondary transition-all shadow-sm"
+                className="shrink-0 w-8 h-8 rounded-full border border-gray-300 bg-white text-primary flex items-center justify-center hover:border-secondary hover:text-secondary transition-colors shadow-sm"
               >
                 <ChevronLeft size={14} />
               </button>
               <div ref={galleryFilterScrollRef} className="flex items-center overflow-x-auto no-scrollbar scroll-smooth gap-2 flex-1 py-1">
                 {categories.map(cat => (
-                  <button type="button" key={cat} onClick={() => setActiveFilter(cat)} className={`shrink-0 px-4 py-1.5 rounded-lg font-bold text-[10px] tracking-wide whitespace-nowrap transition-all duration-300 border ${activeFilter === cat ? 'bg-white text-secondary border-secondary shadow-sm scale-105' : 'bg-white text-black border-black/20 hover:border-secondary/30 hover:text-secondary'}`}>{cat}</button>
+                  <button type="button" key={cat} onClick={() => setActiveFilter(cat)} className={`shrink-0 px-4 py-1.5 rounded-lg font-semibold text-xs tracking-wide whitespace-nowrap transition-colors border ${activeFilter === cat ? 'bg-secondary text-white border-secondary shadow-sm' : 'bg-white text-gray-700 border-gray-200 hover:border-secondary hover:text-secondary'}`}>{cat}</button>
                 ))}
               </div>
               <button
                 type="button"
                 onClick={() => galleryFilterScrollRef.current?.scrollBy({ left: 240, behavior: 'smooth' })}
                 aria-label="Scroll gallery categories right"
-                className="shrink-0 w-8 h-8 rounded-full border border-black/15 bg-white text-primary flex items-center justify-center hover:border-secondary hover:text-secondary transition-all shadow-sm"
+                className="shrink-0 w-8 h-8 rounded-full border border-gray-300 bg-white text-primary flex items-center justify-center hover:border-secondary hover:text-secondary transition-colors shadow-sm"
               >
                 <ChevronRight size={14} />
               </button>
@@ -757,12 +755,12 @@ const Home: React.FC = () => {
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {filteredItems.map((item, i) => (
-              <div key={item.id} className="group relative cursor-pointer overflow-hidden rounded-[2rem] border-[1px] border-secondary p-1 bg-white shadow-md transition-all duration-500 hover:shadow-2xl hover:-translate-y-1" style={{ transitionDelay: `${i * 100}ms` }} onClick={() => setSelectedImage(item.url)}>
-                <div className="aspect-[4/3] overflow-hidden rounded-[1.8rem]">
-                  <img src={item.url} alt={item.title} className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" loading="lazy" />
+              <div key={item.id} className="group relative cursor-pointer overflow-hidden rounded-xl border border-gray-200 p-1.5 bg-white shadow-sm transition-all duration-300 hover:shadow-md" style={{ transitionDelay: `${i * 60}ms` }} onClick={() => setSelectedImage(item.url)}>
+                <div className="aspect-[4/3] overflow-hidden rounded-lg">
+                  <img src={item.url} alt={item.title} className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" loading="lazy" />
                 </div>
-                <div className="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                  <div className="w-8 h-8 bg-white/30 backdrop-blur-md rounded-full flex items-center justify-center text-white border border-white/40"><Search size={16} /></div>
+                <div className="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                  <div className="w-9 h-9 bg-white/30 backdrop-blur-sm rounded-full flex items-center justify-center text-white border border-white/40"><Search size={16} /></div>
                 </div>
               </div>
             ))}
@@ -771,35 +769,33 @@ const Home: React.FC = () => {
       </section>
 
       {/* Contact Reveal */}
-      <section id="contact" className="reveal py-12 relative z-10">
+      <section id="contact" className="reveal py-16 relative z-10">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row gap-12">
+          <div className="flex flex-col lg:flex-row gap-10 items-start">
             <div className="lg:w-1/2">
-              <p className="text-secondary font-black uppercase tracking-[0.4em] text-xs mb-4">Contact Us</p>
-              <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight">Start Your Child's <br /><span className="text-secondary italic">Excellence</span> Journey.</h2>
-              <div className="space-y-6">
-                <div className="flex items-start space-x-5 group">
-                  <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-primary shadow-lg border-b-4 border-secondary shrink-0 group-hover:bg-secondary group-hover:text-white transition-all"><MapPin size={18} /></div>
+              <p className="text-secondary font-bold uppercase tracking-widest text-xs mb-3">Contact Us</p>
+              <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-6 leading-tight">Start Your Child's <br /><span className="text-secondary">Excellence</span> Journey</h2>
+              <div className="space-y-5">
+                <div className="flex items-start space-x-4 group">
+                  <div className="w-10 h-10 rounded-lg bg-gray-50 border border-gray-200 flex items-center justify-center text-primary shrink-0 group-hover:bg-secondary group-hover:text-white group-hover:border-secondary transition-colors"><MapPin size={18} /></div>
                   <div>
-                    <p className="font-black text-[11px] uppercase tracking-widest text-primary mb-1">Visit Us</p>
-                    <p className="text-black font-medium text-[13px]">22/1, Chokkanahalli, Hegde Nagar Main Road, Yelahanka Hobli,
+                    <p className="font-bold text-xs uppercase tracking-wider text-primary mb-1">Visit Us</p>
+                    <p className="text-gray-700 text-sm">22/1, Chokkanahalli, Hegde Nagar Main Road, Yelahanka Hobli,
                       <br />Bengaluru, Karnataka 560064</p>
                   </div>
                 </div>
-                <div className="flex items-start space-x-5 group">
-                  <div className="w-10 h-10 rounded-xl bg-white flex items-center justify-center text-primary shadow-lg border-b-4 border-secondary shrink-0 group-hover:bg-secondary group-hover:text-white transition-all"><Phone size={18} /></div>
+                <div className="flex items-start space-x-4 group">
+                  <div className="w-10 h-10 rounded-lg bg-gray-50 border border-gray-200 flex items-center justify-center text-primary shrink-0 group-hover:bg-secondary group-hover:text-white group-hover:border-secondary transition-colors"><Phone size={18} /></div>
                   <div>
-                    <p className="font-black text-[11px] uppercase tracking-widest text-primary mb-1">Admissions Hotline</p>
-                    <p className="text-black font-medium text-[13px]">+91 9071887788 <br />+91 8310663628</p>
+                    <p className="font-bold text-xs uppercase tracking-wider text-primary mb-1">Admissions Hotline</p>
+                    <p className="text-gray-700 text-sm">+91 9071887788 <br />+91 8310663628</p>
                   </div>
                 </div>
               </div>
             </div>
-            <div className="lg:w-1/2">
-              <div className="relative perspective-3000">
-                <div className="card-container preserve-3d max-w-lg ml-auto">
-                  <div className="card-3d-hover preserve-3d"><ContactForm title="Quick Enquiry" /></div>
-                </div>
+            <div className="lg:w-1/2 w-full">
+              <div className="max-w-lg lg:ml-auto">
+                <ContactForm title="Quick Enquiry" />
               </div>
             </div>
           </div>
@@ -808,25 +804,25 @@ const Home: React.FC = () => {
 
       {/* Awards Section */}
       <section className="py-16 bg-gray-50 overflow-hidden relative z-10">
-        <div className="container mx-auto px-6 mb-12 text-center reveal">
-          <p className="text-secondary font-black uppercase tracking-[0.4em] text-xs mb-4">Achievements</p>
-          <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary">Awards & Recognition</h2>
+        <div className="container mx-auto px-6 mb-10 text-center reveal">
+          <p className="text-secondary font-bold uppercase tracking-widest text-xs mb-2">Achievements</p>
+          <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary">Awards &amp; Recognition</h2>
         </div>
 
         <div className="relative w-full overflow-hidden">
-          <div className="flex animate-marquee space-x-8 w-max px-4 hover:[animation-play-state:paused]" style={{ animationDuration: '60s' }}>
+          <div className="flex animate-marquee space-x-6 w-max px-4 hover:[animation-play-state:paused]" style={{ animationDuration: '60s' }}>
             {/* Duplicate the awards list to create a seamless loop */}
             {[...awards, ...awards].map((award, i) => (
-              <div key={i} className="w-[350px] bg-white p-6 rounded-[2rem] shadow-xl border border-gray-100 flex flex-col items-center text-center shrink-0 group hover:-translate-y-2 transition-transform duration-300">
-                <div className="w-full h-48 mb-6 relative rounded-2xl overflow-hidden shadow-sm">
-                  <img src={award.image} alt={award.title} width="350" height="192" loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div key={i} className="w-[330px] bg-white p-5 rounded-2xl shadow-sm border border-gray-200 flex flex-col items-center text-center shrink-0 group hover:shadow-md transition-shadow duration-300">
+                <div className="w-full h-44 mb-4 relative rounded-xl overflow-hidden">
+                  <img src={award.image} alt={award.title} width="330" height="176" loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                 </div>
-                <div className="mb-4 flex items-center justify-center gap-2">
-                  <span className="bg-primary text-white text-[10px] font-black uppercase px-3 py-1 rounded-full shadow-md">{award.year}</span>
-                  <span className="text-[10px] font-black uppercase tracking-widest text-[#B35300]">{award.org}</span>
+                <div className="mb-3 flex items-center justify-center gap-2">
+                  <span className="bg-primary text-white text-xs font-semibold px-2.5 py-0.5 rounded-full">{award.year}</span>
+                  <span className="text-xs font-semibold text-[#B35300]">{award.org}</span>
                 </div>
-                <h3 className="text-xl font-bold text-primary mb-3 leading-tight">{award.title}</h3>
-                <p className="text-black/70 text-sm leading-relaxed">{award.desc}</p>
+                <h3 className="text-base font-serif font-bold text-primary mb-2 leading-snug">{award.title}</h3>
+                <p className="text-gray-600 text-sm leading-relaxed">{award.desc}</p>
               </div>
             ))}
           </div>
@@ -834,38 +830,38 @@ const Home: React.FC = () => {
       </section>
 
       {/* Affiliations & Approvals */}
-      <section className="py-16 bg-white border-t border-gray-100">
+      <section className="py-14 bg-white border-t border-gray-200">
         <div className="container mx-auto px-6 text-center">
-          <h2 className="text-2xl md:text-3xl font-serif font-bold text-primary mb-12">Affiliations & Approvals</h2>
-          <div className="flex flex-wrap justify-center items-center gap-12 md:gap-20">
+          <h2 className="text-2xl md:text-3xl font-serif font-bold text-primary mb-10">Affiliations &amp; Approvals</h2>
+          <div className="flex flex-wrap justify-center items-center gap-10 md:gap-16">
             {/* CBSE */}
-            <div className="flex flex-col items-center gap-4 group">
-              <img src="/images/partners/cbse.png" width="160" height="80" loading="lazy" alt="CBSE" className="h-20 object-contain" />
-              <p className="text-[11px] font-black uppercase tracking-widest text-primary">CBSE Affiliated</p>
+            <div className="flex flex-col items-center gap-3 group">
+              <img src="/images/partners/cbse.png" width="160" height="80" loading="lazy" alt="CBSE" className="h-16 object-contain" />
+              <p className="text-xs font-semibold uppercase tracking-wider text-primary">CBSE Affiliated</p>
             </div>
 
             {/* Oxford Advantage */}
-            <div className="flex flex-col items-center gap-4 group">
-              <img src="/images/partners/oxford.png" width="160" height="80" loading="lazy" alt="Oxford Advantage" className="h-20 object-contain" />
-              <p className="text-[11px] font-black uppercase tracking-widest text-primary">Oxford Advantage</p>
+            <div className="flex flex-col items-center gap-3 group">
+              <img src="/images/partners/oxford.png" width="160" height="80" loading="lazy" alt="Oxford Advantage" className="h-16 object-contain" />
+              <p className="text-xs font-semibold uppercase tracking-wider text-primary">Oxford Advantage</p>
             </div>
 
             {/* Microsoft Elevate */}
-            <div className="flex flex-col items-center gap-4 group">
-              <img src="/images/partners/microsoft.png" width="160" height="80" loading="lazy" alt="Microsoft Elevate" className="h-20 object-contain" />
-              <p className="text-[11px] font-black uppercase tracking-widest text-primary">Microsoft Elevate</p>
+            <div className="flex flex-col items-center gap-3 group">
+              <img src="/images/partners/microsoft.png" width="160" height="80" loading="lazy" alt="Microsoft Elevate" className="h-16 object-contain" />
+              <p className="text-xs font-semibold uppercase tracking-wider text-primary">Microsoft Elevate</p>
             </div>
 
             {/* Karnataka Govt */}
-            <div className="flex flex-col items-center gap-4 group">
-              <img src="/images/partners/karnataka-govt.png" width="160" height="80" loading="lazy" alt="Karnataka Govt" className="h-20 object-contain" />
-              <p className="text-[11px] font-black uppercase tracking-widest text-primary">Govt. Recognized</p>
+            <div className="flex flex-col items-center gap-3 group">
+              <img src="/images/partners/karnataka-govt.png" width="160" height="80" loading="lazy" alt="Karnataka Govt" className="h-16 object-contain" />
+              <p className="text-xs font-semibold uppercase tracking-wider text-primary">Govt. Recognized</p>
             </div>
 
             {/* NCERT */}
-            <div className="flex flex-col items-center gap-4 group">
-              <img src="/images/partners/ncert.png" width="160" height="80" loading="lazy" alt="NCERT" className="h-20 object-contain" />
-              <p className="text-[11px] font-black uppercase tracking-widest text-primary">NCERT Curriculum</p>
+            <div className="flex flex-col items-center gap-3 group">
+              <img src="/images/partners/ncert.png" width="160" height="80" loading="lazy" alt="NCERT" className="h-16 object-contain" />
+              <p className="text-xs font-semibold uppercase tracking-wider text-primary">NCERT Curriculum</p>
             </div>
           </div>
         </div>
@@ -873,8 +869,8 @@ const Home: React.FC = () => {
 
       {/* Lightbox for Gallery */}
       {selectedImage && (
-        <div className="fixed inset-0 z-[100] bg-black/90 backdrop-blur-md flex items-center justify-center p-4 md:p-10 transition-all duration-300" onClick={() => setSelectedImage(null)}>
-          <img src={selectedImage} className="max-w-full max-h-full object-contain rounded-2xl shadow-2xl animate-zoom-in" alt="Full size" />
+        <div className="fixed inset-0 z-[100] bg-black/90 backdrop-blur-sm flex items-center justify-center p-4 md:p-10" onClick={() => setSelectedImage(null)}>
+          <img src={selectedImage} className="max-w-full max-h-full object-contain rounded-xl shadow-2xl" alt="Full size" />
         </div>
       )}
     </main>

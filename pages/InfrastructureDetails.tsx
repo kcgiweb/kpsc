@@ -32,19 +32,19 @@ const InfrastructureDetails: React.FC = () => {
       <section className="relative h-[45vh] flex items-center justify-center overflow-hidden bg-primary">
          <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: `url('/images/homeGallery1.jpg')`, backgroundSize: '400px' }}></div>
          <div className="container mx-auto px-6 relative z-10 text-center">
-            <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-[10px] mb-6 reveal">Technical Specifications</h4>
-            <h1 className="text-white text-5xl md:text-7xl font-serif font-black mb-4 reveal delay-100">Estate <span className="text-secondary italic">Intelligence.</span></h1>
+            <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Technical Specifications</h4>
+            <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-black mb-4 reveal delay-100">Estate <span className="text-secondary italic">Intelligence.</span></h1>
             <p className="text-white/40 max-w-xl mx-auto text-sm reveal delay-200 font-bold uppercase tracking-widest">Detailing the world-class facilities of KPS</p>
          </div>
       </section>
 
       {/* Smart Learning Specs */}
-      <section className="py-24 bg-white relative">
+      <section className="py-14 md:py-16 bg-white relative">
         <div className="container mx-auto px-6">
-           <div className="flex flex-col lg:flex-row gap-20 items-center">
+           <div className="flex flex-col lg:flex-row gap-10 lg:gap-12 items-center">
               <div className="lg:w-1/2 reveal">
-                 <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">The Digital Spine</h4>
-                 <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Inside the <br /><span className="text-secondary not-italic underline decoration-2 underline-offset-8">Smart Classroom.</span></h2>
+                 <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">The Digital Spine</h4>
+                 <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Inside the <br /><span className="text-secondary not-italic">Smart Classroom.</span></h2>
                  <p className="text-black text-lg mb-10 leading-relaxed font-medium">
                    Our learning studios are more than just rooms; they are data-driven environments designed for collaborative brilliance.
                  </p>
@@ -67,10 +67,10 @@ const InfrastructureDetails: React.FC = () => {
               </div>
               <div className="lg:w-1/2 reveal delay-400">
                  <div className="grid grid-cols-2 gap-4">
-                    <div className="rounded-[2.5rem] overflow-hidden shadow-2xl h-80">
+                    <div className="rounded-2xl overflow-hidden shadow-lg h-80">
                        <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Classroom 1" />
                     </div>
-                    <div className="rounded-[2.5rem] overflow-hidden shadow-2xl h-80 translate-y-8">
+                    <div className="rounded-2xl overflow-hidden shadow-lg h-80 translate-y-8">
                        <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Classroom 2" />
                     </div>
                  </div>
@@ -80,10 +80,10 @@ const InfrastructureDetails: React.FC = () => {
       </section>
 
       {/* Lab Specifications */}
-      <section className="py-24 bg-gray-50 overflow-hidden">
+      <section className="py-14 md:py-16 bg-gray-50 overflow-hidden">
          <div className="container mx-auto px-6">
             <div className="text-center max-w-3xl mx-auto mb-20 reveal">
-               <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">The Innovation Hub</h4>
+               <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">The Innovation Hub</h4>
                <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6">Laboratory Standards</h2>
                <p className="text-black">Every laboratory at KPS is NABL certified and adheres to international safety protocols (ASTM).</p>
             </div>
@@ -91,15 +91,15 @@ const InfrastructureDetails: React.FC = () => {
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                {labs.map((lab, i) => (
                   <div key={i} className="reveal group" style={{ transitionDelay: `${i * 150}ms` }}>
-                     <div className="bg-white p-12 rounded-[3.5rem] border border-gray-100 h-full flex flex-col hover:shadow-2xl transition-all duration-500">
+                     <div className="bg-white p-12 rounded-2xl border border-gray-100 h-full flex flex-col hover:shadow-lg transition-all duration-500">
                         <div className="w-16 h-16 rounded-2xl bg-primary/5 flex items-center justify-center text-secondary mb-8 group-hover:bg-primary group-hover:text-white transition-all">
                            <lab.icon size={32} />
                         </div>
                         <h3 className="text-2xl font-serif font-bold text-primary mb-4">{lab.title}</h3>
                         <p className="text-black text-sm leading-relaxed mb-8">{lab.specs || lab.desc}</p>
                         <ul className="space-y-3 mt-auto">
-                           <li className="text-[10px] font-black uppercase tracking-widest text-secondary flex items-center"><ChevronRight size={14} className="mr-2" /> Digital Logging</li>
-                           <li className="text-[10px] font-black uppercase tracking-widest text-secondary flex items-center"><ChevronRight size={14} className="mr-2" /> Eye-Wash Stations</li>
+                           <li className="text-xs font-black uppercase tracking-widest text-secondary flex items-center"><ChevronRight size={14} className="mr-2" /> Digital Logging</li>
+                           <li className="text-xs font-black uppercase tracking-widest text-secondary flex items-center"><ChevronRight size={14} className="mr-2" /> Eye-Wash Stations</li>
                         </ul>
                      </div>
                   </div>
@@ -109,32 +109,32 @@ const InfrastructureDetails: React.FC = () => {
       </section>
 
       {/* Auditorium & Arts */}
-      <section className="py-24 bg-white overflow-hidden">
+      <section className="py-14 md:py-16 bg-white overflow-hidden">
         <div className="container mx-auto px-6">
-           <div className="flex flex-col lg:flex-row-reverse gap-20 items-center">
+           <div className="flex flex-col lg:flex-row-reverse gap-10 lg:gap-12 items-center">
               <div className="lg:w-1/2 reveal">
-                 <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Performing Arts</h4>
+                 <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Performing Arts</h4>
                  <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight">The Grand <br />Auditoria.</h2>
                  <p className="text-black text-lg mb-10 leading-relaxed font-medium">
                    Our 1,500-seater indoor auditorium features professional-grade line-array sound systems, moving-head LED lighting, and acoustic panels that ensure zero reverb for orchestral performances.
                  </p>
-                 <div className="bg-primary p-10 rounded-[3rem] text-white">
+                 <div className="bg-primary p-10 rounded-2xl text-white">
                     <h4 className="text-xl font-bold mb-4 italic">Seating Capacity</h4>
                     <p className="text-white/40 text-xs mb-8">Split-level seating for optimal visibility from every corner.</p>
                     <div className="flex gap-10">
                        <div className="flex flex-col">
                           <span className="text-4xl font-black text-secondary">1,500</span>
-                          <span className="text-[9px] font-black uppercase tracking-widest mt-1">Indoor Main</span>
+                          <span className="text-xs font-black uppercase tracking-widest mt-1">Indoor Main</span>
                        </div>
                        <div className="flex flex-col">
                           <span className="text-4xl font-black text-secondary">3,000</span>
-                          <span className="text-[9px] font-black uppercase tracking-widest mt-1">Outdoor Arena</span>
+                          <span className="text-xs font-black uppercase tracking-widest mt-1">Outdoor Arena</span>
                        </div>
                     </div>
                  </div>
               </div>
               <div className="lg:w-1/2 reveal delay-400">
-                 <div className="relative rounded-[4rem] overflow-hidden shadow-2xl border-b-[12px] border-secondary">
+                 <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary">
                     <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="School Auditorium" />
                     <div className="absolute inset-0 bg-black/20 flex items-center justify-center">
                        <Play className="text-white fill-white cursor-pointer" size={64} />
@@ -146,11 +146,11 @@ const InfrastructureDetails: React.FC = () => {
       </section>
 
       {/* Logistics & Fleet */}
-      <section className="py-24 bg-primary text-white overflow-hidden relative">
+      <section className="py-14 md:py-16 bg-primary text-white overflow-hidden relative">
          <div className="absolute inset-0 opacity-10 pointer-events-none" style={{ backgroundImage: `url('/images/homeGallery1.jpg')`, backgroundSize: '400px' }}></div>
          <div className="container mx-auto px-6 relative z-10">
             <div className="text-center max-w-3xl mx-auto mb-20 reveal">
-               <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-[10px] mb-4">Transport Logistics</h4>
+               <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Transport Logistics</h4>
                <h2 className="text-4xl md:text-5xl font-serif font-bold mb-6">Connected Care</h2>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -160,7 +160,7 @@ const InfrastructureDetails: React.FC = () => {
                   { label: "Women Safety", val: "Dedicated female attendants on every bus.", icon: Shield },
                   { label: "First Aid Kit", val: "Oxygen cylinders and trauma-care kits on-board.", icon: HeartPulse }
                ].map((item, i) => (
-                  <div key={i} className="p-10 rounded-[2.5rem] bg-white/5 border border-white/10 hover:bg-white transition-all duration-500 group">
+                  <div key={i} className="p-10 rounded-2xl bg-white/5 border border-white/10 hover:bg-white transition-all duration-500 group">
                      <item.icon className="text-secondary mb-6 group-hover:scale-110 transition-transform" size={40} />
                      <h4 className="text-lg font-bold mb-3 group-hover:text-primary transition-colors">{item.label}</h4>
                      <p className="text-white/40 group-hover:text-black text-xs leading-relaxed">{item.val}</p>
@@ -171,10 +171,10 @@ const InfrastructureDetails: React.FC = () => {
       </section>
 
       {/* CTA */}
-      <section className="py-24 bg-white text-center">
+      <section className="py-14 md:py-16 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
-           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic">See it for <br /> <span className="text-secondary not-italic underline decoration-2 underline-offset-8">yourself.</span></h2>
-           <Link to="/contact" className="bg-primary text-white px-12 py-5 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-block">
+           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic">See it for <br /> <span className="text-secondary not-italic">yourself.</span></h2>
+           <Link to="/contact" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl inline-block">
               Book a Guided Tour
            </Link>
         </div>

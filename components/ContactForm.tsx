@@ -4,11 +4,9 @@ import MerittoIframeForm from './MerittoIframeForm';
 
 const ContactForm: React.FC<{ title?: string }> = ({ title = "Request Prospectus" }) => {
   return (
-    <div className="bg-primary p-3 pb-5 rounded-[2.5rem] shadow-xl">
-      <div className="bg-white rounded-[2rem] shadow-2xl p-8 md:p-10 min-h-[500px]">
-        <h3 className="text-2xl font-black text-primary mb-8">{title}</h3>
-        <MerittoIframeForm />
-      </div>
+    <div className="bg-white rounded-2xl shadow-md border border-gray-200 border-t-4 border-t-primary p-6 md:p-8 min-h-[480px]">
+      <h3 className="text-xl font-serif font-bold text-primary mb-6">{title}</h3>
+      <MerittoIframeForm />
     </div>
   );
 };

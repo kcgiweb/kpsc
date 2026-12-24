@@ -75,19 +75,19 @@ const Philosophy: React.FC = () => {
     <main className="bg-white">
       <SEO title="Philosophy" />
       {/* Cinematic Hero */}
-      <section className="relative h-[80vh] flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-[380px] md:min-h-[440px] py-14 md:py-16 pt-32 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
             src="/images/homeAcademics.JPG" 
-            className="w-full h-full object-cover scale-105 animate-[zoom_20s_infinite_alternate]" 
+            className="w-full h-full object-cover scale-105" 
             alt="Philosophy Hero" 
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-white"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
           <div className="reveal">
-            <h4 className="text-secondary font-black uppercase tracking-[0.5em] text-xs mb-8">Our Soul</h4>
-            <h1 className="text-white text-5xl md:text-8xl font-serif font-black mb-10 leading-tight">
+            <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-8">Our Soul</h4>
+            <h1 className="text-white text-3xl sm:text-4xl md:text-5xl font-serif font-black mb-10 leading-tight">
               Believe. <span className="text-secondary italic">Achieve.</span> <br /> Succeed.
             </h1>
             <div className="max-w-2xl mx-auto">
@@ -102,26 +102,25 @@ const Philosophy: React.FC = () => {
       </section>
 
       {/* The Core Purpose */}
-      <section className="py-24 relative overflow-hidden bg-white">
+      <section className="py-14 md:py-16 relative overflow-hidden bg-white">
         <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row gap-20 items-center">
+          <div className="flex flex-col lg:flex-row gap-10 lg:gap-12 items-center">
             <div className="lg:w-1/2 reveal">
               <div className="relative">
-                <div className="absolute -top-10 -left-10 w-40 h-40 bg-secondary/10 rounded-full blur-3xl"></div>
                 <img 
                   src="/images/homeAcademics.JPG" 
-                  className="rounded-[3rem] shadow-[0_50px_100px_-20px_rgba(0,0,0,0.15)] relative z-10 w-full" 
+                  className="rounded-2xl shadow-[0_50px_100px_-20px_rgba(0,0,0,0.15)] relative z-10 w-full" 
                   alt="Students Learning" 
                 />
-                <div className="absolute -bottom-8 -right-8 bg-primary p-8 rounded-[2rem] shadow-2xl z-20 hidden md:block">
+                <div className="absolute -bottom-8 -right-8 bg-primary p-8 rounded-xl shadow-lg z-20 hidden md:block">
                   <Sparkles className="text-secondary mb-3" size={32} />
-                  <h5 className="text-white font-black uppercase text-[10px] tracking-widest">Innovation Award</h5>
+                  <h5 className="text-white font-black uppercase text-xs tracking-widest">Innovation Award</h5>
                   <p className="text-white/70 text-xs mt-1">Leading in Creative Education</p>
                 </div>
               </div>
             </div>
             <div className="lg:w-1/2 reveal delay-200">
-              <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-xs mb-4">Our Vision</h4>
+              <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Our Vision</h4>
               <h2 className="text-4xl md:text-6xl font-serif font-bold text-primary mb-8 leading-tight">The Art of <br />Learning.</h2>
               <div className="space-y-6">
                 <p className="text-black text-lg leading-relaxed">
@@ -129,7 +128,7 @@ const Philosophy: React.FC = () => {
                 </p>
               </div>
               <div className="mt-12">
-                <Link to="/about/vision-mission" className="inline-flex items-center bg-primary text-white px-8 py-4 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary transition-all shadow-xl group">
+                <Link to="/about/vision-mission" className="inline-flex items-center bg-primary text-white px-8 py-4 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl group">
                   Explore Mission <Compass className="ml-3 group-hover:rotate-45 transition-transform" size={16} />
                 </Link>
               </div>
@@ -139,10 +138,10 @@ const Philosophy: React.FC = () => {
       </section>
 
       {/* The Pillars */}
-      <section className="py-24 bg-gray-50 overflow-hidden">
+      <section className="py-14 md:py-16 bg-gray-50 overflow-hidden">
         <div className="container mx-auto px-6">
           <div className="text-center max-w-3xl mx-auto mb-20 reveal">
-            <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-xs mb-4">Core Beliefs</h4>
+            <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Core Beliefs</h4>
             <h2 className="text-4xl md:text-5xl font-serif font-bold text-primary mb-6">Foundations of Success</h2>
             <p className="text-black">Our educational model stands on these pillars that ensure the complete development of our students.</p>
           </div>
@@ -150,7 +149,7 @@ const Philosophy: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {beliefs.map((item, i) => (
               <div key={i} className="reveal card-container" style={{ transitionDelay: `${i * 100}ms` }}>
-                <div className="bg-white rounded-[2.5rem] p-10 shadow-[0_30px_60px_-15px_rgba(0,0,0,0.05)] border border-gray-100 hover:-translate-y-4 transition-all duration-500 h-full group">
+                <div className="bg-white rounded-2xl p-10 shadow-[0_30px_60px_-15px_rgba(0,0,0,0.05)] border border-gray-100 hover:-translate-y-4 transition-all duration-500 h-full group">
                   <div className={`w-14 h-14 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform ${item.bg} ${item.accent}`}>
                     <item.icon size={28} />
                   </div>
@@ -164,14 +163,12 @@ const Philosophy: React.FC = () => {
       </section>
 
       {/* Philosophy in Action */}
-      <section className="py-24 bg-white">
+      <section className="py-14 md:py-16 bg-white">
         <div className="container mx-auto px-6">
-          <div className="bg-primary rounded-[4rem] p-12 lg:p-24 text-white relative overflow-hidden">
-            <div className="absolute top-0 right-0 w-96 h-96 bg-secondary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
-            
+          <div className="bg-primary rounded-2xl p-8 md:p-12 text-white relative overflow-hidden">
             <div className="flex flex-col lg:flex-row gap-16 items-center relative z-10">
               <div className="lg:w-2/3 reveal">
-                <h4 className="text-secondary font-black uppercase tracking-[0.4em] text-xs mb-4">Daily Impact</h4>
+                <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-4">Daily Impact</h4>
                 <h2 className="text-4xl md:text-6xl font-serif font-bold mb-8">Philosophy in <br /> Practice.</h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                   <div className="space-y-4">
@@ -191,12 +188,12 @@ const Philosophy: React.FC = () => {
                 </div>
               </div>
               <div className="lg:w-1/3 reveal delay-300">
-                <div className="bg-white/10 backdrop-blur-md p-10 rounded-[3rem] border border-white/20">
+                <div className="bg-white/10 backdrop-blur-md p-10 rounded-2xl border border-white/20">
                   <div className="flex flex-col items-center text-center">
                     <Users className="text-secondary mb-6" size={48} />
                     <h4 className="text-2xl font-serif font-bold mb-4">Join Our Community</h4>
                     <p className="text-white/60 text-sm mb-8">Be a part of an institution where your child's philosophy of life begins.</p>
-                    <Link to="/admissions/process" className="bg-white text-primary px-10 py-4 rounded-full font-black text-[10px] uppercase tracking-widest hover:bg-secondary hover:text-white transition-all shadow-2xl">
+                    <Link to="/admissions/process" className="bg-white text-primary px-10 py-4 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary hover:text-white transition-all shadow-lg">
                       Apply Now
                     </Link>
                   </div>
@@ -208,7 +205,7 @@ const Philosophy: React.FC = () => {
       </section>
 
       {/* Quote Banner */}
-      <section className="py-24 bg-white text-center">
+      <section className="py-14 md:py-16 bg-white text-center">
          <div className="container mx-auto px-6 reveal">
             <h2 className="text-3xl md:text-5xl font-serif italic text-primary max-w-4xl mx-auto leading-relaxed">
               "We don't just teach students how to count; we teach them what counts."
