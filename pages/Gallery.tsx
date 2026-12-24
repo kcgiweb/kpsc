@@ -1,15 +1,25 @@
 
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import SEO from '../components/SEO';
 import { 
   Search, Filter, ImageIcon, Camera, 
-  X, Maximize2, Play, ChevronRight, 
+  X, Maximize2, Play, ChevronLeft, ChevronRight, 
   Download, Share2, Heart, Award
 } from 'lucide-react';
 
 const Gallery: React.FC = () => {
   const [activeFilter, setActiveFilter] = useState('All');
   const [selectedMedia, setSelectedMedia] = useState<{ url: string; type?: 'image' | 'video'; title: string } | null>(null);
+  const filterScrollRef = useRef<HTMLDivElement>(null);
+
+  const scrollFilters = (direction: 'left' | 'right') => {
+    if (filterScrollRef.current) {
+      filterScrollRef.current.scrollBy({
+        left: direction === 'left' ? -260 : 260,
+        behavior: 'smooth',
+      });
+    }
+  };
 
   useEffect(() => {
     const observer = new IntersectionObserver((entries) => {
@@ -142,20 +152,38 @@ const Gallery: React.FC = () => {
       {/* Filter Bar */}
       <section className="sticky top-[72px] z-30 bg-white/80 backdrop-blur-md border-b border-gray-100 shadow-sm">
         <div className="container mx-auto px-6">
-          <div className="flex flex-wrap items-center justify-center py-4 gap-2">
-            {categories.map((cat, i) => (
-              <button type="button"
-                key={cat}
-                onClick={() => setActiveFilter(cat)}
-                className={`px-8 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap border ${
-                  activeFilter === cat 
-                    ? 'bg-secondary border-secondary text-white shadow-xl shadow-secondary/20' 
-                    : 'bg-white border-gray-200 text-black hover:border-secondary hover:text-secondary'
-                }`}
-              >
-                {cat}
-              </button>
-            ))}
+          <div className="relative flex items-center h-20 gap-2">
+            <button
+              type="button"
+              onClick={() => scrollFilters('left')}
+              aria-label="Scroll categories left"
+              className="shrink-0 w-9 h-9 rounded-full border border-gray-200 bg-white text-primary flex items-center justify-center hover:border-secondary hover:text-secondary transition-all shadow-sm"
+            >
+              <ChevronLeft size={16} />
+            </button>
+            <div ref={filterScrollRef} className="flex items-center overflow-x-auto no-scrollbar scroll-smooth gap-2 flex-1 py-2">
+              {categories.map((cat) => (
+                <button type="button"
+                  key={cat}
+                  onClick={() => setActiveFilter(cat)}
+                  className={`shrink-0 px-6 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all whitespace-nowrap border ${
+                    activeFilter === cat 
+                      ? 'bg-secondary border-secondary text-white shadow-xl shadow-secondary/20' 
+                      : 'bg-white border-gray-200 text-black hover:border-secondary hover:text-secondary'
+                  }`}
+                >
+                  {cat}
+                </button>
+              ))}
+            </div>
+            <button
+              type="button"
+              onClick={() => scrollFilters('right')}
+              aria-label="Scroll categories right"
+              className="shrink-0 w-9 h-9 rounded-full border border-gray-200 bg-white text-primary flex items-center justify-center hover:border-secondary hover:text-secondary transition-all shadow-sm"
+            >
+              <ChevronRight size={16} />
+            </button>
           </div>
         </div>
       </section>

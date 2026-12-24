@@ -16,6 +16,7 @@ import ContactForm from '../components/ContactForm';
 const Home: React.FC = () => {
   const alumniScrollRef = useRef<HTMLDivElement>(null);
   const feedbackScrollRef = useRef<HTMLDivElement>(null);
+  const galleryFilterScrollRef = useRef<HTMLDivElement>(null);
   const [isAlumniPaused, setIsAlumniPaused] = useState(false);
   const [isFeedbackPaused, setIsFeedbackPaused] = useState(false);
 
@@ -730,10 +731,28 @@ const Home: React.FC = () => {
         <div className="container mx-auto px-6 relative z-10">
           <div className="text-center mb-10">
             <h2 className="text-4xl md:text-6xl font-sans font-black text-primary mb-10">Explore <span className="text-secondary">KPS</span> Gallery</h2>
-            <div className="flex flex-wrap justify-center gap-2 mb-8">
-              {categories.map(cat => (
-                <button type="button" key={cat} onClick={() => setActiveFilter(cat)} className={`px-4 py-1.5 rounded-lg font-bold text-[10px] tracking-wide transition-all duration-300 border ${activeFilter === cat ? 'bg-white text-secondary border-secondary shadow-sm scale-105' : 'bg-white text-black border-black/20 hover:border-secondary/30 hover:text-secondary'}`}>{cat}</button>
-              ))}
+            <div className="relative flex items-center max-w-5xl mx-auto mb-8 gap-2">
+              <button
+                type="button"
+                onClick={() => galleryFilterScrollRef.current?.scrollBy({ left: -240, behavior: 'smooth' })}
+                aria-label="Scroll gallery categories left"
+                className="shrink-0 w-8 h-8 rounded-full border border-black/15 bg-white text-primary flex items-center justify-center hover:border-secondary hover:text-secondary transition-all shadow-sm"
+              >
+                <ChevronLeft size={14} />
+              </button>
+              <div ref={galleryFilterScrollRef} className="flex items-center overflow-x-auto no-scrollbar scroll-smooth gap-2 flex-1 py-1">
+                {categories.map(cat => (
+                  <button type="button" key={cat} onClick={() => setActiveFilter(cat)} className={`shrink-0 px-4 py-1.5 rounded-lg font-bold text-[10px] tracking-wide whitespace-nowrap transition-all duration-300 border ${activeFilter === cat ? 'bg-white text-secondary border-secondary shadow-sm scale-105' : 'bg-white text-black border-black/20 hover:border-secondary/30 hover:text-secondary'}`}>{cat}</button>
+                ))}
+              </div>
+              <button
+                type="button"
+                onClick={() => galleryFilterScrollRef.current?.scrollBy({ left: 240, behavior: 'smooth' })}
+                aria-label="Scroll gallery categories right"
+                className="shrink-0 w-8 h-8 rounded-full border border-black/15 bg-white text-primary flex items-center justify-center hover:border-secondary hover:text-secondary transition-all shadow-sm"
+              >
+                <ChevronRight size={14} />
+              </button>
             </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
