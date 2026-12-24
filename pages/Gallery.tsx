@@ -25,9 +25,26 @@ const Gallery: React.FC = () => {
     return () => observer.disconnect();
   }, [activeFilter]);
 
-  const categories = ['All', 'National Mathematics Day 2026', 'Campus', 'Sports', 'Academic', 'Events', 'Arts', 'Awards'];
+  const categories = [
+    'All',
+    'National Mathematics Day 2026',
+    'Aarohan 2026',
+    'Karnataka Rajyotsava',
+    "Children's Day",
+    "Teachers' Day",
+    'Independence Day',
+    'Investiture Ceremony',
+    'Yoga Day',
+    'School Trip',
+    'Campus',
+    'Sports',
+    'Academic',
+    'Events',
+    'Arts',
+    'Awards',
+  ];
 
-  const galleryItems: Array<{ id: number; category: string; title: string; url: string; type?: 'image' | 'video' }> = [
+  const galleryItems: Array<{ id: number; category: string; tags?: string[]; title: string; url: string; type?: 'image' | 'video' }> = [
     { id: 201, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM.jpeg' },
     { id: 202, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Activity Showcase', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM (1).jpeg' },
     { id: 203, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Student Models', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM (2).jpeg' },
@@ -38,18 +55,18 @@ const Gallery: React.FC = () => {
     { id: 208, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Video Highlight 2', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Video 2026-12-22 at 12.37.23 PM.mp4', type: 'video' },
     { id: 209, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Video Highlight 3', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Video 2026-12-22 at 12.37.23 PM (1).mp4', type: 'video' },
     { id: 210, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Video Highlight 4', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Video 2026-12-22 at 12.37.23 PM (2).mp4', type: 'video' },
-    { id: 301, category: 'Sports', title: 'AAROHAN 2026: Sports Day', url: '/images/instagram/aarohan-sports-day-2026.jpg' },
-    { id: 302, category: 'Sports', title: 'International Yoga Day', url: '/images/instagram/international-yoga-day.jpg' },
-    { id: 303, category: 'Awards', title: 'Inter-School Sports Trophy Victory', url: '/images/instagram/sports-trophy-victory.jpg' },
-    { id: 304, category: 'Awards', title: 'Investiture Ceremony 2026-27', url: '/images/instagram/investiture-ceremony-2026.jpg' },
+    { id: 301, category: 'Aarohan 2026', tags: ['Sports', 'Events'], title: 'AAROHAN 2026: Sports Day', url: '/images/instagram/aarohan-sports-day-2026.jpg' },
+    { id: 302, category: 'Yoga Day', tags: ['Sports', 'Events'], title: 'International Yoga Day', url: '/images/instagram/international-yoga-day.jpg' },
+    { id: 303, category: 'Awards', tags: ['Sports'], title: 'Inter-School Sports Trophy Victory', url: '/images/instagram/sports-trophy-victory.jpg' },
+    { id: 304, category: 'Investiture Ceremony', tags: ['Awards', 'Events'], title: 'Investiture Ceremony 2026-27', url: '/images/instagram/investiture-ceremony-2026.jpg' },
     { id: 305, category: 'Arts', title: 'Cultural & Costume Showcase', url: '/images/instagram/cultural-costume-showcase.jpg' },
-    { id: 306, category: 'Events', title: 'Karnataka Rajyotsava Celebration', url: '/images/instagram/karnataka-rajyotsava-2026.jpg' },
-    { id: 307, category: 'Events', title: 'School Trip: Malpe Beach & Nature Paradise', url: '/images/instagram/school-trip-malpe-2026.jpg' },
-    { id: 308, category: 'Events', title: "Children's Day Celebration", url: '/images/instagram/childrens-day-2026.jpg' },
-    { id: 309, category: 'Arts', title: 'Halloween Creative Costumes', url: '/images/instagram/halloween-celebration-2026.jpg' },
+    { id: 306, category: 'Karnataka Rajyotsava', tags: ['Events', 'Arts'], title: 'Karnataka Rajyotsava Celebration', url: '/images/instagram/karnataka-rajyotsava-2026.jpg' },
+    { id: 307, category: 'School Trip', tags: ['Events', 'Academic'], title: 'School Trip: Malpe Beach & Nature Paradise', url: '/images/instagram/school-trip-malpe-2026.jpg' },
+    { id: 308, category: "Children's Day", tags: ['Events'], title: "Children's Day Celebration", url: '/images/instagram/childrens-day-2026.jpg' },
+    { id: 309, category: 'Arts', tags: ['Events'], title: 'Halloween Creative Costumes', url: '/images/instagram/halloween-celebration-2026.jpg' },
     { id: 310, category: 'Events', title: 'Stage & Dais Celebration', url: '/images/instagram/dais-event-oct-2026.jpg' },
-    { id: 311, category: 'Events', title: "Teachers' Day Celebration", url: '/images/instagram/teachers-day-2026.jpg' },
-    { id: 312, category: 'Events', title: 'Independence Day Celebration', url: '/images/instagram/independence-day-2026.jpg' },
+    { id: 311, category: "Teachers' Day", tags: ['Events'], title: "Teachers' Day Celebration", url: '/images/instagram/teachers-day-2026.jpg' },
+    { id: 312, category: 'Independence Day', tags: ['Events'], title: 'Independence Day Celebration', url: '/images/instagram/independence-day-2026.jpg' },
     { id: 313, category: 'Events', title: "Father's Day Celebration", url: '/images/instagram/fathers-day-2026.jpg' },
     { id: 314, category: 'Campus', title: 'Student Life & Campus', url: '/images/instagram/student-life-campus-2026.jpg' },
     { id: 315, category: 'Campus', title: 'Campus Activities', url: '/images/instagram/campus-activity-sep-2026.jpg' },
@@ -96,7 +113,7 @@ const Gallery: React.FC = () => {
 
   const filteredItems = activeFilter === 'All' 
     ? galleryItems 
-    : galleryItems.filter(item => item.category === activeFilter);
+    : galleryItems.filter(item => item.category === activeFilter || item.tags?.includes(activeFilter));
 
   return (
     <main className="bg-[#fcfcfc] min-h-screen">
@@ -125,7 +142,7 @@ const Gallery: React.FC = () => {
       {/* Filter Bar */}
       <section className="sticky top-[72px] z-30 bg-white/80 backdrop-blur-md border-b border-gray-100 shadow-sm">
         <div className="container mx-auto px-6">
-          <div className="flex items-center justify-center h-20 overflow-x-auto no-scrollbar gap-2">
+          <div className="flex flex-wrap items-center justify-center py-4 gap-2">
             {categories.map((cat, i) => (
               <button type="button"
                 key={cat}

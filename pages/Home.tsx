@@ -19,23 +19,40 @@ const Home: React.FC = () => {
   const [isAlumniPaused, setIsAlumniPaused] = useState(false);
   const [isFeedbackPaused, setIsFeedbackPaused] = useState(false);
 
-  const categories = ['All', 'National Mathematics Day 2026', 'Campus', 'Events', 'Sports', 'Academic'];
+  const categories = [
+    'All',
+    'National Mathematics Day 2026',
+    'Aarohan 2026',
+    'Karnataka Rajyotsava',
+    "Children's Day",
+    "Teachers' Day",
+    'Independence Day',
+    'Investiture Ceremony',
+    'Yoga Day',
+    'Campus',
+    'Events',
+    'Sports',
+    'Academic',
+  ];
   const [activeFilter, setActiveFilter] = useState('All');
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
 
   const bgPatternUrl = "/images/bgPatternUrl.png";
 
-  const galleryItems = [
+  const galleryItems: Array<{ id: number; category: string; tags?: string[]; title: string; url: string }> = [
     { id: 10, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM.jpeg' },
     { id: 11, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Activity Showcase', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM (1).jpeg' },
     { id: 12, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Student Models', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM (2).jpeg' },
     { id: 13, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Presentations', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM.jpeg' },
     { id: 14, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Math Exhibition', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM (1).jpeg' },
     { id: 15, category: 'National Mathematics Day 2026', title: 'National Mathematics Day 2026: Celebrations', url: '/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.23 PM (2).jpeg' },
-    { id: 16, category: 'Sports', title: 'AAROHAN 2026: Sports Day', url: '/images/instagram/aarohan-sports-day-2026.jpg' },
-    { id: 17, category: 'Sports', title: 'International Yoga Day', url: '/images/instagram/international-yoga-day.jpg' },
-    { id: 18, category: 'Events', title: 'Karnataka Rajyotsava Celebration', url: '/images/instagram/karnataka-rajyotsava-2026.jpg' },
-    { id: 19, category: 'Events', title: "Children's Day Celebration", url: '/images/instagram/childrens-day-2026.jpg' },
+    { id: 16, category: 'Aarohan 2026', tags: ['Sports', 'Events'], title: 'AAROHAN 2026: Sports Day', url: '/images/instagram/aarohan-sports-day-2026.jpg' },
+    { id: 17, category: 'Yoga Day', tags: ['Sports', 'Events'], title: 'International Yoga Day', url: '/images/instagram/international-yoga-day.jpg' },
+    { id: 18, category: 'Karnataka Rajyotsava', tags: ['Events'], title: 'Karnataka Rajyotsava Celebration', url: '/images/instagram/karnataka-rajyotsava-2026.jpg' },
+    { id: 19, category: "Children's Day", tags: ['Events'], title: "Children's Day Celebration", url: '/images/instagram/childrens-day-2026.jpg' },
+    { id: 22, category: "Teachers' Day", tags: ['Events'], title: "Teachers' Day Celebration", url: '/images/instagram/teachers-day-2026.jpg' },
+    { id: 23, category: 'Independence Day', tags: ['Events'], title: 'Independence Day Celebration', url: '/images/instagram/independence-day-2026.jpg' },
+    { id: 24, category: 'Investiture Ceremony', tags: ['Events'], title: 'Investiture Ceremony 2026-27', url: '/images/instagram/investiture-ceremony-2026.jpg' },
     { id: 20, category: 'Campus', title: 'Student Life & Campus', url: '/images/instagram/student-life-campus-2026.jpg' },
     { id: 21, category: 'Academic', title: 'Academic & Learning Highlight', url: '/images/instagram/academic-highlight-jul-2026.jpg' },
     { id: 1, category: 'Academic', title: 'Classroom Learning', url: '/images/homeAcademics.JPG' },
@@ -57,7 +74,7 @@ const Home: React.FC = () => {
 
   const filteredItems = activeFilter === 'All'
     ? galleryItems
-    : galleryItems.filter(item => item.category === activeFilter);
+    : galleryItems.filter(item => item.category === activeFilter || item.tags?.includes(activeFilter));
 
   const scroll = (ref: React.RefObject<HTMLDivElement | null>, direction: 'left' | 'right') => {
     if (ref.current) {
