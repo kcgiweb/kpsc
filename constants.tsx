@@ -2,6 +2,8 @@
 import React from 'react';
 import { NavItem } from './types';
 
+export const ADMISSION_YEAR = '2027–2028';
+
 export const COLORS = {
   primary: '#6A0030',
   secondary: '#F7961E',

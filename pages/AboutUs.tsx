@@ -8,6 +8,7 @@ import {
   ChevronRight, Landmark, Zap
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { ADMISSION_YEAR } from '../constants';
 
 const AboutUs: React.FC = () => {
   useEffect(() => {
@@ -191,7 +192,7 @@ const AboutUs: React.FC = () => {
            <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Be part of our <span className="text-secondary not-italic">continuing legacy.</span></h2>
            <div className="flex flex-wrap justify-center gap-6">
               <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
-                 Admissions 2026-27
+                 Admissions {ADMISSION_YEAR}
               </Link>
               <Link to="/about/why-kps" className="bg-white border-2 border-primary text-primary px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
                  Why KPS?

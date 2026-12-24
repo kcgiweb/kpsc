@@ -3,6 +3,7 @@ import React, { useEffect } from 'react';
 import SEO from '../components/SEO';
 import { ShieldCheck, Target, Zap, Globe, Heart, Award, CheckCircle, ArrowRight, Quote, Sparkles, Trophy, Microscope } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { ADMISSION_YEAR } from '../constants';
 
 const WhyKps: React.FC = () => {
   useEffect(() => {
@@ -201,7 +202,7 @@ const WhyKps: React.FC = () => {
            <div className="bg-primary rounded-2xl p-8 md:p-12 text-center text-white relative overflow-hidden">
               <h2 className="text-4xl md:text-6xl font-serif font-bold mb-8 italic">Ready to make the <span className="text-secondary not-italic">choice?</span></h2>
               <p className="text-white/60 text-lg max-w-2xl mx-auto mb-12">
-                Join a community that values your child's future as much as you do. Admissions for the Academic Year 2026-27 are open.
+                Join a community that values your child's future as much as you do. Admissions for the Academic Year {ADMISSION_YEAR} are open.
               </p>
               <div className="flex flex-col sm:flex-row justify-center gap-6">
                  <Link to="/admissions/process" className="bg-secondary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-lg flex items-center justify-center group">

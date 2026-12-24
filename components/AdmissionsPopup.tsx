@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { X } from 'lucide-react';
 import { usePopup } from '../context/PopupContext';
+import { ADMISSION_YEAR } from '../constants';
 import MerittoIframeForm from './MerittoIframeForm';
 
 const AdmissionsPopup: React.FC = () => {
@@ -39,9 +40,9 @@ const AdmissionsPopup: React.FC = () => {
           {/* Content Side */}
           <div className="w-full p-6 md:p-8">
             <div className="text-center mb-4">
-              <span className="bg-secondary/10 text-secondary px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider mb-3 inline-block">Admissions Open 2026-27</span>
-              <h2 className="text-2xl font-serif font-bold text-primary mb-1">Join Our Legacy</h2>
-              <p className="text-gray-600 text-sm">Fill out the form below to enquire about admissions.</p>
+              <span className="bg-secondary/10 text-secondary px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wider mb-3 inline-block">Admissions Open {ADMISSION_YEAR}</span>
+              <h2 className="text-2xl font-serif font-bold text-primary mb-1">Admission Enquiry {ADMISSION_YEAR}</h2>
+              <p className="text-gray-600 text-sm">Enquire Now – {ADMISSION_YEAR} to connect with our admissions team.</p>
             </div>
 
             <div className="mt-4 min-h-[400px]">

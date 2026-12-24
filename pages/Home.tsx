@@ -12,6 +12,7 @@ import {
   Sparkles
 } from 'lucide-react';
 import ContactForm from '../components/ContactForm';
+import { ADMISSION_YEAR } from '../constants';
 
 const Home: React.FC = () => {
   const alumniScrollRef = useRef<HTMLDivElement>(null);
@@ -320,7 +321,7 @@ const Home: React.FC = () => {
         <div className="animate-marquee flex items-center space-x-16 w-max px-8" style={{ animationDuration: '35s' }}>
           {[1, 2, 3, 4].map(i => (
             <span key={i} className="text-xs font-bold uppercase tracking-wider whitespace-nowrap text-black">
-              Admissions open for Academic Year 2026-27. Visit campus for details. • Awarded "Best Infrastructure" by Education World 2023. • Pre-Nursery to Class 10 CBSE Curriculum · Hegde Nagar, Yelahanka.
+              Admissions open for Academic Year {ADMISSION_YEAR}. Visit campus for details. • Awarded "Best Infrastructure" by Education World 2023. • Pre-Nursery to Class 10 CBSE Curriculum · Hegde Nagar, Yelahanka.
             </span>
           ))}
         </div>
@@ -774,7 +775,7 @@ const Home: React.FC = () => {
           <div className="flex flex-col lg:flex-row gap-10 items-start">
             <div className="lg:w-1/2">
               <p className="text-secondary font-bold uppercase tracking-widest text-xs mb-3">Contact Us</p>
-              <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-6 leading-tight">Start Your Child's <br /><span className="text-secondary">Excellence</span> Journey</h2>
+              <h2 className="text-3xl md:text-4xl font-serif font-bold text-primary mb-6 leading-tight">Start Your Journey with <br /><span className="text-secondary">{ADMISSION_YEAR}</span> Admissions</h2>
               <div className="space-y-5">
                 <div className="flex items-start space-x-4 group">
                   <div className="w-10 h-10 rounded-lg bg-gray-50 border border-gray-200 flex items-center justify-center text-primary shrink-0 group-hover:bg-secondary group-hover:text-white group-hover:border-secondary transition-colors"><MapPin size={18} /></div>
@@ -795,7 +796,7 @@ const Home: React.FC = () => {
             </div>
             <div className="lg:w-1/2 w-full">
               <div className="max-w-lg lg:ml-auto">
-                <ContactForm title="Quick Enquiry" />
+                <ContactForm title={`Admission Enquiry ${ADMISSION_YEAR}`} />
               </div>
             </div>
           </div>

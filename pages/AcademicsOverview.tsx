@@ -3,6 +3,7 @@ import React, { useEffect } from 'react';
 import SEO from '../components/SEO';
 import { BookOpen, Target, Sparkles, Brain, Microscope, Globe, Music, Laptop, GraduationCap, ChevronRight, ArrowRight, Lightbulb } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { ADMISSION_YEAR } from '../constants';
 
 const AcademicsOverview: React.FC = () => {
   useEffect(() => {
@@ -212,10 +213,10 @@ const AcademicsOverview: React.FC = () => {
       <section className="py-14 md:py-16 bg-white text-center">
         <div className="container mx-auto px-6 reveal">
           <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 leading-tight italic">Nurturing curiosity into <br /> <span className="text-secondary not-italic">excellence.</span></h2>
-          <p className="text-black max-w-xl mx-auto mb-12">Admissions for the 2026-27 academic year are currently open for all grades. Secure your child's seat in an ecosystem of growth.</p>
+          <p className="text-black max-w-xl mx-auto mb-12">Admissions for the Academic Year {ADMISSION_YEAR} are currently open for all grades. Secure your child's seat in an ecosystem of growth.</p>
           <div className="flex justify-center gap-6">
             <Link to="/admissions/process" className="bg-primary text-white px-10 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
-               Apply Now
+               Apply Now – {ADMISSION_YEAR}
             </Link>
             <Link to="/about/why-kps" className="bg-gray-100 text-primary px-10 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all">
                Why Choose KPS?

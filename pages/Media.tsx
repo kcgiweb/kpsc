@@ -7,6 +7,7 @@ import {
   Tv, Radio, Camera, Bookmark
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { ADMISSION_YEAR } from '../constants';
 
 const Media: React.FC = () => {
   useEffect(() => {
@@ -262,7 +263,7 @@ const Media: React.FC = () => {
            <h2 className="text-3xl md:text-5xl font-serif font-bold text-primary mb-8 italic leading-tight">Be part of the <br /> <span className="text-secondary not-italic">continuing story.</span></h2>
            <div className="flex flex-wrap justify-center gap-6">
               <Link to="/admissions/process" className="bg-primary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-secondary transition-all shadow-xl">
-                 Admissions 2026-27
+                 Admissions {ADMISSION_YEAR}
               </Link>
               <Link to="/media/news" className="bg-gray-100 text-primary px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-gray-200 transition-all">
                  Recent News

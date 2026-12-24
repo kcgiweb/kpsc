@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, ChevronDown, Search, Phone, Mail, Facebook, Instagram, Twitter, Linkedin, Youtube } from 'lucide-react';
-import { NAVIGATION } from '../constants';
+import { NAVIGATION, ADMISSION_YEAR } from '../constants';
 import { usePopup } from '../context/PopupContext';
 
 const Header: React.FC = () => {
@@ -147,7 +147,7 @@ const Header: React.FC = () => {
             onClick={() => setIsOpen(false)}
             className="mt-6 w-full bg-secondary text-white text-center py-4 rounded-xl font-black text-sm uppercase tracking-[0.2em] shadow-xl hover:bg-primary transition-colors inline-block"
           >
-            Admissions Open 26-27
+            Admissions Open {ADMISSION_YEAR}
           </a>
         </div>
       </div>

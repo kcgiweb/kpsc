@@ -4,6 +4,7 @@ import { Helmet } from 'react-helmet-async';
 import SEO from '../components/SEO';
 import { Quote, Sparkles, GraduationCap, Globe, Heart, ShieldCheck, ChevronRight, Mail, Phone, BookOpen } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { ADMISSION_YEAR } from '../constants';
 
 const PrincipalsMessage: React.FC = () => {
    useEffect(() => {
@@ -183,7 +184,7 @@ const PrincipalsMessage: React.FC = () => {
                      </p>
                      <div className="flex flex-col sm:flex-row justify-center gap-6 relative z-10">
                         <Link to="/admissions/process" className="bg-secondary text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-xl">
-                           Admissions Open
+                           Admissions Open {ADMISSION_YEAR}
                         </Link>
                         <Link to="/about/us" className="bg-white/10 backdrop-blur-md border border-white/30 text-white px-12 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-white/20 transition-all">
                            Learn More

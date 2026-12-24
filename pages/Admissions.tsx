@@ -10,6 +10,7 @@ import {
 import { Link } from 'react-router-dom';
 import ContactForm from '../components/ContactForm';
 import { usePopup } from '../context/PopupContext';
+import { ADMISSION_YEAR } from '../constants';
 
 const Admissions: React.FC = () => {
   const { openPopup } = usePopup();
@@ -78,7 +79,7 @@ const Admissions: React.FC = () => {
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/40 to-primary"></div>
         </div>
         <div className="container mx-auto px-6 relative z-10 text-center">
-          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Admissions 2026-27</h4>
+          <h4 className="text-secondary font-black uppercase tracking-widest text-xs mb-6 reveal">Admissions Open {ADMISSION_YEAR}</h4>
           <h1 className="text-white text-4xl sm:text-5xl md:text-6xl font-serif font-black mb-8 leading-tight reveal delay-100 italic">
             Begin Your <span className="text-secondary not-italic">Legacy.</span>
           </h1>
@@ -87,10 +88,10 @@ const Admissions: React.FC = () => {
           </p>
           <div className="mt-12 flex justify-center gap-6 reveal delay-300">
              <button type="button" onClick={openPopup} className="bg-secondary text-white px-10 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-white hover:text-primary transition-all shadow-lg">
-                Apply Now
+                Apply Now – {ADMISSION_YEAR}
              </button>
              <button type="button" onClick={() => document.getElementById('inquiry')?.scrollIntoView({ behavior: 'smooth' })} className="bg-white/10 backdrop-blur-md border border-white/20 text-white px-10 py-5 rounded-full font-black text-xs uppercase tracking-widest hover:bg-white/20 transition-all">
-                Quick Enquiry
+                Enquire Now – {ADMISSION_YEAR}
              </button>
           </div>
         </div>
@@ -201,10 +202,10 @@ const Admissions: React.FC = () => {
                     <h3 className="text-3xl font-serif font-bold mb-8 italic">Key Dates</h3>
                     <div className="space-y-6">
                        {[
-                         { event: "Application Start", date: "Nov 01, 2023" },
-                         { event: "Interaction Phase", date: "Jan - Mar 2024" },
+                         { event: "Application Start", date: "Nov 01, 2026" },
+                         { event: "Interaction Phase", date: "Jan - Mar 2027" },
                          { event: "Offer Issuance", date: "Within 7 Days of Interaction" },
-                         { event: "Academic Start", date: "June 05, 2024" }
+                         { event: "Academic Start", date: "June 2027" }
                        ].map((item, idx) => (
                          <div key={idx} className="flex justify-between items-center py-4 border-b border-gray-100 last:border-0">
                             <span className="font-bold text-sm uppercase tracking-wider">{item.event}</span>
@@ -251,7 +252,7 @@ const Admissions: React.FC = () => {
               </div>
               <div className="lg:w-1/2 reveal delay-400">
                  <div className="sticky top-32">
-                    <ContactForm title="Admissions Enquiry" />
+                    <ContactForm title={`Admission Enquiry ${ADMISSION_YEAR}`} />
                  </div>
               </div>
            </div>

@@ -159,7 +159,7 @@ const Process: React.FC = () => {
               <div className="mt-8 p-6 bg-blue-50 rounded-2xl border border-blue-100 flex items-start gap-4">
                 <Info className="text-blue-500 shrink-0" size={20} />
                 <p className="text-blue-700 text-xs font-medium leading-relaxed italic">
-                  * For Grades 2 to 12, admission is based on the availability of seats and performance in the previous academic year.
+                  * For Grades 2 to 10, admission is based on the availability of seats and performance in the previous academic year.
                 </p>
               </div>
             </div>

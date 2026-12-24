@@ -7,7 +7,7 @@ type Meta = { title: string; description: string };
 const M: Record<string, Meta> = {
   '/': {
     title: 'CBSE School in Yelahanka, Bengaluru | Karnataka Public School',
-    description: 'Karnataka Public School is a co-ed CBSE school in Chokkanahalli, Hegde Nagar, Yelahanka. Pre-Nursery to Class 10 since 2005. Admissions open.',
+    description: 'Karnataka Public School is a co-ed CBSE school in Chokkanahalli, Hegde Nagar, Yelahanka. Pre-Nursery to Class 10 since 2005. Admissions open for 2027–2028.',
   },
   '/about': {
     title: 'About Karnataka Public School, Yelahanka | Since 2005',
@@ -126,12 +126,12 @@ const M: Record<string, Meta> = {
     description: 'Latest news, events and announcements from Karnataka Public School, Hegde Nagar, Bengaluru.',
   },
   '/admissions': {
-    title: 'Admissions 2026-27 | CBSE School in Yelahanka | KPS',
-    description: 'Admissions open at Karnataka Public School, Yelahanka for Pre-Nursery to Class 10. See the process, FAQs and apply online.',
+    title: 'Admissions 2027–2028 | CBSE School in Yelahanka | KPS',
+    description: 'Admissions open for 2027–2028 at Karnataka Public School, Yelahanka for Pre-Nursery to Class 10. See the process, FAQs and apply online.',
   },
   '/admissions/process': {
-    title: 'Admission Process | Karnataka Public School',
-    description: 'Step-by-step admission process, eligibility and documents for Karnataka Public School, CBSE school in Bengaluru.',
+    title: 'Admission Process 2027–2028 | Karnataka Public School',
+    description: 'Step-by-step admission process, eligibility and documents for Academic Year 2027–2028 at Karnataka Public School, Bengaluru.',
   },
   '/admissions/faqs': {
     title: 'Admission FAQs | Karnataka Public School, Yelahanka',
