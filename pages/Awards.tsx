@@ -202,18 +202,24 @@ const Awards: React.FC = () => {
                 </div>
               </div>
 
-              <div className="grid grid-cols-2 gap-4 h-full">
-                <div className="relative rounded-3xl overflow-hidden shadow-lg aspect-video md:aspect-square">
-                  <img src="/images/awards_winners/1.JPG" alt="Award 1" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 h-full">
+                <div className="relative rounded-2xl overflow-hidden shadow-md aspect-square">
+                  <img src="/images/awards_winners/1.JPG" alt="Operations Star Award Ceremony" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
-                <div className="relative rounded-3xl overflow-hidden shadow-lg aspect-video md:aspect-square">
-                  <img src="/images/awards_winners/2.JPG" alt="Award 2" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <div className="relative rounded-2xl overflow-hidden shadow-md aspect-square">
+                  <img src="/images/awards_winners/2.JPG" alt="Educator Award Audience" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
-                <div className="relative rounded-3xl overflow-hidden shadow-lg aspect-video md:aspect-square">
-                  <img src="/images/awards_winners/3.JPG" alt="Award 3" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <div className="relative rounded-2xl overflow-hidden shadow-md aspect-square">
+                  <img src="/images/awards_winners/3.JPG" alt="Champion Scholastic Educator Award" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
-                <div className="relative rounded-3xl overflow-hidden shadow-lg aspect-video md:aspect-square">
-                  <img src="/images/awards_winners/4.JPG" alt="Award 4" className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+                <div className="relative rounded-2xl overflow-hidden shadow-md aspect-square">
+                  <img src="/images/awards_winners/4.JPG" alt="Award Winners on Stage" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="relative rounded-2xl overflow-hidden shadow-md aspect-square">
+                  <img src="/images/instagram/dais-event-oct-2026.jpg" alt="Edu India Expo 2026 Award Presentation" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
+                </div>
+                <div className="relative rounded-2xl overflow-hidden shadow-md aspect-square">
+                  <img src="/images/instagram/campus-activity-sep-2026.jpg" alt="All-India Bhavan's Science Exhibition Award" className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
                 </div>
               </div>
             </div>
@@ -298,7 +304,7 @@ const Awards: React.FC = () => {
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
              {[
-               { name: "CBSE Affiliated", desc: "Since 1998", icon: ShieldCheck },
+               { name: "CBSE Affiliated", desc: "Since 2005", icon: ShieldCheck },
                { name: "ISO 9001:2015", desc: "Quality Systems", icon: Landmark },
                { name: "NCERT Framework", desc: "Pedagogical Standard", icon: Sparkles },
                { name: "Eco-Friendly", desc: "IGBC Platinum", icon: Globe }
