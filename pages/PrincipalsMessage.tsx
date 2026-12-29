@@ -43,7 +43,7 @@ const PrincipalsMessage: React.FC = () => {
                      "name": "Karnataka Public School",
                      "url": "https://www.kpscbse.edu.in/"
                   },
-                  "email": "principal@kpscbse.edu.in",
+                  "email": "radhavk96@gmail.com",
                   "telephone": "+91-9986370148",
                   "image": "https://www.kpscbse.edu.in/images/principal.jpeg"
                })}
@@ -96,7 +96,7 @@ const PrincipalsMessage: React.FC = () => {
                            <div className="space-y-4">
                               <div className="flex items-center space-x-3 text-black hover:text-primary transition-colors cursor-pointer">
                                  <Mail size={16} />
-                                 <span className="text-xs font-bold">principal@kpscbse.edu.in</span>
+                                 <span className="text-xs font-bold">radhavk96@gmail.com</span>
                               </div>
                               <div className="flex items-center space-x-3 text-black hover:text-primary transition-colors cursor-pointer">
                                  <Phone size={16} />
