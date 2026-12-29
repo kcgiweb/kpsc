@@ -20,12 +20,12 @@ const Campus: React.FC = () => {
   }, []);
 
   const landmarks = [
-    { title: "The Knowledge Pavilion", desc: "A 10,000 sq.ft state-of-the-art library and digital archive.", category: "Intellectual", img: "/images/homeGallery1.jpg" },
-    { title: "Olympic Aqua Center", desc: "Indoor heated swimming pool with professional coaching.", category: "Sports", img: "/images/homeGallery1.jpg" },
-    { title: "The Innovation Wing", desc: "Robotics hubs and NABL certified science research labs.", category: "Innovation", img: "/images/homeGallery1.jpg" },
-    { title: "The Grand Amphitheater", desc: "Open-air theater for cultural festivals and school assemblies.", category: "Culture", img: "/images/homeGallery1.jpg" },
-    { title: "Green Valley Plaza", desc: "Sustainable gardens and organic farming learning zones.", category: "Wellness", img: "/images/homeGallery1.jpg" },
-    { title: "Digital Class Studios", desc: "Interactive smart learning spaces with 4K panel integration.", category: "Academia", img: "/images/homeGallery1.jpg" }
+    { title: "The Knowledge Pavilion", desc: "A 10,000 sq.ft state-of-the-art library and digital archive.", category: "Intellectual", img: "/images/homeAcademics.JPG" },
+    { title: "Sports & Athletics Arena", desc: "Dedicated outdoor courts and fields with professional coaching.", category: "Sports", img: "/images/Inter-School Sports Competition.JPG" },
+    { title: "The Innovation Wing", desc: "Robotics hubs and well-equipped science research labs.", category: "Innovation", img: "/images/instagram/campus-activity-sep-2026.jpg" },
+    { title: "The Grand Amphitheater", desc: "Open-air stage for cultural festivals and school assemblies.", category: "Culture", img: "/images/instagram/school-highlight-sep-2026.jpg" },
+    { title: "Green Courtyard Plaza", desc: "Sustainable open spaces designed for student wellness and growth.", category: "Wellness", img: "/images/home-about-pic.JPG" },
+    { title: "Digital Class Studios", desc: "Interactive smart learning spaces for modern CBSE education.", category: "Academia", img: "/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM.jpeg" }
   ];
 
   return (
@@ -35,9 +35,9 @@ const Campus: React.FC = () => {
       <section className="relative h-[85vh] flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0">
           <img 
-            src="/images/homeGallery1.jpg" 
+            src="/images/instagram/academic-highlight-jul-2026.jpg" 
             className="w-full h-full object-cover" 
-            alt="Main Campus Aerial View" 
+            alt="Karnataka Public School Campus" 
           />
           <div className="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
           <div className="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-primary/20"></div>
@@ -137,7 +137,7 @@ const Campus: React.FC = () => {
            <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-12">
               <div className="lg:w-1/2 reveal">
                  <div className="relative rounded-2xl overflow-hidden shadow-lg">
-                    <img src="/images/homeGallery1.jpg" className="w-full h-[500px] object-cover grayscale" alt="Campus Security" />
+                    <img src="/images/homeGallery.jpg" className="w-full h-[500px] object-cover" alt="Campus Security" />
                     <div className="absolute inset-0 bg-primary/20 mix-blend-overlay"></div>
                     <div className="absolute top-10 left-10">
                        <ShieldCheck className="text-secondary" size={64} />
