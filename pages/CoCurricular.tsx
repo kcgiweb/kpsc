@@ -123,7 +123,7 @@ const CoCurricular: React.FC = () => {
                <div className="relative p-8">
                   <div className="absolute inset-0 bg-primary/5 rounded-2xl rotate-3 border border-primary/10"></div>
                   <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary">
-                     <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Student Painting" />
+                     <img src="/images/instagram/school-highlight-sep-2026.jpg" className="w-full h-full object-cover" alt="Cultural and Artistic Celebration at KPS" />
                      <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
                      <div className="absolute bottom-10 left-10 text-white">
                         <Palette className="text-secondary mb-4" size={40} />
