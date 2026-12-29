@@ -115,7 +115,7 @@ const Kit: React.FC = () => {
               <div className="relative p-8">
                  <div className="absolute inset-0 bg-primary/5 rounded-2xl rotate-2"></div>
                  <div className="relative rounded-2xl overflow-hidden shadow-lg">
-                    <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Student Kit Bag" />
+                    <img src="/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM (2).jpeg" className="w-full h-full object-cover" alt="KPS Students Learning Activity" />
                  </div>
               </div>
             </div>
