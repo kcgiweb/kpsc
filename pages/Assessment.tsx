@@ -211,7 +211,7 @@ const Assessment: React.FC = () => {
             </div>
             <div className="lg:w-1/2 reveal delay-400">
                <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary">
-                  <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Parent Teacher Interaction" />
+                  <img src="/images/India is celebrating National Mathematics Day 2026/WhatsApp Image 2026-12-22 at 12.37.21 PM.jpeg" className="w-full h-full object-cover" alt="Teachers and Students Celebrating Academic Progress" />
                </div>
             </div>
           </div>
