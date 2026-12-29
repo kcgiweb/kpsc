@@ -123,7 +123,7 @@ const Sports: React.FC = () => {
                <div className="relative p-8">
                   <div className="absolute inset-0 bg-primary/5 rounded-2xl rotate-3 border border-primary/10"></div>
                   <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary">
-                     <img src="/images/homeGallery1.jpg" className="w-full h-full object-cover" alt="Football Match" />
+                     <img src="/images/Inter-School Sports Competition.JPG" className="w-full h-full object-cover" alt="Inter-School Sports Competition" />
                      <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
                      <div className="absolute bottom-10 left-10 text-white">
                         <Dumbbell className="text-secondary mb-4" size={40} />
@@ -235,7 +235,7 @@ const Sports: React.FC = () => {
               </div>
               <div className="lg:w-1/2 reveal delay-400">
                  <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary aspect-[4/5]">
-                    <img src="/images/homeGallery1.jpg" className="w-full h-full object-cover" alt="School Basketball Court" />
+                    <img src="/images/instagram/sports-trophy-victory.jpg" className="w-full h-full object-cover" alt="KPS Inter-School Sports Trophy Victory" />
                  </div>
               </div>
            </div>

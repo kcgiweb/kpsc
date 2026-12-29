@@ -171,7 +171,7 @@ const AcademicsOverview: React.FC = () => {
                <div className="relative p-6">
                   <div className="absolute inset-0 bg-primary/5 rounded-2xl -rotate-3"></div>
                   <div className="relative rounded-2xl overflow-hidden shadow-lg">
-                     <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Student using tablet" />
+                     <img src="/images/instagram/campus-activity-sep-2026.jpg" className="w-full h-full object-cover" alt="KPS Students at Science Exhibition Innovation Showcase" />
                   </div>
                </div>
             </div>

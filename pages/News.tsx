@@ -62,7 +62,7 @@ const News: React.FC = () => {
       title: 'Annual Inter-School Athletics Championship Highlights',
       date: 'April 28, 2024',
       excerpt: 'The KPS Wolves took home 12 Gold medals at the state-level athletics championship held at the Kanteerava Stadium.',
-      image: '/images/homeAcademics.JPG',
+      image: '/images/instagram/sports-trophy-victory.jpg',
       featured: false
     },
     {
@@ -71,7 +71,7 @@ const News: React.FC = () => {
       title: 'Robotics Wing Unveils First Student-Built AI Assistant',
       date: 'April 15, 2024',
       excerpt: 'Our Grade 11 science students successfully programmed a campus-guide robot that uses generative AI to help visitors.',
-      image: '/images/homeAcademics.JPG',
+      image: '/images/instagram/campus-activity-sep-2026.jpg',
       featured: false
     },
     {
@@ -80,7 +80,7 @@ const News: React.FC = () => {
       title: 'KPS Principal Honored with National Educator Award',
       date: 'March 22, 2024',
       excerpt: 'Mrs. Anjali Hegde was recognized for her innovative pedagogical reforms and contribution to holistic student development.',
-      image: '/images/homeAcademics.JPG',
+      image: '/images/instagram/dais-event-oct-2026.jpg',
       featured: false
     },
     {
@@ -89,7 +89,7 @@ const News: React.FC = () => {
       title: 'Sustainable KPS: Full Solar Transition Completed',
       date: 'March 10, 2024',
       excerpt: 'The school successfully completed its transition to 100% renewable energy, setting a green benchmark for schools in India.',
-      image: '/images/homeAcademics.JPG',
+      image: '/images/instagram/school-highlight-sep-2026.jpg',
       featured: false
     },
     {
@@ -98,7 +98,7 @@ const News: React.FC = () => {
       title: 'Summer Enrichment Program 2024: Registration Open',
       date: 'February 25, 2024',
       excerpt: 'Applications are now being invited for our specialized summer workshops in Creative Writing, Coding, and Classical Music.',
-      image: '/images/homeAcademics.JPG',
+      image: '/images/instagram/academic-highlight-jul-2026.jpg',
       featured: false
     }
   ];

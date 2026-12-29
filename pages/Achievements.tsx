@@ -122,7 +122,7 @@ const Achievements: React.FC = () => {
                <div className="relative p-8">
                   <div className="absolute inset-0 bg-primary/5 rounded-2xl rotate-3 border border-primary/10"></div>
                   <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary">
-                     <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Successful Students" />
+                     <img src="/images/instagram/sports-trophy-victory.jpg" className="w-full h-full object-cover" alt="Inter-School Sports Trophy Winners" />
                      <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent"></div>
                      <div className="absolute bottom-10 left-10 text-white">
                         <Trophy className="text-secondary mb-4" size={40} />
@@ -342,7 +342,7 @@ const Achievements: React.FC = () => {
               </div>
               <div className="lg:w-1/2 reveal delay-400">
                  <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary">
-                    <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Graduation Day" />
+                    <img src="/images/instagram/academic-highlight-jul-2026.jpg" className="w-full h-full object-cover" alt="KPS Student Council Investiture Ceremony" />
                  </div>
               </div>
            </div>
@@ -373,7 +373,7 @@ const Achievements: React.FC = () => {
 
               <div className="lg:w-1/2 reveal delay-400">
                  <div className="rounded-2xl overflow-hidden shadow-lg aspect-[4/3]">
-                    <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Cultural Success" />
+                    <img src="/images/instagram/campus-activity-sep-2026.jpg" className="w-full h-full object-cover" alt="All-India Science Exhibition Winners" />
                  </div>
               </div>
            </div>

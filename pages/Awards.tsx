@@ -336,7 +336,7 @@ const Awards: React.FC = () => {
               </div>
               <div className="lg:w-1/3">
                  <div className="relative rounded-2xl overflow-hidden shadow-lg border-b-4 border-secondary aspect-[3/4]">
-                    <img src="/images/homeAcademics.JPG" className="w-full h-full object-cover" alt="Student with Trophy" />
+                    <img src="/images/instagram/dais-event-oct-2026.jpg" className="w-full h-full object-cover" alt="Edu India Expo 2026 Award Presentation" />
                  </div>
               </div>
            </div>
